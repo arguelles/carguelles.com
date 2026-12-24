@@ -1,0 +1,66 @@
+baseURL = "https://carguelles.com/"
+title = "Carlos A. Argüelles Delgado"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+timeZone = "America/New_York"
+
+[languages.en]
+languageName = "English"
+weight = 1
+
+[languages.es]
+languageName = "Español"
+weight = 2
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[outputs]
+home = ["HTML", "RSS"]
+
+[params]
+email_user = "carguelles"
+email_domain = "fas.harvard.edu"
+orcid = "0000-0003-4186-4182"
+inspire_recid = 1074902
+github = "arguelles"
+bluesky = ""
+hero_image = ""
+hero_credit = ""
+portrait = ""
+group_photo = ""
+
+[[menus.main]]
+name = "Home"
+pageRef = "/"
+weight = 10
+
+[[menus.main]]
+name = "Research"
+pageRef = "/research"
+weight = 20
+
+[[menus.main]]
+name = "Group"
+pageRef = "/group"
+weight = 30
+
+[[menus.main]]
+name = "Publications"
+pageRef = "/publications"
+weight = 40
+
+[[menus.main]]
+name = "Talks"
+pageRef = "/talks"
+weight = 50
+
+[[menus.main]]
+name = "Outreach"
+pageRef = "/outreach"
+weight = 60
+
+[[menus.main]]
+name = "Press"
+pageRef = "/press"
+weight = 70

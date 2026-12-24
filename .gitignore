@@ -1,0 +1,9 @@
+public/
+resources/_gen/
+.pixi/
+.hugo_build.lock
+.DS_Store
+.superpowers/
+screenshots/
+__pycache__/
+.pytest_cache/
