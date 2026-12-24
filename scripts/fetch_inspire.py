@@ -1,0 +1,144 @@
+"""Fetch Carlos's publication list from INSPIRE and write data/publications.json.
+
+Usage: python scripts/fetch_inspire.py [--out PATH]
+On any error the script exits 1 and leaves the existing file untouched.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+import requests
+
+RECID = 1074902
+API = "https://inspirehep.net/api/literature"
+FIELDS = ",".join(
+    [
+        "control_number",
+        "titles.title",
+        "authors.full_name",
+        "authors.recid",
+        "collaborations.value",
+        "arxiv_eprints.value",
+        "dois.value",
+        "publication_info",
+        "earliest_date",
+        "citation_count",
+        "document_type",
+    ]
+)
+MAX_FULL_AUTHORS = 10
+TRUNCATED_AUTHORS = 3
+
+
+def fetch_all(recid: int, session: requests.Session, page_size: int = 250) -> list[dict]:
+    """Page through every INSPIRE literature record for the author `recid`."""
+    records: list[dict] = []
+    page = 1
+    while True:
+        resp = session.get(
+            API,
+            params={
+                "q": f"authors.recid:{recid}",
+                "size": page_size,
+                "page": page,
+                "sort": "mostrecent",
+                "fields": FIELDS,
+            },
+            timeout=60,
+        )
+        resp.raise_for_status()
+        hits = resp.json()["hits"]["hits"]
+        if not hits:
+            return records
+        records.extend(hits)
+        page += 1
+
+
+def _initials(full_name: str) -> str:
+    """'Argüelles Delgado, Carlos A.' -> 'C. A. Argüelles Delgado'."""
+    if "," in full_name:
+        last, first = [s.strip() for s in full_name.split(",", 1)]
+    else:
+        parts = full_name.split()
+        last, first = parts[-1], " ".join(parts[:-1])
+    initials = " ".join(f"{p[0]}." for p in first.replace(".", " ").split() if p)
+    return f"{initials} {last}".strip()
+
+
+def _journal(info: list[dict] | None) -> str | None:
+    if not info:
+        return None
+    pi = info[0]
+    title = pi.get("journal_title")
+    if not title:
+        return None
+    parts = [title]
+    if pi.get("journal_volume"):
+        parts.append(pi["journal_volume"])
+    page = pi.get("artid") or pi.get("page_start")
+    if page:
+        parts[-1] = f"{parts[-1]}, {page}" if len(parts) > 1 else page
+    text = " ".join(parts)
+    if pi.get("year"):
+        text = f"{text} ({pi['year']})"
+    return text
+
+
+def normalize(record: dict) -> dict:
+    m = record["metadata"]
+    authors_raw = m.get("authors", [])
+    n = len(authors_raw)
+    shown = authors_raw if n <= MAX_FULL_AUTHORS else authors_raw[:TRUNCATED_AUTHORS]
+    collab = (m.get("collaborations") or [{}])[0].get("value")
+    arxiv = (m.get("arxiv_eprints") or [{}])[0].get("value")
+    doi = (m.get("dois") or [{}])[0].get("value")
+    date = m.get("earliest_date") or ""
+    year = int(date[:4]) if date[:4].isdigit() else None
+    return {
+        "id": m["control_number"],
+        "title": m["titles"][0]["title"],
+        "authors": [_initials(a["full_name"]) for a in shown],
+        "n_authors": n,
+        "collaboration": collab,
+        "arxiv": arxiv,
+        "doi": doi,
+        "journal": _journal(m.get("publication_info")),
+        "year": year,
+        "date": date,
+        "citations": int(m.get("citation_count") or 0),
+        "type": (m.get("document_type") or ["article"])[0],
+        "inspire_url": f"https://inspirehep.net/literature/{m['control_number']}",
+    }
+
+
+def write_json(pubs: list[dict], path: Path) -> None:
+    items = sorted(pubs, key=lambda p: p.get("date") or "", reverse=True)
+    payload = {
+        "fetched": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "count": len(items),
+        "items": items,
+    }
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def main(out: Path = Path("data/publications.json")) -> None:
+    try:
+        with requests.Session() as session:
+            records = fetch_all(RECID, session)
+        pubs = [normalize(r) for r in records]
+        write_json(pubs, out)
+        print(f"wrote {len(pubs)} records to {out}")
+    except Exception as exc:  # noqa: BLE001 - any failure must leave the file alone
+        print(f"fetch_inspire failed: {exc}", file=sys.stderr)
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", type=Path, default=Path("data/publications.json"))
+    main(out=ap.parse_args().out)

@@ -1,0 +1,56 @@
+import json
+from pathlib import Path
+
+import pytest
+import requests
+
+from scripts.fetch_inspire import main, normalize, write_json
+
+FIXTURE = Path(__file__).parent / "fixtures" / "inspire_page.json"
+
+
+@pytest.fixture
+def fixture_records():
+    return json.loads(FIXTURE.read_text())["hits"]["hits"]
+
+
+def test_normalize_collab_paper(fixture_records):
+    rec = next(r for r in fixture_records if len(r["metadata"]["authors"]) > 100)
+    pub = normalize(rec)
+    assert pub["collaboration"] == "IceCube"
+    assert len(pub["authors"]) == 3
+    assert pub["n_authors"] > 100
+
+
+def test_normalize_minimal_record():
+    pub = normalize({"metadata": {"control_number": 1, "titles": [{"title": "T"}],
+                                  "authors": [{"full_name": "Doe, Jane"}], "earliest_date": "2015-03"}})
+    assert pub["arxiv"] is None and pub["doi"] is None and pub["journal"] is None
+    assert pub["year"] == 2015
+    assert pub["authors"] == ["J. Doe"]
+
+
+def test_author_truncation():
+    rec = {"metadata": {"control_number": 2, "titles": [{"title": "T"}],
+                        "authors": [{"full_name": f"A{i}, B"} for i in range(11)], "earliest_date": "2020-01-01"}}
+    assert len(normalize(rec)["authors"]) == 3
+
+
+def test_fetch_failure_leaves_file(tmp_path, monkeypatch):
+    target = tmp_path / "publications.json"
+    target.write_text("keep")
+
+    def boom(*a, **k):
+        raise requests.HTTPError("503")
+
+    monkeypatch.setattr("scripts.fetch_inspire.fetch_all", boom)
+    with pytest.raises(SystemExit):
+        main(out=target)
+    assert target.read_text() == "keep"
+
+
+def test_write_json_sorted(tmp_path):
+    write_json([{"date": "2020-01-01"}, {"date": "2024-05-05"}], tmp_path / "p.json")
+    data = json.loads((tmp_path / "p.json").read_text())
+    assert data["items"][0]["date"] == "2024-05-05"
+    assert data["count"] == 2

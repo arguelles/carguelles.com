@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
-{{ $desc := .Params.description | default site.Params.description | default "Neutrino and astroparticle physics at Harvard: IceCube, KM3NeT and the TAMBO observatory in Peru." }}
+{{ $desc := .Description | default site.Params.description | default "Neutrino and astroparticle physics at Harvard: IceCube, KM3NeT and the TAMBO observatory in Peru." }}
 <meta name="description" content="{{ $desc }}">
 <meta property="og:title" content="{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}">
 <meta property="og:description" content="{{ $desc }}">

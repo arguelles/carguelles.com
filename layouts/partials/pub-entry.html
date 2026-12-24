@@ -1,0 +1,13 @@
+{{/* One publication. Context: a dict with "pub" (an item of data/publications.json). */}}
+{{ $p := .pub }}
+{{ $href := $p.inspire_url }}
+{{ with $p.arxiv }}{{ $href = printf "https://arxiv.org/abs/%s" . }}{{ else }}{{ with $p.doi }}{{ $href = printf "https://doi.org/%s" . }}{{ end }}{{ end }}
+<div class="pub" data-year="{{ $p.year }}" data-type="{{ $p.type }}">
+  <a class="pub-title" href="{{ $href }}">{{ $p.title }}</a>
+  <div class="pub-meta">
+    <span class="pub-authors">{{ delimit $p.authors ", " }}{{ if gt $p.n_authors (len $p.authors) }} et al.{{ end }}{{ with $p.collaboration }} ({{ . }} Collaboration){{ end }}</span>
+    {{ with $p.journal }}<span class="pub-journal">{{ . }}</span>{{ end }}
+    {{ with $p.arxiv }}<a class="pub-badge" href="https://arxiv.org/abs/{{ . }}">arXiv:{{ . }}</a>{{ end }}
+    {{ if and (not $p.journal) (not $p.arxiv) }}<a class="pub-badge" href="{{ $p.inspire_url }}">INSPIRE</a>{{ end }}
+  </div>
+</div>

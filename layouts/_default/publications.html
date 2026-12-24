@@ -1,0 +1,74 @@
+{{ define "main" }}
+{{ $data := hugo.Data.publications }}
+{{ $procTypes := slice "conference paper" "proceedings" }}
+{{ $items := cond (eq .Params.proceedings true) (where $data.items "type" "in" $procTypes) (where $data.items "type" "not in" $procTypes) }}
+<div class="wrap">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    <div class="prose">{{ .Content }}</div>
+  </header>
+
+  {{ if not .Params.proceedings }}
+  <section id="selected" class="pub-section">
+    <div class="sec-head"><h2>Selected</h2></div>
+    {{ range hugo.Data.selected_publications }}
+    <h3 class="pub-category">{{ .category }}</h3>
+    <div class="pub-list">
+      {{ range .arxiv }}
+        {{ $id := . }}
+        {{ $hits := where $data.items "arxiv" $id }}
+        {{ if $hits }}
+          {{ partial "pub-entry.html" (dict "pub" (index $hits 0)) }}
+        {{ else }}
+          {{ warnf "selected id not found: %s" $id }}
+        {{ end }}
+      {{ end }}
+      {{ range .inspire }}
+        {{ $id := . }}
+        {{ $hits := where $data.items "id" $id }}
+        {{ if $hits }}
+          {{ partial "pub-entry.html" (dict "pub" (index $hits 0)) }}
+        {{ else }}
+          {{ warnf "selected id not found: %v" $id }}
+        {{ end }}
+      {{ end }}
+    </div>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  <section id="all" class="pub-section">
+    <div class="sec-head">
+      <h2>{{ if .Params.proceedings }}Conference proceedings{{ else }}All articles{{ end }}</h2>
+      <span class="pub-count">{{ len $items }} of {{ $data.count }} INSPIRE records · updated {{ substr $data.fetched 0 10 }}</span>
+    </div>
+    <div class="pub-toolbar">
+      <label>Year
+        <select id="pub-year">
+          <option value="">All</option>
+          {{ $years := slice }}
+          {{ range $items }}{{ with .year }}{{ $years = $years | append . }}{{ end }}{{ end }}
+          {{ range sort ($years | uniq) "value" "desc" }}<option value="{{ . }}">{{ . }}</option>{{ end }}
+        </select>
+      </label>
+      <label class="grow">Search <input id="pub-search" type="search" placeholder="title, author or collaboration"></label>
+      {{ if .Params.proceedings }}<a class="pub-switch" href="{{ "/publications/" | relLangURL }}">← Journal articles</a>{{ else }}<a class="pub-switch" href="{{ "/publications/proceedings/" | relLangURL }}">Conference proceedings →</a>{{ end }}
+    </div>
+    {{ $years := slice }}
+    {{ range $items }}{{ with .year }}{{ $years = $years | append . }}{{ end }}{{ end }}
+    {{ range $y := sort ($years | uniq) "value" "desc" }}
+    <div class="pub-year-group" data-year="{{ $y }}">
+      <h3 class="year">{{ $y }}</h3>
+      <div class="pub-list">
+        {{ range where $items "year" $y }}
+          {{ partial "pub-entry.html" (dict "pub" .) }}
+        {{ end }}
+      </div>
+    </div>
+    {{ end }}
+    <p class="pub-empty" hidden>No publications match.</p>
+  </section>
+</div>
+{{ $js := resources.Get "js/pubs.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>
+{{ end }}
