@@ -12,7 +12,7 @@
       {{ .Content }}
     </div>
     <aside class="topic-aside">
-      {{ with resources.Get .Params.image }}<img src="{{ .RelPermalink }}" alt="{{ $.Title }}" width="600" height="300" loading="lazy">{{ end }}
+      {{ partial "img.html" (dict "src" (.Params.figure | default .Params.image) "alt" .Title "widths" (slice 320 640 960) "sizes" "(max-width: 900px) 100vw, 320px") }}
       {{ $people := slice }}
       {{ range hugo.Data.people.members }}{{ if in .tags $tag }}{{ $people = $people | append . }}{{ end }}{{ end }}
       {{ with $people }}

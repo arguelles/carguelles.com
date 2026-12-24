@@ -3,7 +3,8 @@ title: "Neutrino telescopes: IceCube, Gen2, KM3NeT & TAMBO"
 weight: 4
 blurb: "Building and operating neutrino telescopes, including a tau-neutrino observatory in the Andes."
 tag: telescopes
-image: img/topic-telescopes.svg
+image: img/topics/telescopes.jpg
+figure: img/figures/neutrino-telescopes-world-map.jpg
 draft_review: true
 selected:
   - "2507.08070"

@@ -41,3 +41,21 @@ def test_group_photo_is_processed_raster(html):
     img = html("group/index.html").select_one(".group-photo img")
     assert ".webp" in img["srcset"] and "480w" in img["srcset"] and img["loading"] == "lazy"
     assert img["width"] and img["height"]
+
+
+def test_hero_is_real_illustration(html):
+    img = html("index.html").select_one(".hero img")
+    assert "srcset" in img.attrs and "tambo" in img["src"]
+    assert img["loading"] == "eager"
+
+
+def test_topic_tiles_use_raster_where_available(html):
+    srcs = [i["src"] for i in html("research/index.html").select(".research-tiles img")]
+    assert sum(1 for s in srcs if ".webp" in s) >= 4
+
+
+def test_mobile_has_no_fixed_width_grid_tracks(repo):
+    """Every single-column mobile grid must use minmax(0, 1fr) so wide images cannot widen the page."""
+    css = (repo / "assets/css/main.css").read_text()
+    mobile = css[css.index("@media (max-width: 900px)"):]
+    assert "grid-template-columns: 1fr;" not in mobile

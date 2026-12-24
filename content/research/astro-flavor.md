@@ -3,7 +3,8 @@ title: "Astrophysical neutrinos & flavor"
 weight: 2
 blurb: "Where the highest-energy neutrinos come from, and what their flavor reveals."
 tag: astro-flavor
-image: img/topic-astro-flavor.svg
+image: img/topics/astro-flavor.jpg
+figure: img/figures/neutrino-spectrum-detectors.jpg
 draft_review: true
 selected:
   - "2405.17623"

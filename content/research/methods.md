@@ -3,7 +3,7 @@ title: "AI, statistics & quantum methods"
 weight: 5
 blurb: "Reconstruction, fast simulation, likelihoods for imperfect simulation, and quantum algorithms for analysis."
 tag: methods
-image: img/topic-methods.svg
+image: img/topics/methods.jpg
 draft_review: true
 selected:
   - "2612.17778"
