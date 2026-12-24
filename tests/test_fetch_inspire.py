@@ -68,3 +68,14 @@ def test_excluded_ids_are_dropped(tmp_path, monkeypatch):
     excl.write_text("- id: 2992729\n  reason: different author\n")
     kept = apply_exclusions(pubs, excl)
     assert [p["id"] for p in kept] == [1]
+
+
+def test_clean_title_renders_latex_math():
+    assert clean_title(r"Strong Constraints from TeV-Scale $\nu_\mu$ Disappearance") == "Strong Constraints from TeV-Scale νμ Disappearance"
+    assert clean_title(r"Search for $\nu_e$ and $\bar{\nu}_\mu$ at $E > 1$ TeV") == "Search for νe and ν̄μ at E > 1 TeV"
+
+
+def test_collaboration_name_is_cleaned():
+    rec = {"metadata": {"control_number": 3, "titles": [{"title": "T"}], "authors": [{"full_name": "A, B"}],
+                        "collaborations": [{"value": "(IceCube Collaboration)ι"}], "earliest_date": "2024-01-01"}}
+    assert normalize(rec)["collaboration"] == "IceCube"

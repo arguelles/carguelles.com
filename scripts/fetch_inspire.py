@@ -93,11 +93,35 @@ def _journal(info: list[dict] | None) -> str | None:
 
 
 _TAG = re.compile(r"<[^>]+>")
+_GREEK = {"nu": "ν", "mu": "μ", "tau": "τ", "pi": "π", "gamma": "γ", "alpha": "α", "beta": "β", "delta": "δ", "Delta": "Δ",
+          "theta": "θ", "sigma": "σ", "chi": "χ", "phi": "φ", "epsilon": "ε", "eta": "η", "lambda": "λ", "omega": "ω", "Omega": "Ω",
+          "to": "→", "rightarrow": "→", "times": "×", "sim": "~", "pm": "±", "geq": "≥", "leq": "≤", "infty": "∞"}
+
+
+def _latex_to_text(expr: str) -> str:
+    expr = re.sub(r"\\bar\{([^}]*)\}", lambda m: m.group(1) + "\u0304", expr)
+    expr = re.sub(r"\\(?:mathrm|text|mathbf|textrm|mathit)\{([^}]*)\}", r"\1", expr)
+    expr = re.sub(r"\\([A-Za-z]+)", lambda m: _GREEK.get(m.group(1), m.group(1)), expr)
+    expr = re.sub(r"[_^]\{([^}]*)\}", r"\1", expr)
+    expr = re.sub(r"[_^]([A-Za-z0-9])", r"\1", expr)
+    return expr.replace("{", "").replace("}", "")
 
 
 def clean_title(title: str) -> str:
-    """INSPIRE titles can carry inline MathML; keep the text, drop the markup."""
-    return re.sub(r"\s+", " ", _TAG.sub("", title)).strip()
+    """INSPIRE titles can carry inline MathML or LaTeX math; keep readable text, drop the markup."""
+    text = _TAG.sub("", title)
+    text = re.sub(r"\$([^$]+)\$", lambda m: _latex_to_text(m.group(1)), text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def clean_collaboration(value: str | None) -> str | None:
+    """'(IceCube Collaboration)*' -> 'IceCube'."""
+    if not value:
+        return None
+    v = re.sub(r"[()*§∥†‡]", "", value)
+    v = re.sub(r"\s*Collaboration\s*$", "", v, flags=re.I)
+    v = re.sub(r"[^\w\s\-]+$", "", v).strip()
+    return v or None
 
 
 def normalize(record: dict) -> dict:
@@ -105,7 +129,7 @@ def normalize(record: dict) -> dict:
     authors_raw = m.get("authors", [])
     n = len(authors_raw)
     shown = authors_raw if n <= MAX_FULL_AUTHORS else authors_raw[:TRUNCATED_AUTHORS]
-    collab = (m.get("collaborations") or [{}])[0].get("value")
+    collab = clean_collaboration((m.get("collaborations") or [{}])[0].get("value"))
     arxiv = (m.get("arxiv_eprints") or [{}])[0].get("value")
     doi = (m.get("dois") or [{}])[0].get("value")
     date = m.get("earliest_date") or ""

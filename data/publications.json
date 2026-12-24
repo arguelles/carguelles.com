@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T22:59:02+00:00",
+ "fetched": "2026-12-24T23:04:30+00:00",
  "count": 625,
  "items": [
   {
@@ -258,7 +258,7 @@
   },
   {
    "id": 3213653,
-   "title": "The road to $H_0$, $Ω_m$, and $w$ with a global neutrino-telescope network",
+   "title": "The road to H0, Ωm, and w with a global neutrino-telescope network",
    "authors": [
     "P. Zhelnin",
     "G. Herrera",
@@ -1170,7 +1170,7 @@
     "J. Adams"
    ],
    "n_authors": 430,
-   "collaboration": "(IceCube Collaboration)¶",
+   "collaboration": "IceCube Collaboration",
    "arxiv": "2509.13066",
    "doi": "10.1103/nnjw-jp1n",
    "journal": "Phys.Rev.D 113, 072009 (2026)",
@@ -2620,7 +2620,7 @@
     "J. Adams"
    ],
    "n_authors": 428,
-   "collaboration": "(IceCube Collaboration)§",
+   "collaboration": "IceCube",
    "arxiv": "2502.13299",
    "doi": "10.1103/PhysRevD.111.112001",
    "journal": "Phys.Rev.D 111, 112001 (2025)",
@@ -2753,7 +2753,7 @@
     "J. Adams"
    ],
    "n_authors": 427,
-   "collaboration": "(IceCube Collaboration)§",
+   "collaboration": "IceCube",
    "arxiv": "2502.01963",
    "doi": "10.1103/PhysRevLett.135.031001",
    "journal": "Phys.Rev.Lett. 135, 031001 (2025)",
@@ -3099,7 +3099,7 @@
     "J. Adams"
    ],
    "n_authors": 422,
-   "collaboration": "(IceCube Collaboration)∥",
+   "collaboration": "IceCube",
    "arxiv": "2405.08070",
    "doi": "10.1103/PhysRevLett.133.201804",
    "journal": "Phys.Rev.Lett. 133, 201804 (2024)",
@@ -3118,7 +3118,7 @@
     "J. Adams"
    ],
    "n_authors": 422,
-   "collaboration": "(IceCube Collaboration)∥",
+   "collaboration": "IceCube",
    "arxiv": "2405.08077",
    "doi": "10.1103/PhysRevD.110.092009",
    "journal": "Phys.Rev.D 110, 092009 (2024)",
@@ -3156,7 +3156,7 @@
     "J. Adams"
    ],
    "n_authors": 427,
-   "collaboration": "(IceCube Collaboration)∥",
+   "collaboration": "IceCube",
    "arxiv": "2405.02163",
    "doi": "10.1103/PhysRevLett.134.091801",
    "journal": "Phys.Rev.Lett. 134, 091801 (2025)",
@@ -5323,7 +5323,7 @@
     "J. Adams"
    ],
    "n_authors": 407,
-   "collaboration": "(IceCube Collaboration)*",
+   "collaboration": "IceCube",
    "arxiv": "2304.12236",
    "doi": "10.1103/PhysRevD.108.012014",
    "journal": "Phys.Rev.D 108, 012014 (2023)",
@@ -6382,7 +6382,7 @@
     "J. Adams"
    ],
    "n_authors": 381,
-   "collaboration": "(IceCube Collaboration)*",
+   "collaboration": "IceCube",
    "arxiv": "2201.12635",
    "doi": "10.1103/PhysRevD.106.032010",
    "journal": "Phys.Rev.D 106, 032010 (2022)",
@@ -6432,7 +6432,7 @@
   },
   {
    "id": 2009345,
-   "title": "Strong Constraints on Neutrino Nonstandard Interactions from TeV-Scale $\\nu_u$ Disappearance at IceCube",
+   "title": "Strong Constraints on Neutrino Nonstandard Interactions from TeV-Scale νu Disappearance at IceCube",
    "authors": [
     "R. Abbasi",
     "M. Ackermann",
@@ -8178,7 +8178,7 @@
     "J. Adams"
    ],
    "n_authors": 374,
-   "collaboration": "(IceCube Collaboration)*",
+   "collaboration": "IceCube",
    "arxiv": "2106.07755",
    "doi": "10.1103/PhysRevD.104.072006",
    "journal": "Phys.Rev.D 104, 072006 (2021)",
@@ -8856,7 +8856,7 @@
   },
   {
    "id": 1809475,
-   "title": "$\\chi$aro$\\nu$: a tool for neutrino flux generation from WIMPs",
+   "title": "χaroν: a tool for neutrino flux generation from WIMPs",
    "authors": [
     "Q. Liu",
     "J. Lazar",
@@ -10472,7 +10472,7 @@
   },
   {
    "id": 1600761,
-   "title": "Measurement of the $\\nu _{\\mu}$ energy spectrum with IceCube-79",
+   "title": "Measurement of the ν μ energy spectrum with IceCube-79",
    "authors": [
     "M. G. Aartsen",
     "M. Ackermann",
@@ -10796,7 +10796,7 @@
   },
   {
    "id": 1480370,
-   "title": "Search for Lorentz Violation in km$^3$-Scale Neutrino Telescopes",
+   "title": "Search for Lorentz Violation in km3-Scale Neutrino Telescopes",
    "authors": [
     "C. A. Argüelles",
     "G. H. Collin",
@@ -11507,7 +11507,7 @@
   },
   {
    "id": 1359772,
-   "title": "Measurement of the Atmospheric $\\nu_e$ Spectrum with IceCube",
+   "title": "Measurement of the Atmospheric νe Spectrum with IceCube",
    "authors": [
     "M. G. Aartsen",
     "M. Ackermann",
@@ -12001,7 +12001,7 @@
   },
   {
    "id": 1086572,
-   "title": "Searching for cavities of various densities in the Earth’s crust with a low-energy $\\bar \\nu_e$ $\\beta$-beam",
+   "title": "Searching for cavities of various densities in the Earth’s crust with a low-energy bar νe β-beam",
    "authors": [
     "C. A. Argüelles",
     "M. Bustamante",
