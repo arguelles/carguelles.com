@@ -28,7 +28,8 @@ bluesky = ""
 hero_image = ""
 hero_credit = ""
 portrait = ""
-group_photo = ""
+group_photo = "img/group/group-2026.jpg"
+group_photo_caption = "The group at the 2026 retreat."
 
 [[menus.main]]
 name = "Home"

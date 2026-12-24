@@ -1,10 +1,9 @@
 {{/* One group member. Context: dict with "person" (an entry of data/people.yaml members). */}}
 {{ $p := .person }}
-{{ $ph := resources.Get "img/person-placeholder.svg" }}
-{{ $src := $ph.RelPermalink }}
-{{ with $p.photo }}{{ with resources.Get . }}{{ $src = .RelPermalink }}{{ end }}{{ end }}
+{{ $src := "img/person-placeholder.svg" }}
+{{ with $p.photo }}{{ if resources.Get . }}{{ $src = . }}{{ end }}{{ end }}
 <div class="person-card"{{ if $p.placeholder }} data-placeholder="true"{{ end }}>
-  <div class="ph"><img src="{{ $src }}" alt="{{ $p.name }}" width="400" height="500" loading="lazy"></div>
+  <div class="ph">{{ partial "img.html" (dict "src" $src "alt" $p.name "widths" (slice 260 520) "sizes" "(max-width: 900px) 45vw, 260px") }}</div>
   <h3>{{ $p.name }}</h3>
   <div class="role">{{ $p.role }}{{ with $p.start }} · since {{ . }}{{ end }}</div>
   {{ with $p.tags }}<div class="tags">{{ range . }}<span class="chip">{{ . }}</span>{{ end }}</div>{{ end }}

@@ -1,0 +1,36 @@
+{{/*
+  Responsive image. Context: dict with
+    src    path under assets/ (e.g. "img/group/group-2026.jpg")
+    alt    alt text (required)
+    widths optional slice of widths, default (480 960 1440)
+    sizes  optional sizes attribute, default "100vw"
+    class  optional class
+    eager  optional true for above-the-fold images
+  SVGs are served as-is; raster images are resized to WebP at each width.
+*/}}
+{{ $src := .src }}
+{{ $alt := .alt }}
+{{ $widths := .widths | default (slice 480 960 1440) }}
+{{ $sizes := .sizes | default "100vw" }}
+{{ $class := .class | default "" }}
+{{ $loading := cond (eq .eager true) "eager" "lazy" }}
+{{ with resources.Get $src }}
+  {{ if eq .MediaType.SubType "svg" }}
+<img src="{{ .RelPermalink }}" alt="{{ $alt }}"{{ with $class }} class="{{ . }}"{{ end }} loading="{{ $loading }}" decoding="async">
+  {{ else }}
+    {{ $orig := . }}
+    {{ $set := slice }}
+    {{ range $w := $widths }}
+      {{ if le $w $orig.Width }}
+        {{ $r := $orig.Resize (printf "%dx webp q82" $w) }}
+        {{ $set = $set | append (printf "%s %dw" $r.RelPermalink $w) }}
+      {{ end }}
+    {{ end }}
+    {{ if not $set }}{{ $r := $orig.Resize (printf "%dx webp q82" $orig.Width) }}{{ $set = $set | append (printf "%s %dw" $r.RelPermalink $orig.Width) }}{{ end }}
+    {{ $maxW := index $widths (sub (len $widths) 1) }}{{ if gt $maxW $orig.Width }}{{ $maxW = $orig.Width }}{{ end }}
+    {{ $largest := $orig.Resize (printf "%dx webp q82" $maxW) }}
+<img src="{{ $largest.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="{{ $sizes }}" width="{{ $largest.Width }}" height="{{ $largest.Height }}" alt="{{ $alt }}"{{ with $class }} class="{{ . }}"{{ end }} loading="{{ $loading }}" decoding="async">
+  {{ end }}
+{{ else }}
+  {{ warnf "img partial: resource not found: %s" $src }}
+{{ end }}

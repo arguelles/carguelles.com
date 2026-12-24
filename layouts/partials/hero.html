@@ -1,11 +1,8 @@
 {{/* Home hero: illustrated Andes valley with headline, lede and two buttons. */}}
 {{ $img := "" }}
 {{ with site.Params.hero_image }}{{ $img = . }}{{ else }}{{ $img = "img/hero-andes-placeholder.svg" }}{{ end }}
-{{ $res := resources.Get $img }}
 <header class="hero">
-  {{ with $res }}
-  <img class="hero-img" src="{{ .RelPermalink }}" alt="Illustration of the TAMBO neutrino observatory in the Colca valley, Peru" width="1440" height="560" fetchpriority="high">
-  {{ end }}
+  {{ partial "img.html" (dict "src" $img "alt" "Illustration of the TAMBO neutrino observatory in the Colca valley, Peru" "class" "hero-img" "widths" (slice 768 1440 2400) "sizes" "100vw" "eager" true) }}
   <div class="wrap hero-inner">
     <div class="kicker">{{ .Params.kicker | default "Neutrino physics · IceCube · KM3NeT · TAMBO · Harvard University" }}</div>
     <h1>{{ .Params.headline | default "Hunting new physics with neutrinos, from Antarctic ice to the Peruvian Andes." }}</h1>

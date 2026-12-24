@@ -7,12 +7,10 @@
   </header>
 
   {{ with site.Params.group_photo }}
-  {{ with resources.Get . }}
   <figure class="group-photo">
-    <img src="{{ .RelPermalink }}" alt="The group" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">
+    {{ partial "img.html" (dict "src" . "alt" "The Argüelles group" "widths" (slice 480 960 1440 2000) "sizes" "(max-width: 1140px) 100vw, 1140px") }}
     {{ with site.Params.group_photo_caption }}<figcaption>{{ . }}</figcaption>{{ end }}
   </figure>
-  {{ end }}
   {{ end }}
 
   <section class="band">
