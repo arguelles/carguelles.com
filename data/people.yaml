@@ -1,0 +1,36 @@
+# Group roster. Edit by hand each semester.
+# members: current people. photo: path under assets/img/people/ or null for the placeholder.
+# tags: research-topic slugs (oscillations, astro-flavor, dark-matter, telescopes, methods, education)
+#       and experiment names (IceCube, KM3NeT, TAMBO).
+# placeholder: true marks sample entries that must be replaced before the domain goes live.
+members:
+  - name: Carlos A. Argüelles Delgado
+    role: Associate Professor of Physics
+    tags: [IceCube, KM3NeT, TAMBO]
+    photo: null
+    links:
+      inspire: https://inspirehep.net/authors/1074902
+      github: https://github.com/arguelles
+    start: 2020
+  - name: Postdoc Name
+    role: Postdoctoral fellow
+    tags: [IceCube, oscillations]
+    photo: null
+    links: {}
+    start: 2024
+    placeholder: true
+  - name: Student Name
+    role: PhD student
+    tags: [TAMBO, telescopes]
+    photo: null
+    links: {}
+    start: 2023
+    placeholder: true
+  - name: Student Name
+    role: PhD student
+    tags: [methods]
+    photo: null
+    links: {}
+    start: 2025
+    placeholder: true
+alumni: []

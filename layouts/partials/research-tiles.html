@@ -1,0 +1,13 @@
+{{/* Six research topic tiles from content/research/*.md, ordered by weight. */}}
+<div class="research-tiles grid3">
+  {{ range (site.GetPage "/research").Pages.ByWeight }}
+  <a class="topic" href="{{ .RelPermalink }}">
+    <div class="img">
+      {{ with resources.Get .Params.image }}<img src="{{ .RelPermalink }}" alt="{{ $.Title }}: {{ .Name }}" width="600" height="300" loading="lazy">{{ end }}
+    </div>
+    <span class="n">{{ printf "%02d" .Weight }}</span>
+    <h3>{{ .Title }}</h3>
+    <p>{{ .Params.blurb }}</p>
+  </a>
+  {{ end }}
+</div>

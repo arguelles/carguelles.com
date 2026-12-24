@@ -1,0 +1,16 @@
+{{/* News rows. Call with (dict "pages" <pages> ) ; pages already sorted newest first. */}}
+<div class="news-list">
+  {{ range .pages }}{{ $p := . }}
+  <div class="row">
+    <div class="date">{{ .Date.Format "Jan 2006" }}</div>
+    <div>
+      {{ with .Params.link }}
+      <h4><a href="{{ . }}" rel="noopener">{{ $p.Title }}</a></h4>
+      {{ else }}
+      <h4><a href="{{ .RelPermalink }}">{{ .Title }}</a></h4>
+      {{ end }}
+      {{ with .Params.blurb }}<p>{{ . }}</p>{{ end }}
+    </div>
+  </div>
+  {{ end }}
+</div>

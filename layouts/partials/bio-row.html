@@ -1,0 +1,15 @@
+{{/* Portrait + short bio + role chips. Bio text is the home page's content. */}}
+{{ $img := "" }}
+{{ with site.Params.portrait }}{{ $img = . }}{{ else }}{{ $img = "img/portrait-placeholder.svg" }}{{ end }}
+{{ $res := resources.Get $img }}
+<div class="wrap intro">
+  <div class="portrait">
+    {{ with $res }}<img src="{{ .RelPermalink }}" alt="Portrait of Carlos A. Argüelles Delgado" width="400" height="500" loading="lazy">{{ end }}
+  </div>
+  <div class="intro-text">
+    {{ .Content }}
+    <div class="roles">
+      {{ range hugo.Data.roles }}<span class="chip">{{ .label }}</span>{{ end }}
+    </div>
+  </div>
+</div>

@@ -1,0 +1,14 @@
+{{/* Dark band for journalists with the outlets that have covered Carlos. */}}
+{{ $seen := dict }}
+<section class="press-band">
+  <div class="wrap">
+    <div>
+      <h2>For journalists</h2>
+      <p>Plain-language summaries, a press photo, and how to reach me. I speak to the press in English and Spanish.</p>
+      <a class="btn btn-light" href="{{ "/press/" | relLangURL }}">Press page</a>
+    </div>
+    <div class="press">
+      {{ range hugo.Data.press }}{{ if not (index $seen .outlet) }}{{ $seen = merge $seen (dict .outlet true) }}<span>{{ .outlet }}</span>{{ end }}{{ end }}
+    </div>
+  </div>
+</section>

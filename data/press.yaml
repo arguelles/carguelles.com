@@ -1,0 +1,132 @@
+# Media coverage. From the CV ("Public Media Contributions"). Keep newest first.
+# url: leave empty when unknown; scripts/check_release.py warns about empty urls.
+- outlet: The New York Times
+  title: Quoted in coverage of the 2026 Nobel Prize in Physics awarded to Francis Halzen
+  year: 2026
+  url: ""
+  lang: en
+- outlet: New Scientist
+  title: "Why a Peruvian mountain is becoming an 'impossible' particle detector"
+  year: 2026
+  url: ""
+  lang: en
+- outlet: NRC
+  title: Feature on TAMBO and responsible siting
+  year: 2026
+  url: ""
+  lang: en
+- outlet: Knowable Magazine
+  title: Interview
+  year: 2026
+  url: ""
+  lang: en
+- outlet: Gizmodo
+  title: "Q&A: Antarctica's Ghost Hunters: Inside the World's Biggest Neutrino Detector"
+  year: 2025
+  url: ""
+  lang: en
+- outlet: Radiolab
+  title: Consulted for the "Terrestrials" segment on electricity
+  year: 2025
+  url: ""
+  lang: en
+- outlet: Science News
+  title: Quoted
+  year: 2025
+  url: ""
+  lang: en
+- outlet: PBS NOVA
+  title: "Contributed to the episode Decoding the Universe: Cosmos"
+  year: 2024
+  url: ""
+  lang: en
+- outlet: La República
+  title: Profile
+  year: 2024
+  url: ""
+  lang: es
+- outlet: Science News
+  title: Quoted
+  year: 2024
+  url: ""
+  lang: en
+- outlet: Popular Science
+  title: "Brilliant 10 physicists"
+  year: 2023
+  url: ""
+  lang: en
+- outlet: Quanta Magazine
+  title: Featured
+  year: 2023
+  url: ""
+  lang: en
+- outlet: RPP TV
+  title: Interview
+  year: 2023
+  url: ""
+  lang: es
+- outlet: RPP Radio
+  title: Interview
+  year: 2023
+  url: ""
+  lang: es
+- outlet: El Peruano
+  title: Profile
+  year: 2023
+  url: ""
+  lang: es
+- outlet: Science News
+  title: "SN 10: Scientists to Watch"
+  year: 2022
+  url: ""
+  lang: en
+- outlet: NPR
+  title: Interview
+  year: 2022
+  url: ""
+  lang: en
+- outlet: Popular Science
+  title: Interview
+  year: 2022
+  url: ""
+  lang: en
+- outlet: Radio Cadena Nacional (Colombia)
+  title: Interview
+  year: 2022
+  url: ""
+  lang: es
+- outlet: Quanta Magazine
+  title: Featured
+  year: 2021
+  url: ""
+  lang: en
+- outlet: Symmetry Magazine
+  title: Featured
+  year: 2021
+  url: ""
+  lang: en
+- outlet: BBC Mundo
+  title: Interview
+  year: 2020
+  url: ""
+  lang: es
+- outlet: BBC Portuguese
+  title: Translated feature
+  year: 2020
+  url: ""
+  lang: pt
+- outlet: Nature Physics Blog
+  title: "Beyond Einstein with Neutrinos"
+  year: 2018
+  url: ""
+  lang: en
+- outlet: Phys.org
+  title: Quoted
+  year: 2016
+  url: ""
+  lang: en
+- outlet: Milwaukee Journal Sentinel
+  title: Featured
+  year: 2016
+  url: ""
+  lang: en

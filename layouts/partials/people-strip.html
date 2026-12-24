@@ -1,0 +1,15 @@
+{{/* First six current members as small cards. */}}
+{{ $ph := resources.Get "img/person-placeholder.svg" }}
+<div class="people">
+  {{ range first 6 hugo.Data.people.members }}
+  <div class="person"{{ if .placeholder }} data-placeholder="true"{{ end }}>
+    <div class="ph">
+      {{ $src := $ph.RelPermalink }}
+      {{ with .photo }}{{ with resources.Get . }}{{ $src = .RelPermalink }}{{ end }}{{ end }}
+      <img src="{{ $src }}" alt="{{ .name }}" width="400" height="500" loading="lazy">
+    </div>
+    <b>{{ .name }}</b>
+    <span>{{ .role }}{{ with .tags }} · {{ index . 0 }}{{ end }}</span>
+  </div>
+  {{ end }}
+</div>
