@@ -1,0 +1,4 @@
+# Field corrections applied after fetching from INSPIRE (keyed by INSPIRE control number).
+# Use for typos in INSPIRE's own metadata; report them to INSPIRE as well.
+- id: 2009345
+  title: "Strong Constraints on Neutrino Nonstandard Interactions from TeV-Scale νμ Disappearance at IceCube"

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T23:04:55+00:00",
+ "fetched": "2026-12-24T23:07:09+00:00",
  "count": 625,
  "items": [
   {
@@ -5146,7 +5146,7 @@
     "J. Adams"
    ],
    "n_authors": 423,
-   "collaboration": "ICECUBE",
+   "collaboration": "IceCube",
    "arxiv": "2308.00105",
    "doi": "10.1038/s41567-024-02436-w",
    "journal": "Nature Phys. 20, 913 (2024)",
@@ -6432,7 +6432,7 @@
   },
   {
    "id": 2009345,
-   "title": "Strong Constraints on Neutrino Nonstandard Interactions from TeV-Scale νu Disappearance at IceCube",
+   "title": "Strong Constraints on Neutrino Nonstandard Interactions from TeV-Scale νμ Disappearance at IceCube",
    "authors": [
     "R. Abbasi",
     "M. Ackermann",
@@ -7931,7 +7931,7 @@
     "J. Adams"
    ],
    "n_authors": 381,
-   "collaboration": "IceCube collaboration2",
+   "collaboration": "IceCube",
    "arxiv": "2107.08366",
    "doi": "10.1088/1748-0221/16/09/C09013",
    "journal": "JINST 16, C09013 (2021)",

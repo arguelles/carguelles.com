@@ -34,6 +34,7 @@ FIELDS = ",".join(
     ]
 )
 EXCLUDE_FILE = Path("data/publications_exclude.yaml")
+OVERRIDE_FILE = Path("data/publications_overrides.yaml")
 MAX_FULL_AUTHORS = 10
 TRUNCATED_AUTHORS = 3
 
@@ -119,8 +120,13 @@ def clean_collaboration(value: str | None) -> str | None:
     if not value:
         return None
     v = re.sub(r"[^A-Za-z0-9 \-]", "", value)
-    v = re.sub(r"\s*Collaboration\s*$", "", v, flags=re.I).strip()
+    v = re.sub(r"\s*Collaboration\d*\s*$", "", v, flags=re.I).strip()
+    if v.isupper() and len(v) > 4:
+        v = _CANONICAL.get(v.lower(), v)
     return v or None
+
+
+_CANONICAL = {"icecube": "IceCube", "km3net": "KM3NeT", "tambo": "TAMBO", "antares": "ANTARES", "hawc": "HAWC"}
 
 
 def normalize(record: dict) -> dict:
@@ -159,6 +165,15 @@ def apply_exclusions(pubs: list[dict], path: Path = EXCLUDE_FILE) -> list[dict]:
     return [p for p in pubs if int(p["id"]) not in excluded]
 
 
+def apply_overrides(pubs: list[dict], path: Path = OVERRIDE_FILE) -> list[dict]:
+    """Patch fields of records listed in data/publications_overrides.yaml (INSPIRE typos, e.g. a wrong title)."""
+    if not path.exists():
+        return pubs
+    entries = yaml.safe_load(path.read_text(encoding="utf-8")) or []
+    fixes = {int(e["id"]): {k: v for k, v in e.items() if k != "id"} for e in entries if e.get("id")}
+    return [{**p, **fixes.get(int(p["id"]), {})} for p in pubs]
+
+
 def write_json(pubs: list[dict], path: Path) -> None:
     items = sorted(pubs, key=lambda p: p.get("date") or "", reverse=True)
     payload = {
@@ -173,7 +188,7 @@ def main(out: Path = Path("data/publications.json")) -> None:
     try:
         with requests.Session() as session:
             records = fetch_all(RECID, session)
-        pubs = apply_exclusions([normalize(r) for r in records])
+        pubs = apply_overrides(apply_exclusions([normalize(r) for r in records]))
         existing = 0
         if out.exists():
             try:

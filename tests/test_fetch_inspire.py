@@ -79,3 +79,19 @@ def test_collaboration_name_is_cleaned():
     rec = {"metadata": {"control_number": 3, "titles": [{"title": "T"}], "authors": [{"full_name": "A, B"}],
                         "collaborations": [{"value": "(IceCube Collaboration)ι"}], "earliest_date": "2024-01-01"}}
     assert normalize(rec)["collaboration"] == "IceCube"
+
+
+def test_collaboration_variants_are_normalized():
+    from scripts.fetch_inspire import clean_collaboration
+    assert clean_collaboration("ICECUBE") == "IceCube"
+    assert clean_collaboration("IceCube collaboration2") == "IceCube"
+    assert clean_collaboration("IceCube-Gen2") == "IceCube-Gen2"
+
+
+def test_overrides_fix_inspire_title_typos(tmp_path):
+    from scripts.fetch_inspire import apply_overrides
+    ov = tmp_path / "ov.yaml"
+    ov.write_text("- id: 7\n  title: Right title\n")
+    pubs = [{"id": 7, "title": "Wrong tilte"}, {"id": 8, "title": "Kept"}]
+    out = apply_overrides(pubs, ov)
+    assert out[0]["title"] == "Right title" and out[1]["title"] == "Kept"
