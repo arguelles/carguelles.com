@@ -1,0 +1,37 @@
+{{ define "main" }}
+{{ $items := hugo.Data.outreach }}
+{{ $es := eq site.Language.Lang "es" }}
+{{ $groups := slice
+  (dict "key" "video" "en" "Videos" "es" "Videos")
+  (dict "key" "talk" "en" "Public talks" "es" "Charlas públicas")
+  (dict "key" "masterclass" "en" "Masterclasses" "es" "Masterclasses")
+  (dict "key" "policy" "en" "Science policy" "es" "Política científica")
+  (dict "key" "writing" "en" "Writing" "es" "Escritos")
+  (dict "key" "judge" "en" "Competitions" "es" "Concursos") }}
+<div class="wrap">
+  <header class="page-head">
+    {{ with .Params.kicker }}<div class="kicker">{{ . }}</div>{{ end }}
+    <h1>{{ .Title }}{{ if .Params.draft_review }}<span class="draft-badge">draft</span>{{ end }}</h1>
+    <div class="prose">{{ .Content }}</div>
+  </header>
+  {{ range $groups }}
+  {{ $g := . }}
+  {{ $rows := where $items "kind" $g.key }}
+  {{ if $es }}{{ $rows = where $rows "lang" "es" }}{{ end }}
+  {{ with $rows }}
+  <section class="band">
+    <div class="sec-head"><h2>{{ if $es }}{{ $g.es }}{{ else }}{{ $g.en }}{{ end }}</h2></div>
+    <ul class="outreach-list">
+      {{ range . }}
+      <li class="outreach-item" data-lang="{{ .lang }}">
+        <span class="when">{{ .year }}</span>
+        <span>{{ if .url }}<a href="{{ .url }}"><b>{{ .title }}</b></a>{{ else }}<b>{{ .title }}</b>{{ end }}{{ with .venue }}<span class="venue"> · {{ . }}</span>{{ end }}{{ with .place }}<span class="venue">, {{ . }}</span>{{ end }}</span>
+        <span class="lang">{{ .lang }}</span>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+  {{ end }}
+</div>
+{{ end }}

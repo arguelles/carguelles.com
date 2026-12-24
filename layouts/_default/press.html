@@ -1,0 +1,42 @@
+{{ define "main" }}
+{{ $es := eq site.Language.Lang "es" }}
+{{ $photo := "" }}{{ with site.Params.press_photo }}{{ $photo = . }}{{ else }}{{ $photo = "img/portrait-placeholder.svg" }}{{ end }}
+{{ $coverage := hugo.Data.press }}
+{{ if $es }}{{ $coverage = where $coverage "lang" "es" }}{{ end }}
+<div class="wrap">
+  <header class="page-head">
+    <h1>{{ .Title }}{{ if .Params.draft_review }}<span class="draft-badge">draft</span>{{ end }}</h1>
+  </header>
+  <div class="press-grid">
+    <div class="prose press-text">
+      {{ .Content }}
+    </div>
+    <aside class="press-aside">
+      <div class="press-photo">
+        {{ with resources.Get $photo }}<img src="{{ .RelPermalink }}" alt="Press photo of Carlos A. Argüelles Delgado" width="400" height="500" loading="lazy">{{ end }}
+      </div>
+      <div class="press-downloads">
+        {{ with site.Params.press_photo_download }}<a class="btn" href="{{ . }}">{{ if $es }}Foto en alta resolución{{ else }}High-resolution photo{{ end }}</a>{{ end }}
+        <a class="btn" href="{{ if $es }}/press/bio-corta.txt{{ else }}/press/bio-short.txt{{ end }}">{{ if $es }}Biografía corta{{ else }}Short bio{{ end }}</a>
+      </div>
+      <h3 id="contact">{{ if $es }}Contacto{{ else }}Contact{{ end }}</h3>
+      <p class="contact">
+        <a class="contact-link" data-user="{{ site.Params.email_user }}" data-domain="{{ site.Params.email_domain }}" data-show="address" href="#contact">{{ if $es }}correo electrónico{{ else }}email (enable JavaScript to reveal){{ end }}</a><br>
+        Department of Physics, Harvard University<br>17 Oxford Street, Cambridge, MA 02138, USA
+      </p>
+      <p class="contact-note">{{ if $es }}Respondo a periodistas en español e inglés, normalmente el mismo día.{{ else }}I answer journalists in English and Spanish, usually the same day.{{ end }}</p>
+    </aside>
+  </div>
+
+  <section class="band">
+    <div class="sec-head"><h2>{{ if $es }}Cobertura seleccionada{{ else }}Selected coverage{{ end }}</h2></div>
+    <ul class="coverage">
+      {{ range $coverage }}
+      {{ $c := . }}<li><span class="when">{{ .year }}</span><span><b>{{ .outlet }}</b>{{ with .title }} · {{ if $c.url }}<a href="{{ $c.url }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}{{ end }}</span></li>
+      {{ end }}
+    </ul>
+  </section>
+</div>
+{{ $js := resources.Get "js/contact.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>
+{{ end }}

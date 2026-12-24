@@ -307,3 +307,23 @@ h2.year { font-family: var(--mono); font-size: 13px; letter-spacing: .14em; colo
 .sw-meta { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; font-size: 13px; }
 .sw-link { font-family: var(--mono); font-size: 12px; color: var(--muted); }
 @media (max-width: 900px) { .about-grid, .cv-grid, .software-grid { grid-template-columns: 1fr; } .sem-list { grid-template-columns: 1fr; } }
+
+/* ---------- outreach / press ---------- */
+.outreach-list { list-style: none; padding: 0; margin: 0; }
+.outreach-item { display: grid; grid-template-columns: 64px 1fr auto; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 15px; align-items: baseline; }
+.outreach-item .when { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; color: var(--muted); }
+.outreach-item .venue { color: var(--muted); }
+.outreach-item .lang { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; color: var(--sky); border: 1px solid var(--line); padding: 1px 6px; border-radius: 3px; }
+.press-grid { display: grid; grid-template-columns: 1fr 320px; gap: 56px; align-items: start; padding-bottom: 24px; }
+.press-text p { font-size: 17px; }
+.press-photo img { border-radius: var(--radius); margin-bottom: 14px; }
+.press-downloads { display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px; }
+.press-downloads .btn { text-align: center; }
+.press-aside h3 { font-size: 16px; margin-bottom: 6px; }
+.contact { font-size: 15px; line-height: 1.5; }
+.contact-link { color: var(--crimson); font-weight: 600; }
+.contact-note { font-size: 13px; color: var(--muted); }
+.coverage { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 48px; }
+.coverage li { break-inside: avoid; padding: 8px 0; border-top: 1px solid var(--line); font-size: 15px; display: grid; grid-template-columns: 48px 1fr; gap: 10px; }
+.coverage .when { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; color: var(--muted); padding-top: 3px; }
+@media (max-width: 900px) { .press-grid { grid-template-columns: 1fr; } .coverage { columns: 1; } .outreach-item { grid-template-columns: 56px 1fr; } }

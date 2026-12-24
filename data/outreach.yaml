@@ -1,0 +1,142 @@
+# Outreach, from the CV ("Education and Outreach"). kind: talk | video | masterclass | policy | writing | judge
+# url: fill in when known (TEDx and Zaca TV videos especially).
+- year: 2026
+  title: "Neutrinos: una ventana al universo invisible"
+  venue: TEDx Tukuy
+  place: Peru
+  lang: es
+  kind: video
+  url: ""
+- year: 2026
+  title: "Somos lo que somos: live science demonstrations and Q&A (about 2.1 million views)"
+  venue: Zaca TV
+  place: Peru
+  lang: es
+  kind: video
+  url: ""
+- year: 2026
+  title: Outreach talk for a general audience
+  venue: Noches de Física
+  place: ""
+  lang: es
+  kind: talk
+  url: ""
+- year: 2026
+  title: "Chasing neutrinos in the heart of the South Pole"
+  venue: Astronomy on Tap
+  place: USA
+  lang: en
+  kind: talk
+  url: ""
+- year: 2026
+  title: Virtual outreach talk
+  venue: CosmoAmautas astronomy education program
+  place: Peru
+  lang: es
+  kind: talk
+  url: ""
+- year: 2026
+  title: "Neutrinos: una ventana al universo invisible"
+  venue: Universidad del Pacífico
+  place: Lima, Peru
+  lang: es
+  kind: talk
+  url: ""
+- year: 2026
+  title: "Neutrinos: una ventana al universo invisible"
+  venue: Pontificia Universidad Católica del Perú
+  place: Lima, Peru
+  lang: es
+  kind: talk
+  url: ""
+- year: 2026
+  title: Public talk at the CAFE summer school
+  venue: Universidad Rafael Landívar
+  place: Guatemala
+  lang: es
+  kind: talk
+  url: ""
+- year: 2026
+  title: "IceCube English Masterclass for Boston-area high-school students (also 2023, 2024, 2025)"
+  venue: IceCube Collaboration
+  place: Cambridge, USA
+  lang: en
+  kind: masterclass
+  url: ""
+- year: 2025
+  title: Virtual outreach talk to physics students
+  venue: UNAM Society of Physics Students
+  place: Mexico
+  lang: es
+  kind: talk
+  url: ""
+- year: 2025
+  title: Outreach talk to physics students
+  venue: UNMSM Derivate Society of Physics Students
+  place: Lima, Peru
+  lang: es
+  kind: talk
+  url: ""
+- year: 2023
+  title: "A Frozen Window: the IceCube Observatory provides a glimpse of the unseen"
+  venue: American Scientist
+  place: ""
+  lang: en
+  kind: writing
+  url: ""
+- year: 2023
+  title: Science, technology and art for the youth of the Peruvian Andes
+  venue: Kuyayky Labs
+  place: Peru
+  lang: es
+  kind: talk
+  url: ""
+- year: 2022
+  title: IceCube Spanish Masterclass, with Los Amigos public school and the Real Colegio Complutense
+  venue: IceCube Collaboration
+  place: Cambridge, USA
+  lang: es
+  kind: masterclass
+  url: ""
+- year: 2022
+  title: Invited speaker, international forum on the creation of the Ministry of Science, Technology and Innovation
+  venue: Peruvian Congress
+  place: Lima, Peru
+  lang: es
+  kind: policy
+  url: ""
+- year: 2022
+  title: Physics and astrophysics workshop for LGBTQ+ teenagers
+  venue: Brave Trails summer camp
+  place: USA
+  lang: en
+  kind: talk
+  url: ""
+- year: 2022
+  title: Talk to underserved high-school students in the Boston area
+  venue: COMPASS Workshop
+  place: Boston, USA
+  lang: en
+  kind: talk
+  url: ""
+- year: 2022
+  title: Harvard Physics booth, recruiting underrepresented minorities
+  venue: SACNAS National Diversity in STEM Conference
+  place: USA
+  lang: en
+  kind: talk
+  url: ""
+- year: 2021
+  title: "Judge, ENVISION female STEM research competition (also 2020)"
+  venue: ENVISION
+  place: USA
+  lang: en
+  kind: judge
+  url: ""
+- year: 2016
+  title: "El Universo es Tuyo, IceCube Spanish Masterclass"
+  venue: IceCube Collaboration
+  place: ""
+  lang: es
+  kind: masterclass
+  url: ""
