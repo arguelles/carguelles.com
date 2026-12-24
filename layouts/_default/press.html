@@ -13,10 +13,10 @@
     </div>
     <aside class="press-aside">
       <div class="press-photo">
-        {{ with resources.Get $photo }}<img src="{{ .RelPermalink }}" alt="Press photo of Carlos A. Argüelles Delgado" width="400" height="500" loading="lazy">{{ end }}
+        {{ partial "img.html" (dict "src" $photo "alt" "Press photo of Carlos A. Argüelles Delgado" "widths" (slice 320 640 960) "sizes" "(max-width: 900px) 100vw, 320px") }}
       </div>
       <div class="press-downloads">
-        {{ with site.Params.press_photo_download }}<a class="btn" href="{{ . }}">{{ if $es }}Foto en alta resolución{{ else }}High-resolution photo{{ end }}</a>{{ end }}
+        {{ with site.Params.press_photo_download }}<a class="btn" href="{{ . | relURL }}">{{ if $es }}Foto en alta resolución{{ else }}High-resolution photo{{ end }}</a>{{ end }}
         <a class="btn" href="{{ (cond $es "press/bio-corta.txt" "press/bio-short.txt") | relURL }}">{{ if $es }}Biografía corta{{ else }}Short bio{{ end }}</a>
       </div>
       <h3 id="contact">{{ if $es }}Contacto{{ else }}Contact{{ end }}</h3>

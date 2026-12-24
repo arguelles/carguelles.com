@@ -59,3 +59,11 @@ def test_mobile_has_no_fixed_width_grid_tracks(repo):
     css = (repo / "assets/css/main.css").read_text()
     mobile = css[css.index("@media (max-width: 900px)"):]
     assert "grid-template-columns: 1fr;" not in mobile
+
+
+def test_portrait_and_press_photo_are_real(html):
+    home = html("index.html").select_one(".intro .portrait img")
+    press = html("press/index.html").select_one(".press-photo img")
+    assert "carlos-portrait" in home["src"] and "srcset" in home.attrs
+    assert "carlos-press" in press["src"] and "srcset" in press.attrs
+    assert html("press/index.html").select_one("a[href$='/press/ArguellesDelgado-press-photo.jpg']")

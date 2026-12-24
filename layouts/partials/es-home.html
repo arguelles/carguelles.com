@@ -8,7 +8,7 @@
 </div>
 <div class="wrap intro es-intro">
   <div class="portrait">
-    {{ with resources.Get $img }}<img src="{{ .RelPermalink }}" alt="Retrato de Carlos A. Argüelles Delgado" width="400" height="500" loading="lazy">{{ end }}
+    {{ partial "img.html" (dict "src" $img "alt" "Retrato de Carlos A. Argüelles Delgado" "widths" (slice 220 440 660) "sizes" "220px") }}
   </div>
   <div class="intro-text">
     {{ .Content }}
