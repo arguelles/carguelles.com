@@ -1,15 +1,23 @@
-{{/* News rows. Call with (dict "pages" <pages> ) ; pages already sorted newest first. */}}
+{{/* News rows. Call with (dict "pages" <pages>); pages already sorted newest first.
+     An item with `arxiv:` in front matter is a "result": it shows the paper's figure from data/paper_figures.yaml. */}}
 <div class="news-list">
   {{ range .pages }}{{ $p := . }}
-  <div class="row">
-    <div class="date">{{ .Date.Format "Jan 2006" }}</div>
-    <div>
-      {{ with .Params.link }}
-      <h4><a href="{{ . }}" rel="noopener">{{ $p.Title }}</a></h4>
-      {{ else }}
-      <h4><a href="{{ .RelPermalink }}">{{ .Title }}</a></h4>
+  {{ $fig := dict }}
+  {{ with .Params.arxiv }}{{ with hugo.Data.paper_figures }}{{ with where . "arxiv" (printf "%v" $p.Params.arxiv) }}{{ $fig = index . 0 }}{{ end }}{{ end }}{{ end }}
+  <div class="row{{ if $fig.image }} is-result{{ end }}">
+    <div class="date">{{ .Date.Format "Jan 2006" }}{{ if $fig.image }}<span class="result-tag">Result</span>{{ end }}</div>
+    <div class="news-body">
+      {{ with $fig.image }}
+      <a class="news-fig" href="{{ or $p.Params.link $p.RelPermalink }}">{{ partial "img.html" (dict "src" . "alt" ($fig.caption | default $p.Title) "widths" (slice 200 400) "sizes" "120px") }}</a>
       {{ end }}
-      {{ with .Params.blurb }}<p>{{ . }}</p>{{ end }}
+      <div>
+        {{ with .Params.link }}
+        <h4><a href="{{ . }}">{{ $p.Title }}</a></h4>
+        {{ else }}
+        <h4><a href="{{ .RelPermalink }}">{{ .Title }}</a></h4>
+        {{ end }}
+        {{ with .Params.blurb }}<p>{{ . }}</p>{{ end }}
+      </div>
     </div>
   </div>
   {{ end }}

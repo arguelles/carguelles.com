@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-24T21:51:04+00:00",
- "count": 626,
+ "fetched": "2026-12-24T22:59:02+00:00",
+ "count": 625,
  "items": [
   {
    "id": 3241568,
@@ -12036,24 +12036,6 @@
    "citations": 11,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/864826"
-  },
-  {
-   "id": 2992729,
-   "title": "Wigner function for discrete phase space: exorcising ghost images",
-   "authors": [
-    "A. Argüelles",
-    "T. Dittrich"
-   ],
-   "n_authors": 2,
-   "collaboration": null,
-   "arxiv": "quant-ph/0504210",
-   "doi": "10.1016/j.physa.2005.05.015",
-   "journal": null,
-   "year": 2005,
-   "date": "2005-04-27",
-   "citations": 3,
-   "type": "article",
-   "inspire_url": "https://inspirehep.net/literature/2992729"
   }
  ]
 }

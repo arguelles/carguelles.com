@@ -1,4 +1,4 @@
-# Figures shown next to selected papers (research pages and the selected list).
+# Figures shown next to selected papers (research pages, the selected list, and news items with an arxiv id).
 # image: path under assets/; caption: one sentence; credit: who made it; source: file in the arXiv e-print.
 # Rendered from the arXiv sources with scripts/fetch_arxiv_figures.py. Always quote arXiv ids.
 - arxiv: '2405.17623'
@@ -146,3 +146,23 @@
   caption: 'The neutrino mass states with a fourth, mostly sterile state: the picture behind light sterile neutrino searches.'
   credit: Figure from the article
   source: 02_neutrino_order_4.png
+- arxiv: '2212.00737'
+  image: img/papers/2212.00737.jpg
+  caption: Neutrinos from distant active galaxies reach IceCube after crossing a baseline where tiny pseudo-Dirac mass splittings would show.
+  credit: Figure from the article
+  source: 00_p1_art_v1.png
+- arxiv: '2211.02666'
+  image: img/papers/2211.02666.jpg
+  caption: The atmospheric-neutrino experiments that will together record a million events this decade.
+  credit: Figure from the article
+  source: 00_experiments_new.png
+- arxiv: '2112.06937'
+  image: img/papers/2112.06937.jpg
+  caption: Tau neutrinos interacting in the Earth produce taus that emerge and decay in the atmosphere, to be seen by air-shower detectors in the Andes.
+  credit: 'Illustration: Jack Pairin'
+  source: 00_Diagram-1_Draft-5_Llamas.png
+- arxiv: '2502.12070'
+  image: img/papers/2502.12070.jpg
+  caption: Upper limit on superluminal neutrino velocity from KM3-230213A, as a function of the propagation distance.
+  credit: Figure from the article
+  source: 00_limits-zoomin.png

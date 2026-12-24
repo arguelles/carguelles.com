@@ -59,3 +59,12 @@ def test_write_json_sorted(tmp_path):
 def test_clean_title_strips_mathml():
     raw = 'When <math display="inline"><mi>C</mi><mi>P</mi><mi>T</mi></math> violation hides'
     assert clean_title(raw) == "When CPT violation hides"
+
+
+def test_excluded_ids_are_dropped(tmp_path, monkeypatch):
+    from scripts.fetch_inspire import apply_exclusions
+    pubs = [{"id": 1, "title": "mine"}, {"id": 2992729, "title": "not mine"}]
+    excl = tmp_path / "publications_exclude.yaml"
+    excl.write_text("- id: 2992729\n  reason: different author\n")
+    kept = apply_exclusions(pubs, excl)
+    assert [p["id"] for p in kept] == [1]

@@ -20,3 +20,10 @@ def test_news_single_page(html):
 def test_rss_exists(site):
     assert (site / "index.xml").exists()
     assert b"<item>" in (site / "index.xml").read_bytes()
+
+
+def test_result_items_show_figure(html):
+    rows = html("news/index.html").select(".news-list .row.is-result")
+    assert len(rows) >= 4
+    assert all(r.select_one(".news-fig img") for r in rows)
+    assert html("index.html").select_one(".news-list .row.is-result .news-fig img")

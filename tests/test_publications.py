@@ -1,7 +1,8 @@
 def test_publications_page(html):
     h = html("publications/index.html")
-    assert h.select_one("#selected h3").get_text(strip=True) == "Particle physics"
-    assert "Where Are We With Light Sterile Neutrinos?" in h.select_one("#selected").get_text()
+    assert h.select_one("#selected h3").get_text(strip=True) == "Most significant"
+    assert "KM3-230213A" in h.select_one("#selected").get_text()
+    assert "ultra-high-energy cosmic neutrino" in h.select_one("#selected").get_text().lower()
     years = [x.get_text(strip=True) for x in h.select("#all h3.year")]
     assert years[0] >= "2026"
     assert years == sorted(years, reverse=True)

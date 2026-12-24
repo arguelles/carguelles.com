@@ -14,6 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
+import yaml
 
 RECID = 1074902
 API = "https://inspirehep.net/api/literature"
@@ -32,6 +33,7 @@ FIELDS = ",".join(
         "document_type",
     ]
 )
+EXCLUDE_FILE = Path("data/publications_exclude.yaml")
 MAX_FULL_AUTHORS = 10
 TRUNCATED_AUTHORS = 3
 
@@ -125,6 +127,15 @@ def normalize(record: dict) -> dict:
     }
 
 
+def apply_exclusions(pubs: list[dict], path: Path = EXCLUDE_FILE) -> list[dict]:
+    """Drop records listed in data/publications_exclude.yaml (INSPIRE control numbers that are not Carlos's)."""
+    if not path.exists():
+        return pubs
+    entries = yaml.safe_load(path.read_text(encoding="utf-8")) or []
+    excluded = {int(e["id"]) for e in entries if e.get("id")}
+    return [p for p in pubs if int(p["id"]) not in excluded]
+
+
 def write_json(pubs: list[dict], path: Path) -> None:
     items = sorted(pubs, key=lambda p: p.get("date") or "", reverse=True)
     payload = {
@@ -139,7 +150,7 @@ def main(out: Path = Path("data/publications.json")) -> None:
     try:
         with requests.Session() as session:
             records = fetch_all(RECID, session)
-        pubs = [normalize(r) for r in records]
+        pubs = apply_exclusions([normalize(r) for r in records])
         existing = 0
         if out.exists():
             try:

@@ -14,7 +14,7 @@
 
 <section class="band">
   <div class="wrap">
-    <div class="sec-head"><h2>News</h2><a href="{{ "news/" | relLangURL }}">Archive →</a></div>
+    <div class="sec-head"><h2>News &amp; recent results</h2><a href="{{ "news/" | relLangURL }}">Archive →</a></div>
     {{ partial "news-list.html" (dict "pages" (first 4 (site.GetPage "/news").Pages.ByDate.Reverse)) }}
   </div>
 </section>
