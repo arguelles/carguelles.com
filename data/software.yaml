@@ -1,0 +1,30 @@
+# Open-source software. repo is "owner/name" on GitHub; stars come from data/stars.json.
+- name: nuSQuIDS
+  repo: arguelles/nuSQuIDS
+  description: Neutrino propagation through matter with oscillations, interactions and new physics, for any energy and baseline.
+  role: Lead author and maintainer
+  paper: "2112.13804"
+- name: SQuIDS
+  repo: jsalvado/SQuIDS
+  description: Simple Quantum Integro-Differential Solver, the density-matrix engine under nuSQuIDS.
+  role: Co-author
+  paper: "1412.3832"
+- name: GollumFit
+  repo: Harvard-Neutrino/GollumFit
+  description: Binned-likelihood analysis framework for neutrino telescopes, with fast Monte Carlo reweighting.
+  role: Main contributor
+- name: Prometheus
+  repo: Harvard-Neutrino/prometheus
+  description: Open-source simulation of neutrino telescopes in ice and water.
+  role: Group project
+  paper: "2304.14526"
+- name: LeptonInjector
+  repo: Harvard-Neutrino/LeptonInjector
+  description: Neutrino event generator and weighter for neutrino observatories.
+  role: Co-author and maintainer
+  paper: "2012.10449"
+- name: TauRunner
+  repo: icecube/TauRunner
+  description: Propagation of neutral and charged leptons through the Earth, including tau regeneration.
+  role: Co-author
+  paper: "2110.14662"

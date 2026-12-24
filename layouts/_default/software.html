@@ -1,0 +1,26 @@
+{{ define "main" }}
+{{ $stars := hugo.Data.stars }}
+{{ $items := hugo.Data.publications.items }}
+<div class="wrap">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    <div class="prose">{{ .Content }}</div>
+  </header>
+  <div class="software-grid">
+    {{ range hugo.Data.software }}
+    <div class="software-card" data-repo="{{ .repo }}">
+      <div class="sw-head">
+        <h3><a href="https://github.com/{{ .repo }}">{{ .name }}</a></h3>
+        <span class="stars" title="GitHub stars">★ {{ index $stars .repo | default 0 }}</span>
+      </div>
+      <p>{{ .description }}</p>
+      <div class="sw-meta">
+        <span class="chip">{{ .role }}</span>
+        {{ with .paper }}{{ with where $items "arxiv" . }}<a class="pub-badge" href="https://arxiv.org/abs/{{ (index . 0).arxiv }}">paper</a>{{ end }}{{ end }}
+        <a class="sw-link" href="https://github.com/{{ .repo }}">github.com/{{ .repo }}</a>
+      </div>
+    </div>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

@@ -1,0 +1,31 @@
+positions:
+  - start: 2026
+    end: null
+    title: Associate Professor of Physics
+    org: Harvard University
+  - start: 2020
+    end: 2026
+    title: Assistant Professor of Physics
+    org: Harvard University
+  - start: 2015
+    end: 2020
+    title: Postdoctoral Research Associate
+    org: Massachusetts Institute of Technology, with Janet Conrad
+  - start: 2012
+    end: 2015
+    title: Research Assistant
+    org: University of Wisconsin–Madison, with Francis Halzen
+  - start: 2010
+    end: 2012
+    title: Research Assistant
+    org: Pontificia Universidad Católica del Perú, with Alberto Gago
+education:
+  - years: 2012–2015
+    degree: PhD in Physics
+    org: University of Wisconsin–Madison
+  - years: 2009–2012
+    degree: MSc in Physics
+    org: Pontificia Universidad Católica del Perú
+  - years: 2004–2008
+    degree: BSc in Physics
+    org: Pontificia Universidad Católica del Perú

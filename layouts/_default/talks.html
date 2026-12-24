@@ -1,0 +1,44 @@
+{{ define "main" }}
+{{ $talks := hugo.Data.talks }}
+{{ $kinds := dict "invited_plenary" "Invited plenary" "plenary" "Plenary" "invited_parallel" "Invited talk" "parallel" "Talk" "poster" "Poster" }}
+{{ $conf := where $talks "kind" "in" (slice "invited_plenary" "plenary" "invited_parallel" "parallel" "poster") }}
+{{ $sem := where $talks "kind" "in" (slice "colloquium" "seminar") }}
+<div class="wrap">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    <div class="prose">{{ .Content }}</div>
+    <div class="stats">
+      <div class="stat"><b>{{ len (where $talks "kind" "invited_plenary") }}</b><span>invited plenary talks</span></div>
+      <div class="stat"><b>{{ len (where $talks "kind" "colloquium") }}</b><span>colloquia</span></div>
+      <div class="stat"><b>{{ len (where $talks "kind" "seminar") }}</b><span>seminars</span></div>
+    </div>
+  </header>
+
+  <section class="band">
+    <div class="sec-head"><h2>Conferences and workshops</h2></div>
+    {{ $years := slice }}{{ range $conf }}{{ $years = $years | append .year }}{{ end }}
+    {{ range $y := sort ($years | uniq) "value" "desc" }}
+    <h2 class="year">{{ $y }}</h2>
+    <ul class="talk-list">
+      {{ range where $conf "year" $y }}
+      <li><span class="kind kind-{{ .kind }}">{{ index $kinds .kind }}</span><b>{{ .title }}</b>{{ with .venue }}, {{ . }}{{ end }}{{ with .place }} <span class="place">· {{ . }}</span>{{ end }}</li>
+      {{ end }}
+    </ul>
+    {{ end }}
+  </section>
+
+  <section class="band">
+    <div class="sec-head"><h2>Colloquia and seminars</h2></div>
+    {{ $years := slice }}{{ range $sem }}{{ $years = $years | append .year }}{{ end }}
+    <dl class="sem-list">
+    {{ range $y := sort ($years | uniq) "value" "desc" }}
+      <dt>{{ $y }}</dt>
+      <dd>
+        {{ with where (where $sem "year" $y) "kind" "colloquium" }}<span class="kind">Colloquia</span> {{ delimit (apply . "index" "." "venue") "; " }}.{{ end }}
+        {{ with where (where $sem "year" $y) "kind" "seminar" }}<span class="kind">Seminars</span> {{ delimit (apply . "index" "." "venue") "; " }}.{{ end }}
+      </dd>
+    {{ end }}
+    </dl>
+  </section>
+</div>
+{{ end }}

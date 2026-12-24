@@ -1,0 +1,955 @@
+# Talks, from the CV. kind: invited_plenary | plenary | invited_parallel | parallel | poster | colloquium | seminar
+- year: 2026
+  month: 12
+  kind: invited_plenary
+  title: Neutrinos in the Multi-Messenger Era
+  venue: ''
+  place: Louvain-la-Neuve, Belgium
+- year: 2026
+  month: 10
+  kind: invited_plenary
+  title: IceCube Particle Astrophysics Symposium (IPA)
+  venue: ''
+  place: Madison, USA
+- year: 2026
+  month: 9
+  kind: invited_plenary
+  title: LHC Days in Split
+  venue: ''
+  place: Hvar, Croatia
+- year: 2026
+  month: 5
+  kind: invited_plenary
+  title: 24th Conference on Flavor Physics and CP Violation (FPCP)
+  venue: ''
+  place: Germany
+- year: 2026
+  month: 1
+  kind: invited_plenary
+  title: NuPhys 2026
+  venue: ''
+  place: London, UK
+- year: 2025
+  month: null
+  kind: invited_plenary
+  title: XXXIX Encontro de Física do Norte e Nordeste (EFNNE)
+  venue: ''
+  place: Brazil
+- year: 2025
+  month: 8
+  kind: invited_plenary
+  title: Lepton Photon
+  venue: ''
+  place: Madison, USA
+- year: 2025
+  month: 6
+  kind: invited_plenary
+  title: 23rd Conference on Flavor Physics and CP Violation
+  venue: ''
+  place: Cincinnati, USA
+- year: 2025
+  month: 5
+  kind: invited_plenary
+  title: Tenth Meeting on CPT and Lorentz Symmetry
+  venue: ''
+  place: Cincinnati, USA
+- year: 2024
+  month: 7
+  kind: invited_plenary
+  title: Invisibles Workshop
+  venue: ''
+  place: Bologna, Italy
+- year: 2024
+  month: 5
+  kind: invited_plenary
+  title: APS Division of Particles and Fields (DPF)
+  venue: ''
+  place: Pittsburgh, USA
+- year: 2023
+  month: 10
+  kind: invited_plenary
+  title: Quantum Latino
+  venue: ''
+  place: Lima, Peru
+- year: 2023
+  month: 8
+  kind: invited_plenary
+  title: ICRC 2023, neutrino rapporteur talk
+  venue: ''
+  place: Nagoya, Japan
+- year: 2023
+  month: 1
+  kind: invited_plenary
+  title: ENCEFIS V
+  venue: Universidad Nacional de San Antonio Abad del Cusco
+  place: Cusco, Peru
+- year: 2022
+  month: 12
+  kind: invited_plenary
+  title: IFT Christmas Workshop
+  venue: Instituto de Física Teórica
+  place: Madrid, Spain
+- year: 2022
+  month: 11
+  kind: invited_plenary
+  title: 'Dark Interactions: New Perspectives'
+  venue: Brookhaven National Laboratory
+  place: USA
+- year: 2022
+  month: 9
+  kind: invited_plenary
+  title: Baryon and Lepton Number Violation
+  venue: ''
+  place: Kingston, Canada
+- year: 2022
+  month: 8
+  kind: invited_plenary
+  title: TeVPA
+  venue: ''
+  place: Kingston, Canada
+- year: 2022
+  month: 5
+  kind: invited_plenary
+  title: Neutrino 2022
+  venue: ''
+  place: Seoul, Korea
+- year: 2022
+  month: 5
+  kind: invited_plenary
+  title: Ninth Meeting on CPT and Lorentz Symmetry
+  venue: ''
+  place: Bloomington, USA
+- year: 2021
+  month: 9
+  kind: invited_plenary
+  title: NuFACT
+  venue: ''
+  place: Cagliari, Italy
+- year: 2021
+  month: 9
+  kind: invited_plenary
+  title: NuTau 2021
+  venue: Brookhaven National Laboratory
+  place: USA
+- year: 2018
+  month: 8
+  kind: invited_plenary
+  title: TeVPA 2018
+  venue: ''
+  place: Berlin, Germany
+- year: 2019
+  month: 5
+  kind: plenary
+  title: Eighth Meeting on CPT and Lorentz Symmetry
+  venue: ''
+  place: Bloomington, USA
+- year: 2018
+  month: 8
+  kind: plenary
+  title: NuFACT
+  venue: ''
+  place: Blacksburg, USA
+- year: 2017
+  month: 6
+  kind: plenary
+  title: Rencontres du Vietnam
+  venue: ''
+  place: Quy Nhon, Vietnam
+- year: 2016
+  month: 6
+  kind: plenary
+  title: Seventh Meeting on CPT and Lorentz Symmetry
+  venue: ''
+  place: Bloomington, USA
+- year: 2026
+  month: 11
+  kind: invited_parallel
+  title: Harvard Faculty of Arts and Sciences Symposium
+  venue: ''
+  place: Cambridge, USA
+- year: 2026
+  month: 5
+  kind: invited_parallel
+  title: Mitchell Conference on Collider, Dark Matter, and Neutrino Physics
+  venue: ''
+  place: College Station, USA
+- year: 2025
+  month: 5
+  kind: invited_parallel
+  title: Neutrino Experiment and Theory Workshop
+  venue: ''
+  place: Fort Collins, USA
+- year: 2025
+  month: 3
+  kind: invited_parallel
+  title: 'FestiGago: conference in honour of Alberto Gago'
+  venue: ''
+  place: Lima, Peru
+- year: 2024
+  month: 12
+  kind: invited_parallel
+  title: Cosmic Rays and Neutrinos in the Multi-messenger Era
+  venue: ''
+  place: Paris, France
+- year: 2024
+  month: 12
+  kind: invited_parallel
+  title: 'Atmospheric Neutrinos: Experiments and Phenomenology'
+  venue: ''
+  place: Valencia, Spain
+- year: 2024
+  month: 7
+  kind: invited_parallel
+  title: Extragalactic and Galactic Neutrino Astronomy
+  venue: ''
+  place: Stockholm, Sweden
+- year: 2024
+  month: 7
+  kind: invited_parallel
+  title: Neutrino Frontiers
+  venue: ''
+  place: Florence, Italy
+- year: 2024
+  month: 5
+  kind: invited_parallel
+  title: 'Neutrino Scattering: Theory, Experiment, Phenomenology'
+  venue: ''
+  place: remote, China
+- year: 2024
+  month: 4
+  kind: invited_parallel
+  title: 2nd Short-Baseline Experiment–Theory Workshop
+  venue: ''
+  place: Santa Fe, USA
+- year: 2024
+  month: 1
+  kind: invited_parallel
+  title: Harvard Data Science Workshop
+  venue: ''
+  place: Cambridge, USA
+- year: 2023
+  month: 7
+  kind: invited_parallel
+  title: CETUP meeting
+  venue: ''
+  place: Lead, USA
+- year: 2022
+  month: 11
+  kind: invited_parallel
+  title: Neutrinos in the Multi-Messenger Era
+  venue: ''
+  place: Louvain-la-Neuve, Belgium
+- year: 2022
+  month: 10
+  kind: invited_parallel
+  title: Atracción de colaboraciones científicas al Perú
+  venue: ''
+  place: Arequipa, Peru
+- year: 2022
+  month: 6
+  kind: invited_parallel
+  title: Neutrino Theory Network Workshop
+  venue: Fermilab
+  place: Batavia, USA
+- year: 2022
+  month: 4
+  kind: invited_parallel
+  title: Interplay of Fundamental Physics and Machine Learning
+  venue: Aspen Center for Physics
+  place: Aspen, USA
+- year: 2022
+  month: 4
+  kind: invited_parallel
+  title: Mitchell Conference on Collider, Dark Matter, and Neutrino Physics
+  venue: ''
+  place: College Station, USA
+- year: 2022
+  month: 4
+  kind: invited_parallel
+  title: APS April Meeting
+  venue: ''
+  place: New York, USA
+- year: 2022
+  month: 3
+  kind: invited_parallel
+  title: New Methods and Ideas at the Frontiers of Particle Physics
+  venue: Aspen Center for Physics
+  place: Aspen, USA
+- year: 2022
+  month: 3
+  kind: invited_parallel
+  title: Interdisciplinary Developments in Neutrino Physics
+  venue: KITP
+  place: Santa Barbara, USA
+- year: 2021
+  month: 7
+  kind: invited_parallel
+  title: Sterile Neutrino Search at Underground Detectors
+  venue: Institute for Basic Science
+  place: Korea
+- year: 2021
+  month: 4
+  kind: invited_parallel
+  title: APS April Meeting
+  venue: ''
+  place: online
+- year: 2021
+  month: 3
+  kind: invited_parallel
+  title: Interplay of Neutrino and Dark Matter Experiments and Exotic Searches
+  venue: ''
+  place: Nagoya, Japan
+- year: 2019
+  month: 10
+  kind: invited_parallel
+  title: Neutrino Platform Week
+  venue: CERN
+  place: Geneva, Switzerland
+- year: 2019
+  month: 9
+  kind: invited_parallel
+  title: NEPLES
+  venue: KIAS
+  place: Seoul, Korea
+- year: 2019
+  month: 6
+  kind: invited_parallel
+  title: Rencontres de Blois
+  venue: ''
+  place: Blois, France
+- year: 2019
+  month: 6
+  kind: invited_parallel
+  title: Workshop on Non-standard Interactions in Neutrino Experiments
+  venue: ''
+  place: St. Louis, USA
+- year: 2018
+  month: 6
+  kind: invited_parallel
+  title: PANE
+  venue: ICTP
+  place: Trieste, Italy
+- year: 2017
+  month: 3
+  kind: invited_parallel
+  title: PINS
+  venue: SLAC
+  place: Menlo Park, USA
+- year: 2017
+  month: 1
+  kind: invited_parallel
+  title: APS April Meeting
+  venue: ''
+  place: Washington, DC, USA
+- year: 2016
+  month: 9
+  kind: invited_parallel
+  title: TeVPA
+  venue: CERN
+  place: Geneva, Switzerland
+- year: 2016
+  month: 4
+  kind: invited_parallel
+  title: APS April Meeting
+  venue: ''
+  place: Salt Lake City, USA
+- year: 2026
+  month: 9
+  kind: parallel
+  title: TeVPA (two talks)
+  venue: ''
+  place: Tendo, Japan
+- year: 2026
+  month: 1
+  kind: parallel
+  title: NuPhys 2026
+  venue: ''
+  place: London, UK
+- year: 2025
+  month: 7
+  kind: parallel
+  title: 39th International Cosmic Ray Conference
+  venue: ''
+  place: Geneva, Switzerland
+- year: 2020
+  month: 5
+  kind: parallel
+  title: Phenomenology 2020 Symposium
+  venue: ''
+  place: Pittsburgh, USA
+- year: 2019
+  month: 10
+  kind: parallel
+  title: PPNT
+  venue: ''
+  place: Uppsala, Sweden
+- year: 2017
+  month: 8
+  kind: parallel
+  title: TeVPA
+  venue: ''
+  place: Columbus, USA
+- year: 2017
+  month: 7
+  kind: parallel
+  title: VietNus
+  venue: ''
+  place: Quy Nhon, Vietnam
+- year: 2017
+  month: 5
+  kind: parallel
+  title: IPA
+  venue: ''
+  place: Madison, USA
+- year: 2017
+  month: 1
+  kind: parallel
+  title: APS April Meeting
+  venue: ''
+  place: Washington, DC, USA
+- year: 2016
+  month: 12
+  kind: parallel
+  title: Astroparticle Physics at Ecuador
+  venue: ''
+  place: Quito, Ecuador
+- year: 2016
+  month: 9
+  kind: parallel
+  title: TeVPA
+  venue: ''
+  place: Geneva, Switzerland
+- year: 2016
+  month: 8
+  kind: parallel
+  title: ICHEP
+  venue: ''
+  place: Chicago, USA
+- year: 2015
+  month: 9
+  kind: parallel
+  title: Very Large Volume Neutrino Telescopes
+  venue: ''
+  place: Rome, Italy
+- year: 2015
+  month: 6
+  kind: parallel
+  title: Weak Interactions and Neutrinos
+  venue: ''
+  place: Heidelberg, Germany
+- year: 2012
+  month: 3
+  kind: parallel
+  title: 'PASI: Exploring the Terascale and Beyond'
+  venue: ''
+  place: Buenos Aires, Argentina
+- year: 2026
+  month: null
+  kind: poster
+  title: U.S. Frontiers of Science Symposium
+  venue: ''
+  place: USA
+- year: 2026
+  month: null
+  kind: poster
+  title: Neutrino 2026
+  venue: ''
+  place: ''
+- year: 2024
+  month: 6
+  kind: poster
+  title: Neutrino 2024
+  venue: ''
+  place: Milan, Italy
+- year: 2020
+  month: 6
+  kind: poster
+  title: Neutrino 2020
+  venue: ''
+  place: Chicago, USA
+- year: 2019
+  month: 7
+  kind: poster
+  title: 36th International Cosmic Ray Conference
+  venue: ''
+  place: Madison, USA
+- year: 2018
+  month: 7
+  kind: poster
+  title: Neutrino 2018
+  venue: ''
+  place: Heidelberg, Germany
+- year: 2016
+  month: 7
+  kind: poster
+  title: Neutrino 2016
+  venue: ''
+  place: London, UK
+- year: 2015
+  month: 6
+  kind: poster
+  title: Invisibles
+  venue: ''
+  place: Madrid, Spain
+- year: 2010
+  month: 12
+  kind: poster
+  title: VII Simposio Latinoamericano de Física de Altas Energías
+  venue: ''
+  place: Valparaíso, Chile
+- year: 2026
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Boston University
+  place: ''
+- year: 2026
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Harish-Chandra Research Institute, Prayagraj
+  place: ''
+- year: 2025
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Massachusetts Institute of Technology
+  place: ''
+- year: 2025
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Washington University in St. Louis
+  place: ''
+- year: 2025
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Harvard University
+  place: ''
+- year: 2025
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: NASA Goddard Scientific Colloquium
+  place: ''
+- year: 2025
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: University of Rochester
+  place: ''
+- year: 2025
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Universidad de Colima (virtual)
+  place: ''
+- year: 2024
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: University of Alberta
+  place: ''
+- year: 2024
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: University of Valencia
+  place: ''
+- year: 2024
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Syracuse University
+  place: ''
+- year: 2024
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Pontificia Universidad Católica del Perú
+  place: ''
+- year: 2023
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Harvard University
+  place: ''
+- year: 2023
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: University of Delaware
+  place: ''
+- year: 2023
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Université catholique de Louvain
+  place: ''
+- year: 2023
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: University of New Hampshire
+  place: ''
+- year: 2022
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Queen's University
+  place: ''
+- year: 2022
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Texas A&M University
+  place: ''
+- year: 2022
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Academia Nacional de Ciencias del Perú
+  place: ''
+- year: 2021
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Harvard-Smithsonian Center for Astrophysics
+  place: ''
+- year: 2020
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Case Western Reserve University
+  place: ''
+- year: 2020
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Pabna University of Science and Technology
+  place: ''
+- year: 2019
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Sungkyunkwan University
+  place: ''
+- year: 2019
+  month: null
+  kind: colloquium
+  title: Colloquium
+  venue: Universidade Estadual Paulista and ICTP-SAIFR
+  place: ''
+- year: 2026
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Majorana–Raychaudhuri Seminar (virtual)
+  place: ''
+- year: 2026
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Yale University
+  place: ''
+- year: 2026
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Instituto Geofísico del Perú
+  place: ''
+- year: 2026
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: CONIDA, Peruvian Space Agency
+  place: ''
+- year: 2025
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Sydney CPPC
+  place: ''
+- year: 2025
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Universidad Católica del Norte
+  place: ''
+- year: 2025
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Universidad del Pacífico
+  place: ''
+- year: 2024
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: N3AS
+  place: ''
+- year: 2024
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Colorado State University
+  place: ''
+- year: 2023
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: IFIC Valencia
+  place: ''
+- year: 2023
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: APC Paris
+  place: ''
+- year: 2023
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: ECAP Erlangen
+  place: ''
+- year: 2022
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Columbia University
+  place: ''
+- year: 2022
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Kavli Institute for Theoretical Physics
+  place: ''
+- year: 2022
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Centro Atómico Bariloche
+  place: ''
+- year: 2022
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: University of Massachusetts Amherst
+  place: ''
+- year: 2022
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Fermilab
+  place: ''
+- year: 2022
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Harvard-Smithsonian Center for Astrophysics
+  place: ''
+- year: 2021
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Ohio State University
+  place: ''
+- year: 2021
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Virginia Tech
+  place: ''
+- year: 2021
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: King's College London
+  place: ''
+- year: 2021
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Kavli IPMU
+  place: ''
+- year: 2021
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Boğaziçi University
+  place: ''
+- year: 2020
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Michigan State University
+  place: ''
+- year: 2019
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Université Libre de Bruxelles
+  place: ''
+- year: 2019
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Los Alamos National Laboratory
+  place: ''
+- year: 2019
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Fermilab LPC Physics Forum
+  place: ''
+- year: 2019
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Durham University
+  place: ''
+- year: 2019
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Harvard University
+  place: ''
+- year: 2019
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Massachusetts Institute of Technology
+  place: ''
+- year: 2019
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Rutgers University
+  place: ''
+- year: 2019
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Pontificia Universidad Católica del Perú
+  place: ''
+- year: 2019
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Invisible Network (webinar)
+  place: ''
+- year: 2018
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Niels Bohr Institute
+  place: ''
+- year: 2017
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Massachusetts Institute of Technology
+  place: ''
+- year: 2017
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Wayne State University
+  place: ''
+- year: 2017
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Fermilab Theory Group
+  place: ''
+- year: 2017
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: DESY Zeuthen
+  place: ''
+- year: 2016
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: University of Washington
+  place: ''
+- year: 2016
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Brookhaven National Laboratory
+  place: ''
+- year: 2016
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: IFIC Valencia
+  place: ''
+- year: 2016
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Yale Wright Laboratory
+  place: ''
+- year: 2016
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Caltech
+  place: ''
+- year: 2016
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Columbia University
+  place: ''
+- year: 2016
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: University of Michigan
+  place: ''
+- year: 2016
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: SLAC
+  place: ''
+- year: 2016
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Northwestern University
+  place: ''
+- year: 2016
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Ohio State University
+  place: ''
+- year: 2016
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Latin American Webinars on Physics
+  place: ''
+- year: 2015
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Harvard University
+  place: ''
+- year: 2015
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Massachusetts Institute of Technology
+  place: ''
+- year: 2015
+  month: null
+  kind: seminar
+  title: Seminar
+  venue: Pennsylvania State University
+  place: ''

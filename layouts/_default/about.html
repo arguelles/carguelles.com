@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{ $pos := hugo.Data.positions }}
+<div class="wrap">
+  <header class="page-head">
+    {{ with .Params.kicker }}<div class="kicker">{{ . }}</div>{{ end }}
+    <h1>{{ .Title }}{{ if .Params.draft_review }}<span class="draft-badge">draft</span>{{ end }}</h1>
+  </header>
+  <div class="about-grid">
+    <div class="prose">
+      {{ .Content }}
+      <h2>Collaborations and roles</h2>
+      <ul class="role-list">
+        {{ range hugo.Data.roles }}<li>{{ .label }}{{ with .since }} <span class="since">since {{ . }}</span>{{ end }}</li>{{ end }}
+      </ul>
+    </div>
+    <aside class="about-aside">
+      {{ $img := "" }}{{ with site.Params.portrait }}{{ $img = . }}{{ else }}{{ $img = "img/portrait-placeholder.svg" }}{{ end }}
+      {{ with resources.Get $img }}<img src="{{ .RelPermalink }}" alt="Portrait of Carlos A. Argüelles Delgado" width="400" height="500" loading="lazy">{{ end }}
+      <h3>Positions</h3>
+      <ul class="timeline">
+        {{ range $pos.positions }}<li><span class="when">{{ .start }}–{{ .end | default "" }}</span><b>{{ .title }}</b><span>{{ .org }}</span></li>{{ end }}
+      </ul>
+      <h3>Education</h3>
+      <ul class="timeline">
+        {{ range $pos.education }}<li><span class="when">{{ .years }}</span><b>{{ .degree }}</b><span>{{ .org }}</span></li>{{ end }}
+      </ul>
+      <a class="btn" href="{{ "/cv/" | relLangURL }}">Full CV →</a>
+    </aside>
+  </div>
+</div>
+{{ end }}
