@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© {{ now.Year }} Carlos A. Argüelles Delgado · Department of Physics, Harvard University</span>
+    <span class="links">
+      <a href="https://inspirehep.net/authors/{{ site.Params.inspire_recid }}">INSPIRE</a>
+      <a href="https://orcid.org/{{ site.Params.orcid }}">ORCID</a>
+      <a href="https://github.com/{{ site.Params.github }}">GitHub</a>
+      {{ with site.Params.bluesky }}<a href="{{ . }}">Bluesky</a>{{ end }}
+      <a class="contact-link" data-user="{{ site.Params.email_user }}" data-domain="{{ site.Params.email_domain }}" href="#contact">Email</a>
+    </span>
+  </div>
+</footer>

@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="wrap">
+  <header class="page-head">
+    {{ with .Params.kicker }}<div class="kicker">{{ . }}</div>{{ end }}
+    <h1>{{ .Title }}{{ if .Params.draft_review }}<span class="draft-badge">draft</span>{{ end }}</h1>
+  </header>
+  <div class="page-body prose">
+    {{ .Content }}
+  </div>
+</div>
+{{ end }}
