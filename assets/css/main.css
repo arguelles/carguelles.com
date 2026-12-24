@@ -339,3 +339,11 @@ h2.year { font-family: var(--mono); font-size: 13px; letter-spacing: .14em; colo
 .es-note { margin-top: 24px; font-size: 14px; color: var(--muted); }
 .es-note a { color: var(--crimson); }
 @media (max-width: 900px) { .es-cards { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- publication figure thumbnails ---------- */
+.pub.has-fig { display: grid; grid-template-columns: 168px 1fr; gap: 18px; align-items: start; padding: 16px 0; }
+.pub-fig { display: block; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: #fff; aspect-ratio: 4/3; }
+.pub-fig img { width: 100%; height: 100%; object-fit: contain; padding: 4px; }
+.pub-fig-caption { font-size: 13px; color: var(--muted); margin: 8px 0 0; line-height: 1.45; }
+.pub-fig-credit { font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: #8a8378; }
+@media (max-width: 900px) { .pub.has-fig { grid-template-columns: minmax(0, 1fr); } .pub-fig { max-width: 320px; } }

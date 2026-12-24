@@ -18,7 +18,7 @@
         {{ $id := . }}
         {{ $hits := where $data.items "arxiv" $id }}
         {{ if $hits }}
-          {{ partial "pub-entry.html" (dict "pub" (index $hits 0)) }}
+          {{ partial "pub-entry.html" (dict "pub" (index $hits 0) "figures" true) }}
         {{ else }}
           {{ warnf "selected id not found: %s" $id }}
         {{ end }}
@@ -27,7 +27,7 @@
         {{ $id := . }}
         {{ $hits := where $data.items "id" $id }}
         {{ if $hits }}
-          {{ partial "pub-entry.html" (dict "pub" (index $hits 0)) }}
+          {{ partial "pub-entry.html" (dict "pub" (index $hits 0) "figures" true) }}
         {{ else }}
           {{ warnf "selected id not found: %v" $id }}
         {{ end }}

@@ -32,7 +32,7 @@
         {{ $id := printf "%v" . }}
         {{ $hits := where $items "arxiv" $id }}
         {{ if $hits }}
-          {{ partial "pub-entry.html" (dict "pub" (index $hits 0)) }}
+          {{ partial "pub-entry.html" (dict "pub" (index $hits 0) "figures" true) }}
         {{ else }}
           {{ warnf "selected id not found: %s" $id }}
         {{ end }}

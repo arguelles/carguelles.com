@@ -30,7 +30,9 @@ Push to `main`. The `deploy.yml` workflow builds and publishes the site. Follow 
    press coverage to `data/press.yaml` (with URLs).
 5. Refresh generated data: `pixi run fetch-inspire` and `pixi run fetch-stars`
    (the monthly `inspire.yml` workflow also does this).
-6. Check `data/selected_publications.yaml` for new papers that belong in the selected lists.
+6. Check `data/selected_publications.yaml` for new papers that belong in the selected lists; for new papers on the research pages,
+   run `pixi run python scripts/fetch_arxiv_figures.py --out <Dropbox>/assets-src/arxiv --ids <id>`, pick a figure from the contact sheet,
+   export it to `assets/img/papers/<id>.jpg` and add it to `data/paper_figures.yaml`.
 7. `pixi run test`, then `scripts/screenshots.sh` and look at `screenshots/`.
 8. `python scripts/check_release.py public --allow-drafts` to list remaining placeholders.
 9. Commit and push.

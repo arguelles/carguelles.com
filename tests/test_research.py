@@ -29,3 +29,15 @@ def test_draft_badge(html):
 
 def test_research_overview_has_tiles(html):
     assert len(html("research/index.html").select(".research-tiles .topic")) == 6
+
+
+def test_selected_papers_show_figures(html):
+    h = html("research/telescopes/index.html")
+    figs = h.select(".selected-papers .pub .pub-fig img")
+    assert len(figs) >= 3
+    assert all(f.get("alt") for f in figs)
+    assert h.select_one(".selected-papers .pub.has-fig .pub-fig-credit")
+
+
+def test_publications_selected_show_figures(html):
+    assert len(html("publications/index.html").select("#selected .pub .pub-fig img")) >= 10
