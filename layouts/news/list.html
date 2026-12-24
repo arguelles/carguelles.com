@@ -1,0 +1,16 @@
+{{ define "main" }}
+<div class="wrap">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    <div class="prose">{{ .Content }}</div>
+  </header>
+  <div class="page-body">
+    {{ $pages := .Pages.ByDate.Reverse }}
+    {{ $years := slice }}{{ range $pages }}{{ $years = $years | append .Date.Year }}{{ end }}
+    {{ range $y := $years | uniq }}
+    <h2 class="year">{{ $y }}</h2>
+    {{ partial "news-list.html" (dict "pages" (where $pages "Date.Year" $y)) }}
+    {{ end }}
+  </div>
+</div>
+{{ end }}

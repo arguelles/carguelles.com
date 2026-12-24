@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="wrap">
+  <header class="page-head">
+    <div class="kicker">News · {{ .Date.Format "2 January 2006" }}</div>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.blurb }}<p class="lede">{{ . }}</p>{{ end }}
+  </header>
+  <div class="page-body prose">
+    {{ .Content }}
+    {{ with .Params.link }}<p><a class="btn" href="{{ . }}">Read more →</a></p>{{ end }}
+    <p><a href="{{ "/news/" | relLangURL }}">← All news</a></p>
+  </div>
+</div>
+{{ end }}
