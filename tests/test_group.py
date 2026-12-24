@@ -1,11 +1,14 @@
 def test_members_rendered(html):
     cards = html("group/index.html").select(".person-card")
-    assert cards and cards[0].select_one("h3").get_text(strip=True).startswith("Carlos")
+    assert cards and cards[0].select_one("h3").get_text(strip=True) == "William Thompson"
 
 
-def test_person_without_photo(html):
-    cards = [c for c in html("group/index.html").select(".person-card") if c.get("data-placeholder")]
-    assert cards and "person-placeholder" in cards[0].select_one("img")["src"]
+def test_person_without_photo_shows_initials(html):
+    cards = html("group/index.html").select(".person-card")
+    card = next(c for c in cards if c.select_one("h3").get_text(strip=True) == "Nicholas Kamp")
+    assert card.select_one(".initials span").get_text(strip=True) == "NK"
+    card = next(c for c in cards if c.select_one("h3").get_text(strip=True).startswith("Miaochen"))
+    assert card.select_one(".initials span").get_text(strip=True) == "MJ"
 
 
 def test_alumni_next_optional(html):

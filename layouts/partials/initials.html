@@ -1,0 +1,5 @@
+{{/* Initials tile used when a person has no photo. Context: the person's name (string). */}}
+{{ $words := split (replaceRE `\s*\(.*?\)\s*` " " .) " " }}
+{{ $ini := "" }}
+{{ range $words }}{{ if and . (lt (len $ini) 2) }}{{ $ini = printf "%s%s" $ini (substr . 0 1) }}{{ end }}{{ end }}
+<div class="initials" role="img" aria-label="{{ . }}"><span>{{ $ini }}</span></div>

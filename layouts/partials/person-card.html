@@ -1,9 +1,15 @@
 {{/* One group member. Context: dict with "person" (an entry of data/people.yaml members). */}}
 {{ $p := .person }}
-{{ $src := "img/person-placeholder.svg" }}
-{{ with $p.photo }}{{ if resources.Get . }}{{ $src = . }}{{ end }}{{ end }}
+{{ $photo := "" }}
+{{ with $p.photo }}{{ if resources.Get . }}{{ $photo = . }}{{ end }}{{ end }}
 <div class="person-card"{{ if $p.placeholder }} data-placeholder="true"{{ end }}>
-  <div class="ph">{{ partial "img.html" (dict "src" $src "alt" $p.name "widths" (slice 260 520) "sizes" "(max-width: 900px) 45vw, 260px") }}</div>
+  <div class="ph">
+    {{ if $photo }}
+      {{ partial "img.html" (dict "src" $photo "alt" $p.name "widths" (slice 260 520) "sizes" "(max-width: 900px) 45vw, 260px") }}
+    {{ else }}
+      {{ partial "initials.html" $p.name }}
+    {{ end }}
+  </div>
   <h3>{{ $p.name }}</h3>
   <div class="role">{{ $p.role }}{{ with $p.start }} · since {{ . }}{{ end }}</div>
   {{ with $p.tags }}<div class="tags">{{ range . }}<span class="chip">{{ . }}</span>{{ end }}</div>{{ end }}

@@ -1,0 +1,19 @@
+{{/* Logo wall of affiliations and funders. Context: dict with optional "full" (true on the About page: shows roles). */}}
+{{ $aff := hugo.Data.affiliations }}
+{{ $full := .full }}
+<section class="affiliations band">
+  <div class="wrap">
+    <div class="sec-head"><h2>Affiliations</h2>{{ if not $full }}<a href="{{ "about/" | relLangURL }}">About →</a>{{ end }}</div>
+    <div class="logo-wall">
+      {{ range (append $aff.collaborations $aff.institutes) }}
+        {{ partial "logo-tile.html" (dict "item" . "full" $full) }}
+      {{ end }}
+    </div>
+    <h3 class="wall-sub">Supported by</h3>
+    <div class="logo-wall">
+      {{ range $aff.funders }}
+        {{ partial "logo-tile.html" (dict "item" . "full" $full) }}
+      {{ end }}
+    </div>
+  </div>
+</section>

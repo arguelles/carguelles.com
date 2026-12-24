@@ -1,0 +1,117 @@
+# Grants, from the CV. Listed on the About page under "Funding"; no amounts on the site.
+# current: true keeps a grant in the first block. Order within a block: most recent first.
+- funder: National Science Foundation
+  title: "Mid-scale RI-1: Developing the Next Generation Facility for High Energy Cosmic Neutrinos: IceCube-Gen2"
+  years: 2027–2029
+  role: PI of the Harvard subaward (lead institution University of Wisconsin–Madison)
+  current: true
+- funder: National Science Foundation
+  title: "AI Institute for Artificial Intelligence and Fundamental Interactions (IAIFI), renewal"
+  years: 2026–2031
+  role: Senior investigator (through MIT)
+  current: true
+- funder: Salata Institute for Climate and Sustainability
+  title: "A Neutrino Telescope as a Stratospheric Thermometer: Establishing a New Long-Term Climate Record over Antarctica"
+  years: 2026–2027
+  role: PI
+  current: true
+- funder: Research Corporation for Science Advancement
+  title: "Probing the Nature of Mass with Neutrino Telescopes"
+  years: 2026–2027
+  role: PI
+  current: true
+- funder: U.S. Department of Energy
+  title: "Quantum-Enhanced Data Analysis for High-Energy Physics: Leveraging NISQ Algorithms for Efficient Data Compression and Machine Learning Applications"
+  years: 2026–2028
+  role: Co-investigator
+  current: true
+- funder: Heising-Simons Foundation
+  title: "Shaping the Future of High-Energy Neutrino Astronomy: A Summer School and Instructor Training Program"
+  years: 2026–2027
+  role: PI
+  current: true
+- funder: Harvard FAS Dean's Competitive Fund for Promising Scholarship
+  title: "Growing TAMBO Beyond Neutrino Astronomy"
+  years: 2026–
+  role: PI
+  current: true
+- funder: John Templeton Foundation
+  title: "TAMBO: Spearheading Neutrino Astrophysics and Responsible High-Energy Physics"
+  years: 2025–2028
+  role: PI
+  current: true
+- funder: CIFAR
+  title: "Earth and Mars Neutrino Tomography: Probing Planetary Interiors with High-Energy Messengers"
+  years: 2025–2027
+  role: Azrieli Global Scholar
+  current: true
+- funder: Research Corporation for Science Advancement
+  title: Cottrell Scholar Award
+  years: 2024–2027
+  role: PI
+  current: true
+- funder: David and Lucile Packard Foundation
+  title: Packard Fellowship for Science and Engineering
+  years: 2023–2028
+  role: Fellow
+  current: true
+- funder: National Science Foundation
+  title: "CAREER: Towards Particle Physics Discoveries With Double Cascades in IceCube and Beyond"
+  years: 2023–2028
+  role: PI
+  current: true
+- funder: National Science Foundation
+  title: "Beyond Standard Model Searches Using the IceCube Neutrino Telescope"
+  years: 2023–2026
+  role: PI on collaborative grant
+  current: false
+- funder: Harvard–UTEC Research Seed Fund
+  title: "Developing Prototype Detectors for a Peruvian Neutrino Observatory in the Andes"
+  years: 2023–2024
+  role: PI, with Jimmy Tarrillo
+  current: false
+- funder: Harvard Radcliffe Institute Accelerator Workshop Program
+  title: "Equitable Astrophysics in Underserved Communities"
+  years: 2023–2024
+  role: Main organizer
+  current: false
+- funder: Salata Institute for Climate and Sustainability
+  title: "Improving Ice Flow Models with a Cubic Kilometer of Instrumented South Pole Ice"
+  years: 2023–2024
+  role: PI
+  current: false
+- funder: Harvard FAS Dean's Competitive Fund for Promising Scholarship
+  title: "TAMBO: Pioneering New Frontiers in Neutrino Astronomy"
+  years: 2023–
+  role: PI
+  current: false
+- funder: Harvard FAS Dean's Competitive Fund for Promising Scholarship
+  title: "Improving Event Reconstruction in Current and Next-Generation Neutrino Observatories"
+  years: 2023–
+  role: PI
+  current: false
+- funder: William F. Milton Fund
+  title: "Towards Observing the Galactic Center in Neutrinos: A Tau Neutrino Observatory in the Peruvian Andes"
+  years: 2022
+  role: PI
+  current: false
+- funder: Harvard FAS Dean's Competitive Fund for Promising Scholarship
+  title: "Discovering Unexpected Patterns with Classical and Quantum Computers"
+  years: 2022–
+  role: PI
+  current: false
+- funder: National Science Foundation
+  title: "The NSF AI Institute for Artificial Intelligence and Fundamental Interactions (IAIFI)"
+  years: 2021–2027
+  role: Senior investigator (through MIT)
+  current: false
+- funder: Alfred P. Sloan Foundation
+  title: Sloan Research Fellowship
+  years: 2021–2022
+  role: Fellow
+  current: false
+- funder: Harvard FAS Dean's Competitive Fund for Promising Scholarship
+  title: "Opening a New Window into the Universe in the Andes"
+  years: 2021–
+  role: PI
+  current: false

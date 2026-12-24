@@ -1,0 +1,12 @@
+{{/* One tile of the logo wall. Context: dict "item" (entry of data/affiliations.yaml), "full" (show role). */}}
+{{ $i := .item }}
+<a class="logo-tile" href="{{ $i.url }}" title="{{ $i.name }}" rel="noopener">
+  {{ with $i.logo }}
+    {{ with resources.Get . }}
+      <img src="{{ .RelPermalink }}" alt="{{ $i.name }}" loading="lazy"{{ if ne .MediaType.SubType "svg" }} width="{{ .Width }}" height="{{ .Height }}"{{ end }}>
+    {{ end }}
+  {{ else }}
+    <span class="wordmark" aria-label="{{ $i.name }}">{{ $i.short }}</span>
+  {{ end }}
+  {{ if .full }}<span class="logo-role">{{ $i.short }}{{ with $i.role }} · {{ . }}{{ end }}{{ with $i.since }} · since {{ . }}{{ end }}</span>{{ end }}
+</a>

@@ -1,5 +1,7 @@
 {{ define "main" }}
 {{ $pos := hugo.Data.positions }}
+{{ $lead := hugo.Data.leadership }}
+{{ $grants := hugo.Data.grants }}
 <div class="wrap">
   <header class="page-head">
     {{ with .Params.kicker }}<div class="kicker">{{ . }}</div>{{ end }}
@@ -8,10 +10,41 @@
   <div class="about-grid">
     <div class="prose">
       {{ .Content }}
-      <h2>Collaborations and roles</h2>
-      <ul class="role-list">
-        {{ range hugo.Data.roles }}<li>{{ .label }}{{ with .since }} <span class="since">since {{ . }}</span>{{ end }}</li>{{ end }}
-      </ul>
+
+      <section id="leadership">
+        <h2>Leadership and service</h2>
+        <ul class="lead-list">
+          {{ range $lead.current }}
+          <li><b>{{ .title }}</b>, {{ .org }} <span class="since">{{ .start }}–</span>{{ with .note }}<br><span class="note">{{ . }}</span>{{ end }}</li>
+          {{ end }}
+        </ul>
+        <details class="past">
+          <summary>Earlier roles</summary>
+          <ul class="lead-list">
+            {{ range $lead.past }}
+            <li><b>{{ .title }}</b>, {{ .org }} <span class="since">{{ .start }}–{{ .end }}</span></li>
+            {{ end }}
+          </ul>
+        </details>
+      </section>
+
+      <section id="funding">
+        <h2>Funding</h2>
+        <p>The group's work is supported by the agencies and foundations below. Current awards:</p>
+        <ul class="grant-list">
+          {{ range where $grants "current" true }}
+          <li><b>{{ .funder }}</b> — {{ .title }} <span class="since">{{ .years }}{{ with .role }} · {{ . }}{{ end }}</span></li>
+          {{ end }}
+        </ul>
+        <details class="past">
+          <summary>Completed awards</summary>
+          <ul class="grant-list">
+            {{ range where $grants "current" false }}
+            <li><b>{{ .funder }}</b> — {{ .title }} <span class="since">{{ .years }}{{ with .role }} · {{ . }}{{ end }}</span></li>
+            {{ end }}
+          </ul>
+        </details>
+      </section>
     </div>
     <aside class="about-aside">
       {{ $img := "" }}{{ with site.Params.portrait }}{{ $img = . }}{{ else }}{{ $img = "img/portrait-placeholder.svg" }}{{ end }}
@@ -24,8 +57,13 @@
       <ul class="timeline">
         {{ range $pos.education }}<li><span class="when">{{ .years }}</span><b>{{ .degree }}</b><span>{{ .org }}</span></li>{{ end }}
       </ul>
+      <h3>Collaborations and roles</h3>
+      <ul class="role-list">
+        {{ range hugo.Data.roles }}<li>{{ .label }}{{ with .since }} <span class="since">since {{ . }}</span>{{ end }}</li>{{ end }}
+      </ul>
       <a class="btn" href="{{ "cv/" | relLangURL }}">Full CV →</a>
     </aside>
   </div>
 </div>
+{{ partial "affiliations.html" (dict "full" true) }}
 {{ end }}

@@ -1,0 +1,58 @@
+# Scientific leadership and service, from the CV. Shown on the About page. end: null means ongoing.
+current:
+  - title: Principal investigator and spokesperson
+    org: TAMBO
+    start: 2021
+    end: null
+    note: PI of the TAMBO Phase 1 construction grant since 2025.
+  - title: Convener, Fundamental Particle Physics working group
+    org: IceCube Collaboration
+    start: 2026
+    end: null
+  - title: Member of the Consejo Consultivo (Advisory Council)
+    org: Peruvian Congress, Commission on Science, Innovation, Technology and Digital Society
+    start: 2026
+    end: null
+  - title: IceCube representative on the board
+    org: Global Neutrino Network
+    start: 2025
+    end: null
+    note: The board coordinates the activities of the network of neutrino telescopes.
+  - title: Organizer of the Global Neutrino Network journal club
+    org: IceCube, KM3NeT, ANTARES and Baikal-GVD
+    start: 2026
+    end: null
+  - title: Member, IceCube-Gen2 Collaboration Committee
+    org: IceCube Collaboration
+    start: 2023
+    end: null
+  - title: Senior member and steering committee member
+    org: NSF AI Institute for Artificial Intelligence and Fundamental Interactions (IAIFI)
+    start: 2023
+    end: null
+    note: Chair of the committee for public engagement (2023–2024); fellowship committee (2024–2026).
+past:
+  - title: Convener, Beyond the Standard Model working group
+    org: IceCube Collaboration
+    start: 2022
+    end: 2025
+  - title: Technical lead, Beyond the Standard Model working group
+    org: IceCube Collaboration
+    start: 2018
+    end: 2022
+  - title: Founding member, Diversity working group
+    org: IceCube Collaboration
+    start: 2017
+    end: 2025
+  - title: Severo Ochoa Associate
+    org: Instituto de Física Teórica, Madrid
+    start: 2022
+    end: 2023
+  - title: Editor and main contributor, white papers on light sterile neutrinos and on astrophysical neutrino flavor
+    org: Snowmass 2021 community planning exercise
+    start: 2020
+    end: 2022
+  - title: IAIFI affiliate member
+    org: NSF AI Institute for Artificial Intelligence and Fundamental Interactions
+    start: 2021
+    end: 2023

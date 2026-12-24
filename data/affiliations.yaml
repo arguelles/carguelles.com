@@ -1,0 +1,96 @@
+# Affiliations and funding, shown as a logo wall on the home page and in full on the About page.
+# logo: path under assets/img/logos/, or null to show the name as a wordmark.
+# Logo sources and licences: assets/img/logos/SOURCES.md
+institutes:
+  - name: Harvard University Department of Physics
+    short: Harvard Physics
+    url: https://www.physics.harvard.edu
+    logo: img/logos/harvard.png
+    role: Associate Professor of Physics
+    since: 2020
+  - name: Laboratory for Particle Physics and Cosmology
+    short: LPPC
+    url: https://lppc.physics.harvard.edu
+    logo: null
+    role: Faculty member
+    since: 2020
+  - name: NSF AI Institute for Artificial Intelligence and Fundamental Interactions
+    short: IAIFI
+    url: https://iaifi.org
+    logo: img/logos/iaifi.png
+    role: Senior member; steering committee
+    since: 2021
+  - name: Salata Institute for Climate and Sustainability
+    short: Salata Institute
+    url: https://salatainstitute.harvard.edu
+    logo: img/logos/salata.svg
+    role: Associate
+    since: 2023
+  - name: Harvard Data Science Initiative
+    short: HDSI
+    url: https://datascience.harvard.edu
+    logo: img/logos/hdsi.png
+    role: Member
+    since: 2024
+  - name: Harvard Quantum Initiative
+    short: HQI
+    url: https://quantum.harvard.edu
+    logo: img/logos/hqi.png
+    role: Associate
+    since: 2023
+collaborations:
+  - name: IceCube Neutrino Observatory
+    short: IceCube
+    url: https://icecube.wisc.edu
+    logo: img/logos/icecube.png
+    role: Member; convener of the Fundamental Particle Physics working group
+    since: 2012
+  - name: KM3NeT
+    short: KM3NeT
+    url: https://www.km3net.org
+    logo: img/logos/km3net.png
+    role: Collaboration member
+    since: 2026
+  - name: TAMBO
+    short: TAMBO
+    url: https://www.tambo-experiment.org
+    logo: img/logos/tambo.png
+    role: Principal investigator and spokesperson
+    since: 2021
+funders:
+  - name: U.S. National Science Foundation
+    short: NSF
+    url: https://www.nsf.gov
+    logo: img/logos/nsf.svg
+  - name: U.S. Department of Energy
+    short: DOE
+    url: https://www.energy.gov/science
+    logo: img/logos/doe.png
+  - name: David and Lucile Packard Foundation
+    short: Packard Foundation
+    url: https://www.packard.org
+    logo: img/logos/packard.svg
+  - name: John Templeton Foundation
+    short: Templeton Foundation
+    url: https://www.templeton.org
+    logo: img/logos/templeton.svg
+  - name: Heising-Simons Foundation
+    short: Heising-Simons
+    url: https://www.hsfoundation.org
+    logo: img/logos/heising-simons.png
+  - name: Research Corporation for Science Advancement
+    short: RCSA
+    url: https://rescorp.org
+    logo: img/logos/rcsa.svg
+  - name: CIFAR
+    short: CIFAR
+    url: https://cifar.ca
+    logo: img/logos/cifar.svg
+  - name: Alfred P. Sloan Foundation
+    short: Sloan Foundation
+    url: https://sloan.org
+    logo: img/logos/sloan.png
+  - name: Salata Institute for Climate and Sustainability
+    short: Salata Institute
+    url: https://salatainstitute.harvard.edu
+    logo: img/logos/salata.svg

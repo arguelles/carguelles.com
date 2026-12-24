@@ -1,47 +1,424 @@
-# Group roster. Edit by hand each semester.
-# members: current people. photo: path under assets/img/people/ or null for the placeholder.
+# Group roster, from the CV (December 2026). Edit by hand each semester.
+# members: current people, in display order. group: postdoc | grad | undergrad | visitor.
+# photo: path under assets/img/people/ or null (card shows initials).
 # tags: research-topic slugs (oscillations, astro-flavor, dark-matter, telescopes, methods, education)
-#       and experiment names (IceCube, KM3NeT, TAMBO).
-# placeholder: true marks sample entries that must be replaced before the domain goes live.
+#       and experiment names (IceCube, KM3NeT, TAMBO). Leave empty when unsure.
+# Carlos is not listed here; the whole site is his page.
 members:
-  - name: Carlos A. Argüelles Delgado
-    role: Associate Professor of Physics
-    tags: [IceCube, KM3NeT, TAMBO]
-    photo: null
-    links:
-      inspire: https://inspirehep.net/authors/1074902
-      github: https://github.com/arguelles
-    start: 2020
-  - name: Postdoc Name
+  # ---- Postdoctoral fellows
+  - name: William Thompson
+    group: postdoc
     role: Postdoctoral fellow
-    tags: [IceCube, oscillations]
+    tags: [TAMBO, astro-flavor]
     photo: null
     links: {}
-    start: 2024
-    placeholder: true
-  - name: Student Name
-    role: PhD student
-    tags: [TAMBO, telescopes]
+    start: 2022
+  - name: Nicholas Kamp
+    group: postdoc
+    role: Postdoctoral fellow
+    tags: [IceCube, methods, oscillations]
     photo: null
     links: {}
     start: 2023
-    placeholder: true
-  - name: Student Name
-    role: PhD student
-    tags: [methods]
+  - name: Gonzalo Herrera
+    group: postdoc
+    role: Neutrino Theory Network Fellow (joint with MIT)
+    tags: [dark-matter, astro-flavor]
     photo: null
     links: {}
     start: 2025
-    placeholder: true
-# alumni: next is optional; shown as "→ next" when present.
-alumni:
-  - name: Alumna Name
+  - name: Philip Weigel
+    group: postdoc
+    role: Postdoctoral fellow
+    tags: [IceCube]
+    photo: null
+    links: {}
+    start: 2026
+  - name: Shefali Shefali
+    group: postdoc
+    role: Postdoctoral fellow
+    tags: []
+    photo: null
+    links: {}
+    start: 2026
+  # ---- Graduate students
+  - name: Miaochen (Andy) Jin
+    group: grad
     role: PhD student
-    years: "2020–2025"
-    next: Postdoc at Example University
-    placeholder: true
-  - name: Alumnus Name
-    role: Undergraduate
-    years: "2024"
-    next: null
-    placeholder: true
+    tags: [oscillations, IceCube]
+    photo: null
+    links: {}
+    start: 2022
+  - name: Pavel Zhelnin
+    group: grad
+    role: PhD student
+    tags: [methods, astro-flavor]
+    photo: null
+    links: {}
+    start: 2022
+  - name: Felix Yu
+    group: grad
+    role: PhD student, NSF Graduate Research Fellow
+    tags: [methods, IceCube]
+    photo: null
+    links: {}
+    start: 2023
+  - name: Kiara Carloni
+    group: grad
+    role: PhD student, NSF Graduate Research Fellow
+    tags: [astro-flavor, TAMBO]
+    photo: null
+    links: {}
+    start: 2023
+  - name: Alex Wen
+    group: grad
+    role: PhD student, NSERC Fellow
+    tags: [astro-flavor, telescopes]
+    photo: null
+    links: {}
+    start: 2023
+  - name: Tanvi Krishnan
+    group: grad
+    role: PhD student, DOE Computational Science Graduate Fellow
+    tags: [IceCube, methods]
+    photo: null
+    links: {}
+    start: 2025
+  - name: Alba Burgos-Mondéjar
+    group: grad
+    role: PhD student
+    tags: [astro-flavor, KM3NeT]
+    photo: null
+    links: {}
+    start: 2026
+  - name: Eliot Genton
+    group: grad
+    role: PhD student, Université Libre de Bruxelles (co-advised with Juan Antonio Aguilar); in residence at Harvard in 2026
+    tags: [IceCube]
+    photo: null
+    links: {}
+    start: 2023
+  - name: Miller MacDonald
+    group: grad
+    role: Incoming PhD student (2027); former undergraduate in the group
+    tags: [astro-flavor, IceCube]
+    photo: null
+    links: {}
+    start: 2023
+  # ---- Undergraduates
+  - name: Luc Bojorquez-Lopez
+    group: undergrad
+    role: Undergraduate researcher
+    tags: [oscillations]
+    photo: null
+    links: {}
+    start: 2024
+  - name: Benjamin Charette
+    group: undergrad
+    role: Undergraduate researcher
+    tags: []
+    photo: null
+    links: {}
+    start: 2025
+  - name: Shane Komeiji
+    group: undergrad
+    role: Undergraduate researcher
+    tags: []
+    photo: null
+    links: {}
+    start: 2025
+  - name: Gandab Mammadova
+    group: undergrad
+    role: Undergraduate researcher
+    tags: []
+    photo: null
+    links: {}
+    start: 2026
+  - name: Luke Lelli
+    group: undergrad
+    role: Undergraduate researcher
+    tags: []
+    photo: null
+    links: {}
+    start: 2026
+  - name: Ruby Holt
+    group: undergrad
+    role: Undergraduate researcher
+    tags: []
+    photo: null
+    links: {}
+    start: 2026
+  - name: Hannah Murphy
+    group: undergrad
+    role: Undergraduate researcher
+    tags: []
+    photo: null
+    links: {}
+    start: 2026
+  # ---- Visitors and interns
+  - name: Thomas Chetaille
+    group: visitor
+    role: Visiting master's student, EPFL (thesis on TAMBO)
+    tags: [TAMBO]
+    photo: null
+    links: {}
+    start: 2026
+  - name: Roman Kemper
+    group: visitor
+    role: Visiting graduate student, FAU Erlangen-Nürnberg
+    tags: []
+    photo: null
+    links: {}
+    start: 2026
+  - name: Jorge Prado González
+    group: visitor
+    role: Visiting graduate student, IFIC Valencia (Real Colegio Complutense fellow)
+    tags: []
+    photo: null
+    links: {}
+    start: 2026
+  - name: Jakia Tanjur Chowdhury
+    group: visitor
+    role: Visiting undergraduate research fellow, Amherst College
+    tags: []
+    photo: null
+    links: {}
+    start: 2026
+  - name: Steven Eulig
+    group: visitor
+    role: Industry intern (Merck), machine learning
+    tags: [methods]
+    photo: null
+    links: {}
+    start: 2023
+
+# alumni: grouped. next is optional; shown as "→ next" when present.
+alumni:
+  - group: Postdocs
+    people:
+      - name: Matheus Hostert
+        role: Neutrino Theory Network Fellow
+        years: 2023–2025
+        next: Professor, University of Iowa
+      - name: Iván Martínez Soler
+        role: Postdoctoral fellow
+        years: 2021–2023
+        next: Professor, Universidad Autónoma de Madrid
+      - name: Alfonso García Soto
+        role: Marie Skłodowska-Curie Fellow
+        years: 2021–2023
+        next: CDEIGENT Excellence Fellow, IFIC Valencia
+      - name: Rui An
+        role: Postdoctoral fellow
+        years: 2020–2021
+        next: Machine learning engineer, Hiretual
+      - name: Rafael Alves Batista
+        role: Visiting postdoctoral fellow (Caixa Fellow, IFT Madrid)
+        years: 2023
+        next: Professor, Institut d'Astrophysique de Paris, Sorbonne Université
+      - name: Ali Kheirandish
+        role: Visiting postdoctoral fellow
+        years: 2020–2022
+        next: Professor, University of Nevada Las Vegas
+  - group: PhD students
+    people:
+      - name: Julia Book Motzkin
+        role: PhD, Harvard
+        years: 2026
+        next: Algorithm developer, Hudson River Trading
+      - name: Diyaselis Delgado
+        role: PhD, Harvard
+        years: 2025
+        next: MIT Lincoln Laboratory
+      - name: Barbara Skrzypek
+        role: PhD, Harvard
+        years: 2023
+        next: Postdoctoral fellow, UC Berkeley
+      - name: Jeffrey Lazar
+        role: PhD, University of Wisconsin–Madison (co-advised with Francis Halzen)
+        years: 2023
+        next: Named postdoctoral fellowship, Université catholique de Louvain
+      - name: Ibrahim Safa
+        role: PhD, University of Wisconsin–Madison (co-advised with Francis Halzen)
+        years: 2022
+        next: Postdoctoral fellow, Columbia University
+      - name: Nicolò Foppiani
+        role: PhD, Harvard (co-advised with Roxanne Guenette)
+        years: 2022
+        next: null
+  - group: Visiting graduate students
+    people:
+      - name: Severin Magel
+        role: Technical University of Munich
+        years: 2026
+        next: null
+      - name: David Raudales Oseguera
+        role: Georgia Institute of Technology
+        years: 2026
+        next: null
+      - name: Lars Bathe-Peters
+        role: University of Oxford
+        years: 2025–2026
+        next: Postdoctoral fellow, MIT
+      - name: Archie Millsop
+        role: King's College London
+        years: 2024–2025
+        next: null
+      - name: Lukas Hennig
+        role: FAU Erlangen-Nürnberg (DAAD scholar)
+        years: 2024
+        next: null
+      - name: Jonathan Mauro
+        role: Université catholique de Louvain
+        years: 2024
+        next: null
+      - name: Qingyan Hu
+        role: University of Oxford
+        years: 2023
+        next: null
+      - name: Arturo de Giorgi
+        role: Universidad Autónoma de Madrid
+        years: 2023
+        next: null
+      - name: Manuel González-López
+        role: Universidad Autónoma de Madrid
+        years: 2022
+        next: null
+      - name: Eliot Genton
+        role: École Normale Supérieure
+        years: 2022
+        next: PhD student in the group
+  - group: Undergraduates
+    people:
+      - name: Miller MacDonald
+        role: Harvard
+        years: 2023–2026
+        next: PhD student in the group
+      - name: Christopher Prainito
+        role: Harvard
+        years: 2025–2026
+        next: null
+      - name: Maria Sampaio
+        role: Harvard
+        years: 2025–2026
+        next: null
+      - name: Tim Langenbahn
+        role: Harvard
+        years: 2025–2026
+        next: null
+      - name: Yaroslav Davletshin
+        role: Harvard
+        years: 2025
+        next: null
+      - name: Benjamin Lundie
+        role: Harvard
+        years: 2025
+        next: null
+      - name: Linda Wnetrzewska
+        role: Harvard
+        years: 2024–2026
+        next: null
+      - name: Rachel Fields
+        role: Harvard
+        years: 2024–2025
+        next: null
+      - name: Sean Chisholm
+        role: Harvard
+        years: 2023–2024
+        next: null
+      - name: Nathan Gershengorn
+        role: Harvard
+        years: 2023–2024
+        next: null
+      - name: Jai Bahri
+        role: Harvard
+        years: 2023
+        next: null
+      - name: Nika Imamberdieva
+        role: Harvard
+        years: 2023
+        next: null
+      - name: Miguel Fernandez
+        role: Harvard
+        years: 2022–2023
+        next: Amazon
+      - name: Christian Chiu
+        role: Harvard
+        years: 2022–2023
+        next: null
+      - name: Connor Sponsler
+        role: Harvard
+        years: 2022–2023
+        next: Graduate student, University of Wisconsin–Madison
+      - name: Savanna Coffel
+        role: Harvard
+        years: 2022
+        next: Graduate student, Georgia Tech
+      - name: Tommaso Serafin
+        role: Harvard
+        years: 2022
+        next: MIT, M.B.A. Analytics
+      - name: Santiago Giner
+        role: Harvard
+        years: 2021–2024
+        next: Lecturer, Venezuela
+      - name: Kerry Nguyen
+        role: Harvard
+        years: 2021–2025
+        next: null
+      - name: Jeffrey Kwan
+        role: Harvard
+        years: 2021–2022
+        next: Graduate student, Stanford
+      - name: Juan Castillo
+        role: Harvard
+        years: 2021
+        next: null
+      - name: Josh Villareal
+        role: Harvard
+        years: 2021
+        next: Graduate student, MIT
+      - name: Oswaldo Vazquez
+        role: Harvard
+        years: 2020
+        next: null
+      - name: Alba Burgos-Mondéjar
+        role: Visiting from the University of Cambridge
+        years: 2025
+        next: PhD student in the group
+      - name: David Kim
+        role: Visiting from Cornell University
+        years: 2022–2023
+        next: null
+      - name: Tong Zhu
+        role: Visiting from USTC
+        years: 2022–2023
+        next: Graduate student, UC Berkeley
+      - name: Pratik Kafle
+        role: Visiting from Reed College
+        years: 2021
+        next: Graduate student, Michigan State University
+      - name: Pablo Castaño Basurto
+        role: Visiting from UC Berkeley; later post-bachelor visiting fellow
+        years: 2020–2025
+        next: null
+      - name: Jeremiah Dacpano
+        role: University of New Mexico (NSF-funded summer program)
+        years: 2025
+        next: null
+      - name: Niklas Franklin
+        role: San Juan College (NSF-funded summer program)
+        years: 2025
+        next: null
+      - name: April Tretton
+        role: San Juan College (NSF-funded summer program)
+        years: 2024
+        next: Texas Tech, Engineering
+      - name: Francisco Galvan
+        role: University of New Mexico (NSF-funded summer program)
+        years: 2024
+        next: null
+      - name: Matias Andia
+        role: High-school researcher
+        years: 2022–2023
+        next: Undergraduate, Princeton University

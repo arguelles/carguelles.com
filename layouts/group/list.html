@@ -13,21 +13,34 @@
   </figure>
   {{ end }}
 
+  {{ $sections := slice (dict "key" "postdoc" "title" "Postdocs") (dict "key" "grad" "title" "Graduate students") (dict "key" "undergrad" "title" "Undergraduates") (dict "key" "visitor" "title" "Visitors") }}
+  {{ range $i, $s := $sections }}
+  {{ $members := where $people.members "group" $s.key }}
+  {{ with $members }}
   <section class="band">
-    <div class="sec-head"><h2>Members</h2><a href="{{ "group/join/" | relLangURL }}">Join us →</a></div>
+    <div class="sec-head"><h2>{{ $s.title }}</h2>{{ if eq $i 0 }}<a href="{{ "group/join/" | relLangURL }}">Join us →</a>{{ end }}</div>
     <div class="people-grid">
-      {{ range $people.members }}{{ partial "person-card.html" (dict "person" .) }}{{ end }}
+      {{ range . }}{{ partial "person-card.html" (dict "person" .) }}{{ end }}
     </div>
   </section>
+  {{ end }}
+  {{ end }}
 
   {{ with $people.alumni }}
   <section class="band">
     <div class="sec-head"><h2>Alumni</h2></div>
-    <ul class="alumni">
+    <div class="alumni-groups">
       {{ range . }}
-      <li><b>{{ .name }}</b>, {{ .role }}{{ with .years }} ({{ . }}){{ end }}{{ with .next }} <span class="next">→ {{ . }}</span>{{ end }}</li>
+      <div class="alumni-group">
+        <h3>{{ .group }}</h3>
+        <ul class="alumni">
+          {{ range .people }}
+          <li><b>{{ .name }}</b>, {{ .role }}{{ with .years }} ({{ . }}){{ end }}{{ with .next }} <span class="next">→ {{ . }}</span>{{ end }}</li>
+          {{ end }}
+        </ul>
+      </div>
       {{ end }}
-    </ul>
+    </div>
   </section>
   {{ end }}
 </div>
