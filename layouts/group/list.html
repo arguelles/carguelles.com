@@ -14,7 +14,7 @@
   {{ end }}
 
   <section class="band">
-    <div class="sec-head"><h2>Members</h2><a href="{{ "/group/join/" | relLangURL }}">Join us →</a></div>
+    <div class="sec-head"><h2>Members</h2><a href="{{ "group/join/" | relLangURL }}">Join us →</a></div>
     <div class="people-grid">
       {{ range $people.members }}{{ partial "person-card.html" (dict "person" .) }}{{ end }}
     </div>

@@ -12,5 +12,7 @@
 {{ partial "footer.html" . }}
 {{ $menu := resources.Get "js/menu.js" | minify | fingerprint }}
 <script src="{{ $menu.RelPermalink }}" defer></script>
+{{ $contact := resources.Get "js/contact.js" | minify | fingerprint }}
+<script src="{{ $contact.RelPermalink }}" defer></script>
 </body>
 </html>

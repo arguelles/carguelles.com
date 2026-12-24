@@ -8,7 +8,7 @@
   <div class="page-body prose">
     {{ .Content }}
     {{ with .Params.link }}<p><a class="btn" href="{{ . }}">Read more →</a></p>{{ end }}
-    <p><a href="{{ "/news/" | relLangURL }}">← All news</a></p>
+    <p><a href="{{ "news/" | relLangURL }}">← All news</a></p>
   </div>
 </div>
 {{ end }}

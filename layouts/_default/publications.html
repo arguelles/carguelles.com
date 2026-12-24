@@ -52,7 +52,7 @@
         </select>
       </label>
       <label class="grow">Search <input id="pub-search" type="search" placeholder="title, author or collaboration"></label>
-      {{ if .Params.proceedings }}<a class="pub-switch" href="{{ "/publications/" | relLangURL }}">← Journal articles</a>{{ else }}<a class="pub-switch" href="{{ "/publications/proceedings/" | relLangURL }}">Conference proceedings →</a>{{ end }}
+      {{ if .Params.proceedings }}<a class="pub-switch" href="{{ "publications/" | relLangURL }}">← Journal articles</a>{{ else }}<a class="pub-switch" href="{{ "publications/proceedings/" | relLangURL }}">Conference proceedings →</a>{{ end }}
     </div>
     {{ $years := slice }}
     {{ range $items }}{{ with .year }}{{ $years = $years | append . }}{{ end }}{{ end }}

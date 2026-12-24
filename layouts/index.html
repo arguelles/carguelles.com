@@ -7,21 +7,21 @@
 
 <section class="band">
   <div class="wrap">
-    <div class="sec-head"><h2>What we work on</h2><a href="{{ "/research/" | relLangURL }}">All research →</a></div>
+    <div class="sec-head"><h2>What we work on</h2><a href="{{ "research/" | relLangURL }}">All research →</a></div>
     {{ partial "research-tiles.html" . }}
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
-    <div class="sec-head"><h2>News</h2><a href="{{ "/news/" | relLangURL }}">Archive →</a></div>
+    <div class="sec-head"><h2>News</h2><a href="{{ "news/" | relLangURL }}">Archive →</a></div>
     {{ partial "news-list.html" (dict "pages" (first 4 (site.GetPage "/news").Pages.ByDate.Reverse)) }}
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
-    <div class="sec-head"><h2>The group</h2><a href="{{ "/group/" | relLangURL }}">Members &amp; alumni →</a></div>
+    <div class="sec-head"><h2>The group</h2><a href="{{ "group/" | relLangURL }}">Members &amp; alumni →</a></div>
     {{ partial "people-strip.html" . }}
   </div>
 </section>

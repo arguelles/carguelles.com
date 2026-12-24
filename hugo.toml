@@ -15,6 +15,9 @@ weight = 2
 [markup.goldmark.renderer]
 unsafe = true
 
+[markup.goldmark.renderHooks.link]
+useEmbedded = "fallback"
+
 [outputs]
 home = ["HTML", "RSS"]
 

@@ -4,7 +4,7 @@
   <header class="page-head">
     <h1>{{ .Title }}</h1>
     <p class="lede">The PDF is the complete record{{ with .Params.cv_updated }}, last updated {{ . }}{{ end }}. Below, the short version.</p>
-    <a class="btn btn-primary" href="{{ .Params.cv_pdf }}">Download the CV (PDF)</a>
+    <a class="btn btn-primary" href="{{ .Params.cv_pdf | relURL }}">Download the CV (PDF)</a>
   </header>
   <div class="cv-grid">
     <section>

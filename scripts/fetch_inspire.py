@@ -140,6 +140,14 @@ def main(out: Path = Path("data/publications.json")) -> None:
         with requests.Session() as session:
             records = fetch_all(RECID, session)
         pubs = [normalize(r) for r in records]
+        existing = 0
+        if out.exists():
+            try:
+                existing = int(json.loads(out.read_text(encoding="utf-8")).get("count", 0))
+            except (ValueError, AttributeError):
+                existing = 0
+        if not pubs or (existing and len(pubs) < 0.9 * existing):
+            raise RuntimeError(f"refusing to write {len(pubs)} records over an existing {existing}")
         write_json(pubs, out)
         print(f"wrote {len(pubs)} records to {out}")
     except Exception as exc:  # noqa: BLE001 - any failure must leave the file alone

@@ -26,7 +26,7 @@
 
   {{ with .Params.selected }}
   <section class="selected-papers pub-section">
-    <div class="sec-head"><h2>Selected papers</h2><a href="{{ "/publications/" | relLangURL }}">All publications →</a></div>
+    <div class="sec-head"><h2>Selected papers</h2><a href="{{ "publications/" | relLangURL }}">All publications →</a></div>
     <div class="pub-list">
       {{ range . }}
         {{ $id := printf "%v" . }}
