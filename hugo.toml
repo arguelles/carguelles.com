@@ -5,11 +5,11 @@ enableRobotsTXT = true
 timeZone = "America/New_York"
 
 [languages.en]
-languageName = "English"
+label = "English"
 weight = 1
 
 [languages.es]
-languageName = "Español"
+label = "Español"
 weight = 2
 
 [markup.goldmark.renderer]
