@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{ $people := hugo.Data.people }}
+<div class="wrap">
+  <header class="page-head">
+    <h1>{{ .Title }}{{ if .Params.draft_review }}<span class="draft-badge">draft</span>{{ end }}</h1>
+    <div class="prose">{{ .Content }}</div>
+  </header>
+
+  {{ with site.Params.group_photo }}
+  {{ with resources.Get . }}
+  <figure class="group-photo">
+    <img src="{{ .RelPermalink }}" alt="The group" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">
+    {{ with site.Params.group_photo_caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+  </figure>
+  {{ end }}
+  {{ end }}
+
+  <section class="band">
+    <div class="sec-head"><h2>Members</h2><a href="{{ "/group/join/" | relLangURL }}">Join us →</a></div>
+    <div class="people-grid">
+      {{ range $people.members }}{{ partial "person-card.html" (dict "person" .) }}{{ end }}
+    </div>
+  </section>
+
+  {{ with $people.alumni }}
+  <section class="band">
+    <div class="sec-head"><h2>Alumni</h2></div>
+    <ul class="alumni">
+      {{ range . }}
+      <li><b>{{ .name }}</b>, {{ .role }}{{ with .years }} ({{ . }}){{ end }}{{ with .next }} <span class="next">→ {{ . }}</span>{{ end }}</li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+</div>
+{{ end }}

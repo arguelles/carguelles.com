@@ -33,4 +33,15 @@ members:
     links: {}
     start: 2025
     placeholder: true
-alumni: []
+# alumni: next is optional; shown as "→ next" when present.
+alumni:
+  - name: Alumna Name
+    role: PhD student
+    years: "2020–2025"
+    next: Postdoc at Example University
+    placeholder: true
+  - name: Alumnus Name
+    role: Undergraduate
+    years: "2024"
+    next: null
+    placeholder: true
