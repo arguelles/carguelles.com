@@ -1,0 +1,31 @@
+import shutil
+import subprocess
+
+
+def test_six_topic_pages(site):
+    assert len(list((site / "research").glob("*/index.html"))) == 6
+
+
+def test_topic_lists_selected_papers(html):
+    h = html("research/oscillations/index.html")
+    assert len(h.select(".selected-papers .pub")) >= 3
+
+
+def test_missing_selected_id_warns(repo, tmp_path):
+    copy = tmp_path / "repo"
+    shutil.copytree(repo, copy, ignore=shutil.ignore_patterns(".pixi", "public", ".git", ".superpowers", "resources"))
+    topic = copy / "content/research/oscillations.md"
+    topic.write_text(topic.read_text().replace("selected:\n", "selected:\n  - 9999.99999\n", 1))
+    out = tmp_path / "out"
+    result = subprocess.run(["hugo", "--destination", str(out)], cwd=copy, capture_output=True, text=True)
+    assert result.returncode == 0
+    assert "selected id not found: 9999.99999" in result.stdout + result.stderr
+    assert (out / "research/oscillations/index.html").exists()
+
+
+def test_draft_badge(html):
+    assert html("research/oscillations/index.html").select_one(".draft-badge")
+
+
+def test_research_overview_has_tiles(html):
+    assert len(html("research/index.html").select(".research-tiles .topic")) == 6

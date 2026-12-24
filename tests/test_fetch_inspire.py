@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 import requests
 
-from scripts.fetch_inspire import main, normalize, write_json
+from scripts.fetch_inspire import clean_title, main, normalize, write_json
 
 FIXTURE = Path(__file__).parent / "fixtures" / "inspire_page.json"
 
@@ -54,3 +54,8 @@ def test_write_json_sorted(tmp_path):
     data = json.loads((tmp_path / "p.json").read_text())
     assert data["items"][0]["date"] == "2024-05-05"
     assert data["count"] == 2
+
+
+def test_clean_title_strips_mathml():
+    raw = 'When <math display="inline"><mi>C</mi><mi>P</mi><mi>T</mi></math> violation hides'
+    assert clean_title(raw) == "When CPT violation hides"

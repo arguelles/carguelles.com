@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -89,6 +90,14 @@ def _journal(info: list[dict] | None) -> str | None:
     return text
 
 
+_TAG = re.compile(r"<[^>]+>")
+
+
+def clean_title(title: str) -> str:
+    """INSPIRE titles can carry inline MathML; keep the text, drop the markup."""
+    return re.sub(r"\s+", " ", _TAG.sub("", title)).strip()
+
+
 def normalize(record: dict) -> dict:
     m = record["metadata"]
     authors_raw = m.get("authors", [])
@@ -101,7 +110,7 @@ def normalize(record: dict) -> dict:
     year = int(date[:4]) if date[:4].isdigit() else None
     return {
         "id": m["control_number"],
-        "title": m["titles"][0]["title"],
+        "title": clean_title(m["titles"][0]["title"]),
         "authors": [_initials(a["full_name"]) for a in shown],
         "n_authors": n,
         "collaboration": collab,

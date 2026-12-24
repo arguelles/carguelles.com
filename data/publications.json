@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T21:46:49+00:00",
+ "fetched": "2026-12-24T21:51:04+00:00",
  "count": 626,
  "items": [
   {
@@ -574,7 +574,7 @@
   },
   {
    "id": 3170876,
-   "title": "When <math display=\"inline\"><mi>C</mi><mi>P</mi><mi>T</mi></math> violation hides in plain sight: How <math display=\"inline\"><mrow><mi>C</mi><mi>P</mi></mrow></math> measurements are compromised and how to fix them",
+   "title": "When CPT violation hides in plain sight: How CP measurements are compromised and how to fix them",
    "authors": [
     "M. Jin",
     "G. Barenboim",
@@ -2458,7 +2458,7 @@
   },
   {
    "id": 2938340,
-   "title": "Measurement of the mean number of muons with energies above 500 GeV in air showers detected with the IceCube Neutrino Observatory",
+   "title": "Measurement of the mean number of muons with energies above 500 GeV in air showers detected with the IceCube Neutrino Observatory",
    "authors": [
     "R. Abbasi",
     "M. Ackermann",
@@ -2575,7 +2575,7 @@
   },
   {
    "id": 2895377,
-   "title": "Probing the PeV region in the astrophysical neutrino spectrum using <math display=\"inline\"><msub><mi>ν</mi><mi>μ</mi></msub></math> from the Southern sky",
+   "title": "Probing the PeV region in the astrophysical neutrino spectrum using νμ from the Southern sky",
    "authors": [
     "R. Abbasi",
     "M. Ackermann",
@@ -2613,7 +2613,7 @@
   },
   {
    "id": 2891202,
-   "title": "Measurement of the inelasticity distribution of neutrino-nucleon interactions for <math display=\"inline\"><mrow><mn>80</mn><mtext>  </mtext><mi>GeV</mi><mo>&lt;</mo><msub><mrow><mi mathvariant=\"normal\">E</mi></mrow><mrow><mi>ν</mi></mrow></msub><mo>&lt;</mo><mn>560</mn><mtext> </mtext><mtext> </mtext><mi>GeV</mi></mrow></math> with IceCube DeepCore",
+   "title": "Measurement of the inelasticity distribution of neutrino-nucleon interactions for 80 GeV&lt;Eν&lt;560 GeV with IceCube DeepCore",
    "authors": [
     "R. Abbasi",
     "M. Ackermann",
@@ -2863,7 +2863,7 @@
   },
   {
    "id": 2860620,
-   "title": "Search for dark matter from the center of the Earth with 10 years of IceCube data",
+   "title": "Search for dark matter from the center of the Earth with 10 years of IceCube data",
    "authors": [
     "R. Abbasi",
     "M. Ackermann",
@@ -2958,7 +2958,7 @@
   },
   {
    "id": 2803514,
-   "title": "Search for a light sterile neutrino with 7.5 years of IceCube DeepCore data",
+   "title": "Search for a light sterile neutrino with 7.5 years of IceCube DeepCore data",
    "authors": [
     "R. Abbasi",
     "M. Ackermann",
@@ -3092,7 +3092,7 @@
   },
   {
    "id": 2786551,
-   "title": "Search for an eV-Scale Sterile Neutrino Using Improved High-Energy <math display=\"inline\"><mrow><msub><mrow><mi>ν</mi></mrow><mrow><mi>μ</mi></mrow></msub></mrow></math> Event Reconstruction in IceCube",
+   "title": "Search for an eV-Scale Sterile Neutrino Using Improved High-Energy νμ Event Reconstruction in IceCube",
    "authors": [
     "R. Abbasi",
     "M. Ackermann",
@@ -3111,7 +3111,7 @@
   },
   {
    "id": 2786553,
-   "title": "Methods and stability tests associated with the sterile neutrino search using improved high-energy <math display=\"inline\"><msub><mi>ν</mi><mi>μ</mi></msub></math> event reconstruction in IceCube",
+   "title": "Methods and stability tests associated with the sterile neutrino search using improved high-energy νμ event reconstruction in IceCube",
    "authors": [
     "R. Abbasi",
     "M. Ackermann",
@@ -6509,7 +6509,7 @@
   },
   {
    "id": 1972013,
-   "title": "MicroBooNE and the <math display=\"inline\"><mrow><msub><mrow><mi>ν</mi></mrow><mrow><mi>e</mi></mrow></msub></mrow></math> Interpretation of the MiniBooNE Low-Energy Excess",
+   "title": "MicroBooNE and the νe Interpretation of the MiniBooNE Low-Energy Excess",
    "authors": [
     "C. A. Argüelles",
     "I. Esteban",
@@ -6609,7 +6609,7 @@
   },
   {
    "id": 1970201,
-   "title": "Cascade appearance signatures of sterile neutrinos at 1–100 TeV",
+   "title": "Cascade appearance signatures of sterile neutrinos at 1–100 TeV",
    "authors": [
     "B. R. Smithers",
     "B. J. P. Jones",
@@ -8471,7 +8471,7 @@
   },
   {
    "id": 1928322,
-   "title": "A Posterior Analysis on IceCube Double Pulse Tau\nNeutrino Candidates",
+   "title": "A Posterior Analysis on IceCube Double Pulse Tau Neutrino Candidates",
    "authors": [
     "W. Tian",
     "R. Abbasi",
@@ -8761,7 +8761,7 @@
   },
   {
    "id": 1829072,
-   "title": "Measurement of the high-energy all-flavor neutrino-nucleon\ncross section with IceCube",
+   "title": "Measurement of the high-energy all-flavor neutrino-nucleon cross section with IceCube",
    "authors": [
     "R. Abbasi",
     "M. Ackermann",

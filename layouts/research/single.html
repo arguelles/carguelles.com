@@ -1,0 +1,49 @@
+{{ define "main" }}
+{{ $items := hugo.Data.publications.items }}
+{{ $tag := .Params.tag }}
+<div class="wrap">
+  <header class="page-head topic-head">
+    <div class="kicker">Research · {{ printf "%02d" .Weight }}</div>
+    <h1>{{ .Title }}{{ if .Params.draft_review }}<span class="draft-badge">draft</span>{{ end }}</h1>
+    {{ with .Params.blurb }}<p class="lede">{{ . }}</p>{{ end }}
+  </header>
+  <div class="topic-grid">
+    <div class="prose">
+      {{ .Content }}
+    </div>
+    <aside class="topic-aside">
+      {{ with resources.Get .Params.image }}<img src="{{ .RelPermalink }}" alt="{{ $.Title }}" width="600" height="300" loading="lazy">{{ end }}
+      {{ $people := slice }}
+      {{ range hugo.Data.people.members }}{{ if in .tags $tag }}{{ $people = $people | append . }}{{ end }}{{ end }}
+      {{ with $people }}
+      <h3>People on this topic</h3>
+      <ul class="topic-people">
+        {{ range . }}<li>{{ .name }}<span>{{ .role }}</span></li>{{ end }}
+      </ul>
+      {{ end }}
+    </aside>
+  </div>
+
+  {{ with .Params.selected }}
+  <section class="selected-papers pub-section">
+    <div class="sec-head"><h2>Selected papers</h2><a href="{{ "/publications/" | relLangURL }}">All publications →</a></div>
+    <div class="pub-list">
+      {{ range . }}
+        {{ $id := printf "%v" . }}
+        {{ $hits := where $items "arxiv" $id }}
+        {{ if $hits }}
+          {{ partial "pub-entry.html" (dict "pub" (index $hits 0)) }}
+        {{ else }}
+          {{ warnf "selected id not found: %s" $id }}
+        {{ end }}
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  <nav class="topic-nav">
+    {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
+    {{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+  </nav>
+</div>
+{{ end }}
