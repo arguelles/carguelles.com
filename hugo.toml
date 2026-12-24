@@ -64,3 +64,18 @@ weight = 60
 name = "Press"
 pageRef = "/press"
 weight = 70
+
+[[languages.es.menus.main]]
+name = "Inicio"
+pageRef = "/"
+weight = 10
+
+[[languages.es.menus.main]]
+name = "Divulgación"
+pageRef = "/outreach"
+weight = 20
+
+[[languages.es.menus.main]]
+name = "Prensa"
+pageRef = "/press"
+weight = 30

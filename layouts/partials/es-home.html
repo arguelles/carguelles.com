@@ -1,0 +1,33 @@
+{{/* Spanish landing page: short bio, two cards, pointers to the English site. */}}
+{{ $img := "" }}{{ with site.Params.portrait }}{{ $img = . }}{{ else }}{{ $img = "img/portrait-placeholder.svg" }}{{ end }}
+<div class="wrap">
+  <header class="page-head">
+    <div class="kicker">Física de neutrinos · IceCube · KM3NeT · TAMBO · Universidad de Harvard</div>
+    <h1>{{ .Title }}{{ if .Params.draft_review }}<span class="draft-badge">borrador</span>{{ end }}</h1>
+  </header>
+</div>
+<div class="wrap intro es-intro">
+  <div class="portrait">
+    {{ with resources.Get $img }}<img src="{{ .RelPermalink }}" alt="Retrato de Carlos A. Argüelles Delgado" width="400" height="500" loading="lazy">{{ end }}
+  </div>
+  <div class="intro-text">
+    {{ .Content }}
+  </div>
+</div>
+<section class="band">
+  <div class="wrap">
+    <div class="es-cards">
+      <a class="es-card" href="/es/divulgacion/">
+        <span class="kicker">Divulgación</span>
+        <h2>Charlas, videos y masterclasses</h2>
+        <p>Charlas públicas en el Perú y América Latina, el TEDx Tukuy, Zaca TV y los masterclasses de IceCube para escolares.</p>
+      </a>
+      <a class="es-card" href="/es/prensa/">
+        <span class="kicker">Prensa</span>
+        <h2>Para periodistas</h2>
+        <p>Un resumen en lenguaje claro de lo que hago, una foto, la cobertura en medios y cómo contactarme.</p>
+      </a>
+    </div>
+    <p class="es-note">El resto del sitio (investigación, grupo, publicaciones, charlas) está en <a href="/">inglés</a>.</p>
+  </div>
+</section>

@@ -1,5 +1,8 @@
-{{ define "hero" }}{{ partial "hero.html" . }}{{ end }}
+{{ define "hero" }}{{ if ne site.Language.Lang "es" }}{{ partial "hero.html" . }}{{ end }}{{ end }}
 {{ define "main" }}
+{{ if eq site.Language.Lang "es" }}
+{{ partial "es-home.html" . }}
+{{ else }}
 {{ partial "bio-row.html" . }}
 
 <section class="band">
@@ -24,4 +27,5 @@
 </section>
 
 {{ partial "press-band.html" . }}
+{{ end }}
 {{ end }}

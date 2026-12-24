@@ -327,3 +327,14 @@ h2.year { font-family: var(--mono); font-size: 13px; letter-spacing: .14em; colo
 .coverage li { break-inside: avoid; padding: 8px 0; border-top: 1px solid var(--line); font-size: 15px; display: grid; grid-template-columns: 48px 1fr; gap: 10px; }
 .coverage .when { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; color: var(--muted); padding-top: 3px; }
 @media (max-width: 900px) { .press-grid { grid-template-columns: 1fr; } .coverage { columns: 1; } .outreach-item { grid-template-columns: 56px 1fr; } }
+
+/* ---------- Spanish landing ---------- */
+.es-intro { padding-top: 8px; }
+.es-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.es-card { display: block; border: 1px solid var(--line); background: #fff; border-radius: var(--radius); padding: 28px; transition: border-color .15s, transform .15s; }
+.es-card:hover { border-color: var(--crimson); transform: translateY(-2px); }
+.es-card h2 { font-size: 26px; margin: 8px 0 10px; }
+.es-card p { color: var(--muted); font-size: 15px; margin: 0; }
+.es-note { margin-top: 24px; font-size: 14px; color: var(--muted); }
+.es-note a { color: var(--crimson); }
+@media (max-width: 900px) { .es-cards { grid-template-columns: 1fr; } }
