@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T23:04:30+00:00",
+ "fetched": "2026-12-24T23:04:55+00:00",
  "count": 625,
  "items": [
   {
@@ -1170,7 +1170,7 @@
     "J. Adams"
    ],
    "n_authors": 430,
-   "collaboration": "IceCube Collaboration",
+   "collaboration": "IceCube",
    "arxiv": "2509.13066",
    "doi": "10.1103/nnjw-jp1n",
    "journal": "Phys.Rev.D 113, 072009 (2026)",

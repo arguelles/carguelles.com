@@ -103,7 +103,7 @@ def _latex_to_text(expr: str) -> str:
     expr = re.sub(r"\\(?:mathrm|text|mathbf|textrm|mathit)\{([^}]*)\}", r"\1", expr)
     expr = re.sub(r"\\([A-Za-z]+)", lambda m: _GREEK.get(m.group(1), m.group(1)), expr)
     expr = re.sub(r"[_^]\{([^}]*)\}", r"\1", expr)
-    expr = re.sub(r"[_^]([A-Za-z0-9])", r"\1", expr)
+    expr = re.sub(r"[_^](\S)", r"\1", expr)
     return expr.replace("{", "").replace("}", "")
 
 
@@ -118,9 +118,8 @@ def clean_collaboration(value: str | None) -> str | None:
     """'(IceCube Collaboration)*' -> 'IceCube'."""
     if not value:
         return None
-    v = re.sub(r"[()*§∥†‡]", "", value)
-    v = re.sub(r"\s*Collaboration\s*$", "", v, flags=re.I)
-    v = re.sub(r"[^\w\s\-]+$", "", v).strip()
+    v = re.sub(r"[^A-Za-z0-9 \-]", "", value)
+    v = re.sub(r"\s*Collaboration\s*$", "", v, flags=re.I).strip()
     return v or None
 
 
