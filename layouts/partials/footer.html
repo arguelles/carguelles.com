@@ -1,6 +1,6 @@
 <footer class="site-footer">
   <div class="wrap">
-    <span>© {{ now.Year }} Carlos A. Argüelles Delgado · Department of Physics, Harvard University</span>
+    <span>© {{ now.Year }} Carlos A. Argüelles Delgado · {{ if eq site.Language.Lang "es" }}Departamento de Física, Universidad de Harvard{{ else }}Department of Physics, Harvard University{{ end }}</span>
     <span class="links">
       <a href="https://inspirehep.net/authors/{{ site.Params.inspire_recid }}">INSPIRE</a>
       <a href="https://orcid.org/{{ site.Params.orcid }}">ORCID</a>

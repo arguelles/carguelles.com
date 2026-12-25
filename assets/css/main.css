@@ -109,6 +109,10 @@ section.band { padding: 64px 0; border-bottom: 1px solid var(--line); }
   background: #fff3cd; color: #7a5b00; border: 1px solid #f0d58a; padding: 3px 8px; border-radius: 3px; margin-left: 10px; vertical-align: middle;
 }
 
+/* ---------- skip link ---------- */
+.skip-link { position: absolute; left: -999px; top: 8px; z-index: 30; background: var(--crimson); color: #fff; padding: 8px 14px; border-radius: 3px; font-weight: 600; }
+.skip-link:focus { left: 8px; outline: 2px solid var(--ink); }
+
 /* ---------- nav ---------- */
 .site-nav { background: var(--paper); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
 .site-nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 24px; }

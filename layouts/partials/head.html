@@ -15,3 +15,4 @@
 {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .Permalink }}">{{ end }}
 {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<noscript><style>@media (max-width: 900px){.site-nav{position:static!important}.site-nav .wrap{flex-wrap:wrap;height:auto!important;padding-top:14px;padding-bottom:14px;row-gap:10px}.menu-toggle{display:none!important}.nav-links{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;align-items:center!important;width:100%;gap:10px 18px!important;border-bottom:0!important;padding:0!important}.cv-button{display:inline-block!important}}</style></noscript>

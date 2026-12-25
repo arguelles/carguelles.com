@@ -4,6 +4,7 @@
 {{ partial "head.html" . }}
 </head>
 <body>
+<a class="skip-link" href="#main">{{ if eq site.Language.Lang "es" }}Saltar al contenido{{ else }}Skip to content{{ end }}</a>
 {{ partial "nav.html" . }}
 {{ block "hero" . }}{{ end }}
 <main id="main">
