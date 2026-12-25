@@ -13,11 +13,12 @@ def test_pull_requests_run_the_test_suite(repo):
     assert any(str(s.get("uses", "")).startswith("peaceiris/actions-hugo") for s in steps)
 
 
-def test_spanish_footer_is_translated(html):
-    for page in ("es/index.html", "es/prensa/index.html", "es/divulgacion/index.html"):
+def test_footer_is_personal_not_departmental(html):
+    """Not an official university site: the footer names only Carlos, in both languages."""
+    for page in ("index.html", "es/index.html", "press/index.html"):
         foot = html(page).select_one("footer.site-footer").get_text(" ")
-        assert "Departamento de Física" in foot, page
-        assert "Department of Physics" not in foot, page
+        assert "Carlos A. Argüelles" in foot and "Delgado" not in foot, page
+        assert "Harvard" not in foot and "Physics" not in foot and "Física" not in foot, page
 
 
 def test_spanish_press_page_has_no_english_address(html):
