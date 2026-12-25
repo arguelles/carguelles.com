@@ -20,3 +20,11 @@ def test_alumni_next_optional(html):
 def test_join_sections(html):
     heads = [h.get_text(strip=True) for h in html("group/join/index.html").select("h2")]
     assert heads == ["PhD students", "Postdocs", "Undergraduates", "Visitors"]
+
+
+def test_group_photo_is_cropped_to_the_people(repo):
+    """The 2026 retreat photo is trimmed of the empty grass and trees: wide, roughly 16:9."""
+    from PIL import Image
+
+    w, h = Image.open(repo / "assets" / "img" / "group" / "group-2026.jpg").size
+    assert 1.7 <= w / h <= 1.85, (w, h)
