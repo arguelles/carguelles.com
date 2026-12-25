@@ -41,3 +41,11 @@ def test_selected_papers_show_figures(html):
 
 def test_publications_selected_show_figures(html):
     assert len(html("publications/index.html").select("#selected .pub .pub-fig img")) >= 10
+
+
+def test_education_topic_uses_practicum_photo(html):
+    tile = next(t for t in html("index.html").select(".topic") if "education" in t.get_text().lower())
+    img = tile.select_one(".img img")
+    assert img and "education" in img["src"] and img["src"].endswith(".webp") and "srcset" in img.attrs
+    aside = html("research/education/index.html").select_one(".topic-aside img")
+    assert aside and "education" in aside["src"] and aside["src"].endswith(".webp")
