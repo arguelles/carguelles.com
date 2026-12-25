@@ -1,6 +1,6 @@
 ---
 title: "Carlos A. Argüelles Delgado"
-lede: "Carlos A. Argüelles Delgado is Associate Professor of Physics at Harvard and spokesperson of the TAMBO neutrino observatory in Peru. He searches for physics beyond the Standard Model with IceCube and KM3NeT."
+lede: "Carlos A. Argüelles Delgado is Associate Professor of Physics at Harvard and spokesperson of the TAMBO neutrino observatory in Peru. They search for physics beyond the Standard Model with IceCube and KM3NeT."
 draft_review: true
 ---
 

@@ -67,3 +67,16 @@ def test_portrait_and_press_photo_are_real(html):
     assert "carlos-portrait" in home["src"] and "srcset" in home.attrs
     assert "carlos-press" in press["src"] and "srcset" in press.attrs
     assert html("press/index.html").select_one("a[href$='/press/ArguellesDelgado-press-photo.jpg']")
+
+
+def test_site_refers_to_carlos_as_they(site):
+    """Carlos uses they/them. No he/him/his anywhere on the site, in any language version."""
+    import re
+    bad = []
+    for p in list(site.rglob("*.html")) + list(site.rglob("*.txt")):
+        text = re.sub(r"<[^>]+>", " ", p.read_text(errors="ignore"))
+        for m in re.finditer(r"\b(He|he|Him|him|His|his|Himself|himself)\b", text):
+            if re.search(r"[A-Z]\.\s*$", text[max(0, m.start()-3):m.start()]):
+                continue  # a co-author surname such as "X. He"
+            bad.append((str(p.relative_to(site)), text[max(0, m.start()-40):m.end()+40].replace("\n", " ")))
+    assert not bad, bad[:10]
