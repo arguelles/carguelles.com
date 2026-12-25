@@ -3,7 +3,7 @@ title: "Physics education"
 weight: 6
 blurb: "Summer schools, active learning and how physicists are trained."
 tag: education
-image: img/topic-education.svg
+image: img/topics/education.jpg
 draft_review: true
 selected:
   - "2611.13583"
