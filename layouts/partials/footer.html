@@ -5,7 +5,7 @@
       <a href="https://inspirehep.net/authors/{{ site.Params.inspire_recid }}">INSPIRE</a>
       <a href="https://orcid.org/{{ site.Params.orcid }}">ORCID</a>
       <a href="https://github.com/{{ site.Params.github }}">GitHub</a>
-      {{ with site.Params.bluesky }}<a href="{{ . }}">Bluesky</a>{{ end }}
+      {{ with site.Params.instagram }}<a href="{{ . }}">Instagram</a>{{ end }}
       <a class="contact-link" data-user="{{ site.Params.email_user }}" data-domain="{{ site.Params.email_domain }}" href="{{ "press/" | relURL }}#contact">{{ if eq site.Language.Lang "es" }}Correo{{ else }}Email{{ end }}</a>
     </span>
   </div>

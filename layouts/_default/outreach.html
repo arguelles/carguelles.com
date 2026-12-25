@@ -14,6 +14,12 @@
     <h1>{{ .Title }}{{ if .Params.draft_review }}<span class="draft-badge">draft</span>{{ end }}</h1>
     <div class="prose">{{ .Content }}</div>
   </header>
+  {{ with site.Params.outreach_photo }}
+  <figure class="outreach-photo">
+    {{ partial "img.html" (dict "src" . "alt" "Carlos Argüelles giving a public talk at Astronomy on Tap" "widths" (slice 720 1200 1800) "sizes" "(max-width: 1200px) 100vw, 1120px") }}
+    <figcaption>{{ if $es }}{{ site.Params.outreach_photo_caption_es }}{{ else }}{{ site.Params.outreach_photo_caption }}{{ end }}</figcaption>
+  </figure>
+  {{ end }}
   {{ range $groups }}
   {{ $g := . }}
   {{ $rows := where $items "kind" $g.key }}

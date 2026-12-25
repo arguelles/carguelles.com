@@ -24,7 +24,7 @@
       <h3 id="contact">{{ if $es }}Contacto{{ else }}Contact{{ end }}</h3>
       <p class="contact">
         <a class="contact-link" data-user="{{ site.Params.email_user }}" data-domain="{{ site.Params.email_domain }}" data-show="address" href="#contact">carguelles [at] fas.harvard.edu</a><br>
-        {{ if $es }}Departamento de Física, Universidad de Harvard{{ else }}Department of Physics, Harvard University{{ end }}<br>17 Oxford Street, Cambridge, MA 02138, USA
+        {{ if $es }}Departamento de Física, Universidad de Harvard{{ else }}Department of Physics, Harvard University{{ end }}<br>17 Oxford Street, Cambridge, MA 02138, USA{{ with site.Params.instagram }}<br><a href="{{ . }}">Instagram: @carguellesdel</a>{{ end }}
       </p>
       <p class="contact-note">{{ if $es }}Respondo a periodistas en español e inglés, normalmente el mismo día.{{ else }}I answer journalists in English and Spanish, usually the same day.{{ end }}</p>
     </aside>
