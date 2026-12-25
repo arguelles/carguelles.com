@@ -47,8 +47,9 @@
       </section>
     </div>
     <aside class="about-aside">
-      {{ $img := "" }}{{ with site.Params.portrait }}{{ $img = . }}{{ else }}{{ $img = "img/portrait-placeholder.svg" }}{{ end }}
+      {{ $img := "" }}{{ with site.Params.about_portrait | default site.Params.portrait }}{{ $img = . }}{{ else }}{{ $img = "img/portrait-placeholder.svg" }}{{ end }}
       {{ partial "img.html" (dict "src" $img "alt" "Portrait of Carlos A. Argüelles Delgado" "widths" (slice 300 600 900) "sizes" "(max-width: 900px) 100vw, 300px") }}
+      {{ with site.Params.portrait_credit }}<p class="credit">Photo: {{ . }}</p>{{ end }}
       <h3>Positions</h3>
       <ul class="timeline">
         {{ range $pos.positions }}<li><span class="when">{{ .start }}–{{ .end | default "" }}</span><b>{{ .title }}</b><span>{{ .org }}</span></li>{{ end }}
