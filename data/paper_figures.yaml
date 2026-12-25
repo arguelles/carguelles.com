@@ -93,7 +93,7 @@
   source: 00_PtW_Harvard_Arguelles-Delgado_Nature_25_Q3_build_7_Fig_1-alt.png
 - arxiv: '2610.12208'
   image: img/papers/2610.12208.jpg
-  caption: Combined atmospheric-neutrino fit of Super-Kamiokande, IceCube and KM3NeT/ORCA, which prefers the normal ordering.
+  caption: Combined atmospheric-neutrino fit of Super-Kamiokande, IceCube and KM3NeT/ORCA, which finds evidence for the normal ordering.
   credit: Figure from the article
   source: 00_headline_contour_nmo_orcaavg.png
 - arxiv: '2405.08070'

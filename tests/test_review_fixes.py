@@ -116,3 +116,22 @@ def test_hreflang_alternates(html):
 
 def test_spanish_cv_button_points_to_english_cv(html):
     assert html("es/index.html").select_one("nav a.cv-button")["href"] == "/cv/"
+
+
+def test_home_copy_after_first_review(html):
+    """Carlos's first review round: hero says 'the Andes', bio names him spokesperson,
+    TAMBITO is mentioned, and the Nature World View (not his) is gone."""
+    home = html("index.html")
+    text = home.get_text(" ")
+    assert "to the Andes." in text and "Peruvian Andes" not in text
+    assert "spokesperson of the TAMBO" in text
+    assert "TAMBITO" in text
+    assert "neutrino phenomenologist" in text
+    assert "World View" not in text
+    research = html("research/index.html").get_text(" ")
+    assert "atmospheric and astrophysical neutrinos" in research
+    assert "Annihilation, decay, and scattering signatures from the Galaxy and the Sun." in research
+    news = html("news/index.html").get_text(" ")
+    assert "humanities can help make physics greener" in news
+    assert "evidence for the normal ordering" in news
+    assert "prefers the normal ordering" not in news

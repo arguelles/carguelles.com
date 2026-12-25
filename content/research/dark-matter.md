@@ -1,7 +1,7 @@
 ---
 title: "Dark matter through neutrinos"
 weight: 3
-blurb: "Annihilation, decay and scattering signatures from the Galaxy, the Sun and the atmosphere."
+blurb: "Annihilation, decay, and scattering signatures from the Galaxy and the Sun."
 tag: dark-matter
 image: img/papers/2205.12950.jpg
 draft_review: true
