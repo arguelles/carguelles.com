@@ -59,7 +59,7 @@ members:
   - name: Felix Yu
     group: grad
     role: PhD student, NSF Graduate Research Fellow
-    tags: [methods, IceCube]
+    tags: [astro-flavor, methods, IceCube]
     photo: img/people/yu.jpg
     links: {}
     start: 2023
@@ -240,10 +240,12 @@ alumni:
         role: PhD, University of Wisconsin–Madison (co-advised with Francis Halzen)
         years: 2023
         next: Named postdoctoral fellowship, Université catholique de Louvain
+        tags: [astro-flavor, methods, telescopes]
       - name: Ibrahim Safa
         role: PhD, University of Wisconsin–Madison (co-advised with Francis Halzen)
         years: 2022
         next: Postdoctoral fellow, Columbia University
+        tags: [astro-flavor, dark-matter, telescopes]
       - name: Nicolò Foppiani
         role: PhD, Harvard (co-advised with Roxanne Guenette)
         years: 2022

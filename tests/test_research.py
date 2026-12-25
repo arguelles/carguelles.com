@@ -97,3 +97,18 @@ def test_oscillations_alumni_on_topic(html):
     text = alumni.get_text(" ")
     assert "Barbara Skrzypek" in text and "Alfonso Garc" in text
     assert "Nicholas Kamp" not in text
+
+
+def test_astro_flavor_covers_solar_galactic_and_sources(html):
+    page = html("research/astro-flavor/index.html")
+    text = page.select_one(".prose").get_text(" ")
+    for phrase in ("solar atmosphere", "Galactic", "sources"):
+        assert phrase in text, phrase
+    hrefs = {a["href"] for a in page.select(".prose a")}
+    assert "https://arxiv.org/abs/2507.04193" in hrefs      # Milky Way as a laboratory (MacDonald, Carloni)
+    assert "https://arxiv.org/abs/2604.06509" in hrefs      # source-informed selection (Lazar)
+    people = " ".join(li.get_text(" ") for li in page.select(".topic-people:not(.topic-alumni) li"))
+    for who in ("Kiara Carloni", "Luc Bojorquez-Lopez", "Miller MacDonald", "Felix Yu"):
+        assert who in people, who
+    alumni = page.select_one(".topic-alumni").get_text(" ")
+    assert "Ibrahim Safa" in alumni and "Jeffrey Lazar" in alumni
