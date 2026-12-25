@@ -5,10 +5,10 @@ def test_members_rendered(html):
 
 def test_person_without_photo_shows_initials(html):
     cards = html("group/index.html").select(".person-card")
-    card = next(c for c in cards if c.select_one("h3").get_text(strip=True) == "Nicholas Kamp")
-    assert card.select_one(".initials span").get_text(strip=True) == "NK"
-    card = next(c for c in cards if c.select_one("h3").get_text(strip=True).startswith("Miaochen"))
-    assert card.select_one(".initials span").get_text(strip=True) == "MJ"
+    card = next(c for c in cards if c.select_one("h3").get_text(strip=True) == "Philip Weigel")
+    assert card.select_one(".initials span").get_text(strip=True) == "PW"
+    card = next(c for c in cards if c.select_one("h3").get_text(strip=True) == "Shane Komeiji")
+    assert card.select_one(".initials span").get_text(strip=True) == "SK"
 
 
 def test_alumni_next_optional(html):
@@ -28,3 +28,24 @@ def test_group_photo_is_cropped_to_the_people(repo):
 
     w, h = Image.open(repo / "assets" / "img" / "group" / "group-2026.jpg").size
     assert 1.7 <= w / h <= 1.85, (w, h)
+
+
+LPPC_PHOTO_MEMBERS = [
+    "William Thompson", "Nicholas Kamp", "Gonzalo Herrera", "Miaochen (Andy) Jin", "Pavel Zhelnin",
+    "Felix Yu", "Kiara Carloni", "Alex Wen", "Tanvi Krishnan", "Miller MacDonald", "Luc Bojorquez-Lopez",
+]
+
+
+def test_members_with_lppc_photos_show_a_photo(html, repo):
+    """Each current member whose photo came from the LPPC site has a real image on the card, not initials."""
+    from PIL import Image
+
+    cards = {c.h3.get_text(strip=True): c for c in html("group/index.html").select(".person-card")}
+    for name in LPPC_PHOTO_MEMBERS:
+        assert name in cards, name
+        img = cards[name].select_one(".ph img")
+        assert img is not None, f"{name} still shows initials"
+        assert img["alt"] == name
+    for f in (repo / "assets" / "img" / "people").glob("*.jpg"):
+        w, h = Image.open(f).size
+        assert abs(w / h - 0.8) < 0.02, (f.name, w, h)  # 4:5 like the card

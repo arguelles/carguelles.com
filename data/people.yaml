@@ -10,21 +10,21 @@ members:
     group: postdoc
     role: Postdoctoral fellow
     tags: [TAMBO, astro-flavor]
-    photo: null
+    photo: img/people/thompson.jpg
     links: {}
     start: 2022
   - name: Nicholas Kamp
     group: postdoc
     role: Postdoctoral fellow
     tags: [IceCube, methods, oscillations]
-    photo: null
+    photo: img/people/kamp.jpg
     links: {}
     start: 2023
   - name: Gonzalo Herrera
     group: postdoc
     role: Neutrino Theory Network Fellow (joint with MIT)
     tags: [dark-matter, astro-flavor]
-    photo: null
+    photo: img/people/herrera.jpg
     links: {}
     start: 2025
   - name: Philip Weigel
@@ -46,42 +46,42 @@ members:
     group: grad
     role: PhD student
     tags: [oscillations, IceCube]
-    photo: null
+    photo: img/people/jin.jpg
     links: {}
     start: 2022
   - name: Pavel Zhelnin
     group: grad
     role: PhD student
     tags: [methods, astro-flavor]
-    photo: null
+    photo: img/people/zhelnin.jpg
     links: {}
     start: 2022
   - name: Felix Yu
     group: grad
     role: PhD student, NSF Graduate Research Fellow
     tags: [methods, IceCube]
-    photo: null
+    photo: img/people/yu.jpg
     links: {}
     start: 2023
   - name: Kiara Carloni
     group: grad
     role: PhD student, NSF Graduate Research Fellow
     tags: [astro-flavor, TAMBO]
-    photo: null
+    photo: img/people/carloni.jpg
     links: {}
     start: 2023
   - name: Alex Wen
     group: grad
     role: PhD student, NSERC Fellow
     tags: [astro-flavor, telescopes]
-    photo: null
+    photo: img/people/wen.jpg
     links: {}
     start: 2023
   - name: Tanvi Krishnan
     group: grad
     role: PhD student, DOE Computational Science Graduate Fellow
     tags: [IceCube, methods]
-    photo: null
+    photo: img/people/krishnan.jpg
     links: {}
     start: 2025
   - name: Alba Burgos-Mondéjar
@@ -102,7 +102,7 @@ members:
     group: grad
     role: Incoming PhD student (2027); former undergraduate in the group
     tags: [astro-flavor, IceCube]
-    photo: null
+    photo: img/people/macdonald.jpg
     links: {}
     start: 2023
   # ---- Undergraduates
@@ -110,7 +110,7 @@ members:
     group: undergrad
     role: Undergraduate researcher
     tags: [oscillations]
-    photo: null
+    photo: img/people/bojorquez-lopez.jpg
     links: {}
     start: 2024
   - name: Benjamin Charette
