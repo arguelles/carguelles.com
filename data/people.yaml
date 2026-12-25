@@ -59,7 +59,7 @@ members:
   - name: Felix Yu
     group: grad
     role: PhD student, NSF Graduate Research Fellow
-    tags: [methods, IceCube]
+    tags: [astro-flavor, methods, IceCube]
     photo: img/people/yu.jpg
     links: {}
     start: 2023
@@ -73,14 +73,14 @@ members:
   - name: Alex Wen
     group: grad
     role: PhD student, NSERC Fellow
-    tags: [astro-flavor, telescopes]
+    tags: [oscillations, astro-flavor, telescopes]
     photo: img/people/wen.jpg
     links: {}
     start: 2023
   - name: Tanvi Krishnan
     group: grad
     role: PhD student, DOE Computational Science Graduate Fellow
-    tags: [IceCube, methods]
+    tags: [oscillations, IceCube, methods]
     photo: img/people/krishnan.jpg
     links: {}
     start: 2025
@@ -109,7 +109,7 @@ members:
   - name: Luc Bojorquez-Lopez
     group: undergrad
     role: Undergraduate researcher
-    tags: [oscillations]
+    tags: [astro-flavor]
     photo: img/people/bojorquez-lopez.jpg
     links: {}
     start: 2024
@@ -208,6 +208,7 @@ alumni:
         role: Marie Skłodowska-Curie Fellow
         years: 2021–2023
         next: CDEIGENT Excellence Fellow, IFIC Valencia
+        tags: [oscillations]
       - name: Rui An
         role: Postdoctoral fellow
         years: 2020–2021
@@ -234,14 +235,17 @@ alumni:
         role: PhD, Harvard
         years: 2023
         next: Postdoctoral fellow, UC Berkeley
+        tags: [oscillations]
       - name: Jeffrey Lazar
         role: PhD, University of Wisconsin–Madison (co-advised with Francis Halzen)
         years: 2023
         next: Named postdoctoral fellowship, Université catholique de Louvain
+        tags: [astro-flavor, methods, telescopes]
       - name: Ibrahim Safa
         role: PhD, University of Wisconsin–Madison (co-advised with Francis Halzen)
         years: 2022
         next: Postdoctoral fellow, Columbia University
+        tags: [astro-flavor, dark-matter, telescopes]
       - name: Nicolò Foppiani
         role: PhD, Harvard (co-advised with Roxanne Guenette)
         years: 2022

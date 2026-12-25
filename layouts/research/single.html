@@ -21,6 +21,14 @@
         {{ range . }}<li>{{ .name }}<span>{{ .role }}</span></li>{{ end }}
       </ul>
       {{ end }}
+      {{ $alumni := slice }}
+      {{ range hugo.Data.people.alumni }}{{ range .people }}{{ if and .tags (in .tags $tag) }}{{ $alumni = $alumni | append . }}{{ end }}{{ end }}{{ end }}
+      {{ with $alumni }}
+      <h3>Alumni on this topic</h3>
+      <ul class="topic-people topic-alumni">
+        {{ range . }}<li>{{ .name }}<span>{{ .role }}{{ with .next }} · now {{ . }}{{ end }}</span></li>{{ end }}
+      </ul>
+      {{ end }}
     </aside>
   </div>
 
@@ -41,9 +49,16 @@
   </section>
   {{ end }}
 
-  <nav class="topic-nav">
-    {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
-    {{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+  {{/* Topics in weight order; "Next" moves forward through them and wraps from the last to the first. */}}
+  {{ $topics := .CurrentSection.RegularPages.ByWeight }}
+  {{ $n := len $topics }}
+  {{ $idx := 0 }}
+  {{ range $i, $p := $topics }}{{ if eq $p.RelPermalink $.RelPermalink }}{{ $idx = $i }}{{ end }}{{ end }}
+  {{ $next := index $topics (mod (add $idx 1) $n) }}
+  <nav class="topic-nav" aria-label="Research topics">
+    <a class="all" href="{{ "research/" | relLangURL }}">All research topics</a>
+    <span class="count">{{ printf "%02d" (add $idx 1) }} / {{ printf "%02d" $n }}</span>
+    <a class="next" href="{{ $next.RelPermalink }}">Next: {{ $next.Title }} →</a>
   </nav>
 </div>
 {{ end }}

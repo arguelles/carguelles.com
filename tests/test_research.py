@@ -49,3 +49,66 @@ def test_education_topic_uses_practicum_photo(html):
     assert img and "education" in img["src"] and img["src"].endswith(".webp") and "srcset" in img.attrs
     aside = html("research/education/index.html").select_one(".topic-aside img")
     assert aside and "education" in aside["src"] and aside["src"].endswith(".webp")
+
+
+def test_home_bio_names_phd_and_postdoc_advisors(html):
+    text = html("index.html").select_one(".intro-text").get_text(" ")
+    assert "under the supervision of Francis Halzen" in text
+    assert "Prof. Janet Conrad" in text and "Conrad’s group" in text
+
+
+def test_oscillations_text_follows_review(html):
+    page = html("research/oscillations/index.html")
+    prose = page.select_one(".prose")
+    text = prose.get_text(" ")
+    assert "could reveal effects near the Planck scale" in text
+    assert "analysis group I lead" not in text and "Prof. Janet Conrad" in text and "MIT" in text
+    assert "work with theorists" in text
+    assert "strong evidence" in text and "3.3" in text
+    hrefs = {a["href"] for a in prose.select("a")}
+    assert "https://arxiv.org/abs/2610.12208" in hrefs      # normal-ordering combination
+    assert "https://arxiv.org/abs/2211.02666" in hrefs      # a million atmospheric neutrinos
+    assert "https://arxiv.org/abs/2308.00105" in hrefs      # decoherence, Nature Physics
+
+
+def test_topic_nav_points_forward_and_back_to_overview(html):
+    first = html("research/oscillations/index.html").select_one("nav.topic-nav")
+    assert "←" not in first.get_text()
+    assert first.select_one("a.all")["href"].rstrip("/").endswith("/research")
+    nxt = first.select_one("a.next")
+    assert nxt["href"].rstrip("/").endswith("/research/astro-flavor") and "Next" in nxt.get_text()
+    assert "01" in first.select_one(".count").get_text() and "06" in first.select_one(".count").get_text()
+    last = html("research/education/index.html").select_one("nav.topic-nav")
+    assert last.select_one("a.next")["href"].rstrip("/").endswith("/research/oscillations")
+
+
+def test_oscillations_people_list(html):
+    names = [li.get_text(strip=True) for li in html("research/oscillations/index.html").select(".topic-people li")]
+    joined = " ".join(names)
+    for who in ("Nicholas Kamp", "Miaochen (Andy) Jin", "Alex Wen", "Tanvi Krishnan"):
+        assert who in joined, who
+    assert "Luc Bojorquez-Lopez" not in joined
+
+
+def test_oscillations_alumni_on_topic(html):
+    page = html("research/oscillations/index.html")
+    alumni = page.select_one(".topic-alumni")
+    assert alumni is not None
+    text = alumni.get_text(" ")
+    assert "Barbara Skrzypek" in text and "Alfonso Garc" in text
+    assert "Nicholas Kamp" not in text
+
+
+def test_astro_flavor_covers_solar_galactic_and_sources(html):
+    page = html("research/astro-flavor/index.html")
+    text = page.select_one(".prose").get_text(" ")
+    for phrase in ("solar atmosphere", "Galactic", "sources"):
+        assert phrase in text, phrase
+    hrefs = {a["href"] for a in page.select(".prose a")}
+    assert "https://arxiv.org/abs/2507.04193" in hrefs      # Milky Way as a laboratory (MacDonald, Carloni)
+    assert "https://arxiv.org/abs/2604.06509" in hrefs      # source-informed selection (Lazar)
+    people = " ".join(li.get_text(" ") for li in page.select(".topic-people:not(.topic-alumni) li"))
+    for who in ("Kiara Carloni", "Luc Bojorquez-Lopez", "Miller MacDonald", "Felix Yu"):
+        assert who in people, who
+    alumni = page.select_one(".topic-alumni").get_text(" ")
+    assert "Ibrahim Safa" in alumni and "Jeffrey Lazar" in alumni
