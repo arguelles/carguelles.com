@@ -91,7 +91,11 @@ def test_english_pages_use_us_spelling(site):
     for p in site.rglob("*.html"):
         if p.relative_to(site).parts[0] == "es":
             continue
-        text = re.sub(r"<[^>]+>", " ", p.read_text(errors="ignore"))
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(p.read_text(errors="ignore"), "html.parser")
+        for el in soup.select(".pub-list, .pub, .pub-title"):
+            el.decompose()  # paper titles are quoted as published
+        text = soup.get_text(" ")
         text = re.sub(r"\b[A-Z][a-z]+ Centre\b", "", text)  # proper names such as a "… Centre" institution
         for m in british.finditer(text):
             bad.append((str(p.relative_to(site)), text[max(0, m.start()-30):m.end()+30].replace("\n", " ")))
