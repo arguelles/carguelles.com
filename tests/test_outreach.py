@@ -1,0 +1,30 @@
+"""Outreach page: videos with links, event photo, no view counts; Instagram in the footer."""
+import re
+
+
+def test_mafe_videos_listed_with_links(html):
+    items = html("outreach/index.html").select(".outreach-item a")
+    hrefs = {a["href"] for a in items}
+    assert "https://www.youtube.com/watch?v=3b1W7fC4VzE" in hrefs
+    assert "https://www.youtube.com/watch?v=8P08Urpdkbo" in hrefs
+    es = {a["href"] for a in html("es/divulgacion/index.html").select(".outreach-item a")}
+    assert "https://www.youtube.com/watch?v=3b1W7fC4VzE" in es
+
+
+def test_no_view_counts_on_outreach(site):
+    for p in ("outreach/index.html", "es/divulgacion/index.html"):
+        t = (site / p).read_text().lower()
+        assert not re.search(r"million|millones|views|visualizaciones", t), p
+
+
+def test_outreach_event_photo_with_caption(html):
+    for p in ("outreach/index.html", "es/divulgacion/index.html"):
+        fig = html(p).select_one("figure.outreach-photo")
+        assert fig and fig.select_one("img") and "astronomy-on-tap" in fig.select_one("img")["src"]
+        assert "Astronomy on Tap" in fig.select_one("figcaption").get_text()
+
+
+def test_instagram_in_footer_and_press(html):
+    assert html("index.html").select_one("footer a[href='https://www.instagram.com/carguellesdel/']")
+    assert html("press/index.html").select_one(".press-aside a[href='https://www.instagram.com/carguellesdel/']")
+    assert not html("index.html").select_one("footer a[href*='bsky']")

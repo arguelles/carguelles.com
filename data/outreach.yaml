@@ -8,7 +8,21 @@
   kind: video
   url: ""
 - year: 2026
-  title: "Somos lo que somos: live science demonstrations and Q&A (about 2.1 million views)"
+  title: "Chismeamos! Nos visita el primo de Mafe"
+  venue: YouTube, 16 November 2026
+  place: Peru
+  lang: es
+  kind: video
+  url: "https://www.youtube.com/watch?v=8P08Urpdkbo"
+- year: 2026
+  title: "El primo físico de Mafe nos enseña: experimentos de física"
+  venue: YouTube, 21 August 2026
+  place: Peru
+  lang: es
+  kind: video
+  url: "https://www.youtube.com/watch?v=3b1W7fC4VzE"
+- year: 2026
+  title: "Somos lo que somos: live science demonstrations and Q&A"
   venue: Zaca TV
   place: Peru
   lang: es
