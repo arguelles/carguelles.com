@@ -3,7 +3,7 @@
 # photo: path under assets/img/people/ or null (card shows initials).
 # tags: research-topic slugs (oscillations, astro-flavor, dark-matter, telescopes, methods, education)
 #       and experiment names (IceCube, KM3NeT, TAMBO). Leave empty when unsure.
-# Carlos is not listed here; the whole site is his page.
+# Carlos is not listed here; the whole site is their page. Carlos uses they/them.
 members:
   # ---- Postdoctoral fellows
   - name: William Thompson

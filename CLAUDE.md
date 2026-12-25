@@ -58,7 +58,7 @@ Image params are paths under `assets/`; empty means the placeholder SVG.
 ## Rules
 
 - `draft_review: true` in front matter marks text Carlos has not reviewed; it renders a "draft" badge.
-  `scripts/check_release.py public` refuses to pass while any remains. Remove the flag only after his review.
+  `scripts/check_release.py public` refuses to pass while any remains. Remove the flag only after their review. Carlos uses they/them pronouns everywhere on the site.
 - Placeholders: `placeholder: true` people, `*-placeholder.svg` images. The release check lists them.
 - Prose is in Carlos's voice: sober, plain, short sentences; "article" not "paper" in formal text.
 - No JS frameworks, no analytics, no external font or CDN requests. Keep every HTML page under 300 KB.
