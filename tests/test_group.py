@@ -1,3 +1,4 @@
+import pytest
 def test_members_rendered(html):
     cards = html("group/index.html").select(".person-card")
     assert cards and cards[0].select_one("h3").get_text(strip=True) == "William Thompson"
@@ -51,7 +52,8 @@ def test_members_with_lppc_photos_show_a_photo(html, repo):
         assert abs(w / h - 0.8) < 0.02, (f.name, w, h)  # 4:5 like the card
 
 
-def test_shefali_card_shows_photo(html):
-    card = next(c for c in html("group/index.html").select(".person-card") if "Shefali" in c.get_text())
+@pytest.mark.parametrize("name,slug", [("Shefali", "shefali"), ("Eliot Genton", "genton")])
+def test_card_shows_photo_sent_by_carlos(html, name, slug):
+    card = next(c for c in html("group/index.html").select(".person-card") if name in c.get_text())
     img = card.select_one(".ph img")
-    assert img is not None and "shefali" in img["src"]
+    assert img is not None and slug in img["src"]
