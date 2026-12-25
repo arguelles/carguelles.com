@@ -80,3 +80,19 @@ def test_site_refers_to_carlos_as_they(site):
                 continue  # a co-author surname such as "X. He"
             bad.append((str(p.relative_to(site)), text[max(0, m.start()-40):m.end()+40].replace("\n", " ")))
     assert not bad, bad[:10]
+
+
+def test_english_pages_use_us_spelling(site):
+    """Carlos wants US English throughout: no flavour, centre, kilometre, -ise, honour, colour."""
+    import re
+    british = re.compile(r"\b(flavours?|flavoured|colours?|centres?|kilometres?|metres?|organis(e|es|ed|ing)|optimis(e|es|ed|ing|ation)|"
+                         r"analys(e|ed|ing)|honours?|behaviours?|neighbours?|programmes?|modelling|modelled|catalogue|grey|whilst|amongst)\b", re.I)
+    bad = []
+    for p in site.rglob("*.html"):
+        if p.relative_to(site).parts[0] == "es":
+            continue
+        text = re.sub(r"<[^>]+>", " ", p.read_text(errors="ignore"))
+        text = re.sub(r"\b[A-Z][a-z]+ Centre\b", "", text)  # proper names such as a "… Centre" institution
+        for m in british.finditer(text):
+            bad.append((str(p.relative_to(site)), text[max(0, m.start()-30):m.end()+30].replace("\n", " ")))
+    assert not bad, bad[:12]
