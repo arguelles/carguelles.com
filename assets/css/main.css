@@ -321,7 +321,8 @@ h2.year { font-family: var(--mono); font-size: 13px; letter-spacing: .14em; colo
 .outreach-item .lang { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; color: var(--sky); border: 1px solid var(--line); padding: 1px 6px; border-radius: 3px; }
 .press-grid { display: grid; grid-template-columns: 1fr 320px; gap: 56px; align-items: start; padding-bottom: 24px; }
 .press-text p { font-size: 17px; }
-.press-photo img { border-radius: var(--radius); margin-bottom: 14px; }
+.press-photo img { border-radius: var(--radius); margin-bottom: 6px; }
+.press-photo .credit, .about-aside .credit { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; color: var(--muted); margin: 0 0 14px; }
 .press-downloads { display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px; }
 .press-downloads .btn { text-align: center; }
 .press-aside h3 { font-size: 16px; margin-bottom: 6px; }

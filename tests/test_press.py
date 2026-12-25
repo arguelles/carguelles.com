@@ -24,3 +24,19 @@ def test_outreach_spanish_items_marked(html):
 def test_outreach_groups(html):
     heads = [h.get_text(strip=True) for h in html("outreach/index.html").select("h2")]
     assert "Videos" in heads and "Public talks" in heads
+
+
+def test_press_photo_has_credit_and_two_downloads(html):
+    h = html("press/index.html")
+    credit = h.select_one(".press-photo .credit")
+    assert credit and "Abrar Sajjad" in credit.get_text()
+    assert h.select_one("a[href$='/press/ArguellesDelgado-press-photo.jpg']")
+    assert h.select_one("a[href$='/press/ArguellesDelgado-press-photo-studio.jpg']")
+    es = html("es/prensa/index.html")
+    assert "Abrar Sajjad" in es.select_one(".press-photo .credit").get_text()
+
+
+def test_about_portrait_differs_from_home_portrait(html):
+    home = html("index.html").select_one(".intro .portrait img")["src"]
+    about = html("about/index.html").select_one(".about-aside img")["src"]
+    assert "carlos-portrait" in home and "carlos-about" in about
