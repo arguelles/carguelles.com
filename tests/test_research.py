@@ -155,3 +155,15 @@ def test_dark_matter_people_follow_review(html):
     hrefs = {a["href"] for a in page.select("a[href]")}
     assert "https://arxiv.org/abs/2205.03416" in hrefs   # Skrzypek & Chianese, decaying dark matter
     assert "https://arxiv.org/abs/2502.09454" in hrefs   # HNL search in DeepCore
+
+
+def test_dark_matter_lists_genton_and_lazar_with_their_papers(html):
+    page = html("research/dark-matter/index.html")
+    people = " ".join(b.get_text(" ", strip=True) for b in page.select(".topic-people:not(.topic-alumni)"))
+    alumni = " ".join(b.get_text(" ", strip=True) for b in page.select(".topic-alumni"))
+    assert "Eliot Genton" in people and "Jeffrey Lazar" in alumni
+    hrefs = {a["href"] for a in page.select("a[href]")}
+    for a in ("2507.08457", "2507.14943", "2605.06600"):
+        assert f"https://arxiv.org/abs/{a}" in hrefs, a
+    text = page.get_text(" ", strip=True)
+    assert "former student Jeff Lazar" in text and "PhD student Eliot Genton" in text
