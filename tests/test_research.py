@@ -198,3 +198,17 @@ def test_site_prose_says_our_group_not_the_group(site):
         for m in re.finditer(r"\b[Tt]he group\b(?!\s+(page|photo))", text):
             bad.append((page, text[max(0, m.start()-30):m.end()+30].replace("\n", " ")))
     assert not bad, bad
+
+
+def test_telescopes_gen2_funding_and_synergies(html):
+    h = html("research/telescopes/index.html")
+    text = h.get_text(" ", strip=True)
+    assert "Mid-scale Research Infrastructure" in text and "Harvard among them" in text
+    assert h.select_one('a[href*="icecube.wisc.edu/news/awards/2026/12"]')
+    assert "SINE and UNDINE" in text and "gravitational-wave detectors" in text
+    assert "postdoctoral fellow Nick Kamp" in text
+    for arxiv in ["2501.08278", "2605.14279"]:
+        in_prose = [a for a in h.select(f'a[href*="{arxiv}"]') if not a.find_parent(class_="selected-papers")]
+        assert in_prose, arxiv
+    paras = [p.get_text(" ", strip=True) for p in h.select(".prose p")]
+    assert paras and paras[-1].startswith("Our group also looks for ways")
