@@ -112,3 +112,32 @@ def test_astro_flavor_covers_solar_galactic_and_sources(html):
         assert who in people, who
     alumni = page.select_one(".topic-alumni").get_text(" ")
     assert "Ibrahim Safa" in alumni and "Jeffrey Lazar" in alumni
+
+
+def test_astro_flavor_text_follows_second_review(html):
+    text = html("research/astro-flavor/index.html").get_text(" ", strip=True)
+    for phrase in [
+        "is a sign of new physics",
+        "inferred from the morphology",
+        "Among the three flavors, tau neutrinos",
+        "one of the cleanest and most sensitive probes of Planck-scale physics",
+        "current and next-generation telescopes",
+        "put in context within the global landscape by incorporating observations from IceCube and Auger",
+        "Together with my former student Jeff Lazar and my graduate student Pavel Zhelnin",
+        "undergraduate student Luc Bojorquez-Lopez",
+        "Graduate student Kiara Carloni",
+        "The Galaxy as an ultra-long-baseline interferometer.",
+        "The Sun as a neutrino source.",
+        "former student Jeff Lazar searched for evidence of neutrino emission",
+        "current PhD student Felix Yu",
+        "LZ",
+    ]:
+        assert phrase in text, phrase
+    for gone in ["As a faculty member", "placed in the global neutrino landscape",
+                 "Ibrahim Safa searched", "The Galaxy as a baseline", "Tau neutrinos are the key"]:
+        assert gone not in text, gone
+
+
+def test_research_pages_label_named_students_with_their_role(html):
+    osc = html("research/oscillations/index.html").get_text(" ", strip=True)
+    assert "led by PhD student Miaochen Jin" in osc
