@@ -94,7 +94,7 @@ members:
   - name: Eliot Genton
     group: grad
     role: PhD student, Université Libre de Bruxelles (co-advised with Juan Antonio Aguilar); in residence at Harvard in 2026
-    tags: [IceCube]
+    tags: [IceCube, dark-matter]
     photo: img/people/genton.jpg
     links: {}
     start: 2023
@@ -241,7 +241,7 @@ alumni:
         role: PhD, University of Wisconsin–Madison (co-advised with Francis Halzen)
         years: 2023
         next: Named postdoctoral fellowship, Université catholique de Louvain
-        tags: [astro-flavor, methods, telescopes]
+        tags: [astro-flavor, methods, telescopes, dark-matter]
       - name: Ibrahim Safa
         role: PhD, University of Wisconsin–Madison (co-advised with Francis Halzen)
         years: 2022
