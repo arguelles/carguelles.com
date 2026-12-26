@@ -30,7 +30,7 @@
 
       <section id="funding">
         <h2>Funding</h2>
-        <p>The group's work is supported by the agencies and foundations below. Current awards:</p>
+        <p>Our group's work is supported by the agencies and foundations below. Current awards:</p>
         <ul class="grant-list">
           {{ range where $grants "current" true }}
           <li><b>{{ .funder }}</b> — {{ .title }} <span class="since">{{ .years }}{{ with .role }} · {{ . }}{{ end }}</span></li>

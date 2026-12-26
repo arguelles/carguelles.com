@@ -41,7 +41,7 @@ outreach_photo = "img/outreach/astronomy-on-tap-2026.jpg"
 outreach_photo_caption = "Astronomy on Tap, 2026."
 outreach_photo_caption_es = "Astronomy on Tap, 2026."
 group_photo = "img/group/group-2026.jpg"
-group_photo_caption = "The group at the 2026 retreat."
+group_photo_caption = "Our group at the 2026 retreat."
 
 [[menus.main]]
 name = "Home"

@@ -5,7 +5,7 @@ def test_hero(html):
     h = html("index.html")
     assert "Hunting new physics with neutrinos" in h.select_one(".hero h1").get_text()
     btns = [a.get_text(strip=True) for a in h.select(".hero .btn")]
-    assert btns == ["Join the group", "Press & contact"]
+    assert btns == ["Join our group", "Press & contact"]
     assert h.select_one(".hero .btn-primary")["href"].endswith("/group/join/")
 
 
