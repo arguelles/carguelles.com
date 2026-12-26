@@ -85,7 +85,7 @@ def test_site_refers_to_carlos_as_they(site):
 def test_english_pages_use_us_spelling(site):
     """Carlos wants US English throughout: no flavour, centre, kilometre, -ise, honour, colour."""
     import re
-    british = re.compile(r"\b(flavours?|flavoured|colours?|centres?|kilometres?|metres?|organis(e|es|ed|ing)|optimis(e|es|ed|ing|ation)|"
+    british = re.compile(r"\b(flavours?|flavoured|colours?|centres?|kilometres?|metres?|organis(e|es|ed|ing)|finalis(e|es|ed|ing)|optimis(e|es|ed|ing|ation)|"
                          r"analys(e|ed|ing)|honours?|behaviours?|neighbours?|programmes?|modelling|modelled|catalogue|grey|whilst|amongst)\b", re.I)
     bad = []
     for p in site.rglob("*.html"):

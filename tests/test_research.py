@@ -167,3 +167,34 @@ def test_dark_matter_lists_genton_and_lazar_with_their_papers(html):
         assert f"https://arxiv.org/abs/{a}" in hrefs, a
     text = page.get_text(" ", strip=True)
     assert "former student Jeff Lazar" in text and "PhD student Eliot Genton" in text
+
+
+def test_telescopes_text_follows_review(html):
+    h = html("research/telescopes/index.html")
+    text = h.get_text(" ", strip=True)
+    assert "Our group works on four telescopes" in text
+    assert "candidate site" in text and "Colca valley" in text
+    assert "will yield new insight into ultra-high-energy astrophysical sources" in text
+    assert "confirm the existence of the cosmogenic neutrino flux" in text
+    assert "would already reveal" not in text
+    em = h.select_one(".topic-body em, .prose em, article em")
+    assert em is not None and "Nature Astronomy" in em.get_text()
+    assert "experiment concept paper" in text and "design paper" not in text
+    assert h.select_one('a[href*="10.1038/s41550-026-02916-4"]')
+    people = [li.get_text(" ", strip=True) for li in h.select(".topic-people:not(.topic-alumni) li")]
+    for name in ["Nicholas Kamp", "Kiara Carloni", "Tanvi Krishnan", "Shefali Shefali", "Pavel Zhelnin"]:
+        assert any(name in p for p in people), name
+    assert not any("Alex Wen" in p for p in people)
+
+
+def test_site_prose_says_our_group_not_the_group(site):
+    import re
+    bad = []
+    for page in ["index.html", "research/telescopes/index.html", "research/astro-flavor/index.html",
+                 "research/methods/index.html", "group/index.html", "group/join/index.html", "about/index.html"]:
+        text = (site / page).read_text()
+        text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", text, flags=re.S)
+        text = re.sub(r"<[^>]+>", " ", text)
+        for m in re.finditer(r"\b[Tt]he group\b(?!\s+(page|photo))", text):
+            bad.append((page, text[max(0, m.start()-30):m.end()+30].replace("\n", " ")))
+    assert not bad, bad

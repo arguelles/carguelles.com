@@ -16,7 +16,7 @@ members:
   - name: Nicholas Kamp
     group: postdoc
     role: Postdoctoral fellow
-    tags: [IceCube, methods, oscillations, dark-matter]
+    tags: [IceCube, methods, oscillations, dark-matter, telescopes]
     photo: img/people/kamp.jpg
     links: {}
     start: 2023
@@ -37,7 +37,7 @@ members:
   - name: Shefali Shefali
     group: postdoc
     role: Postdoctoral fellow
-    tags: []
+    tags: [telescopes, TAMBO]
     photo: img/people/shefali.jpg
     links: {}
     start: 2026
@@ -52,7 +52,7 @@ members:
   - name: Pavel Zhelnin
     group: grad
     role: PhD student
-    tags: [methods, astro-flavor]
+    tags: [methods, astro-flavor, telescopes]
     photo: img/people/zhelnin.jpg
     links: {}
     start: 2022
@@ -66,21 +66,21 @@ members:
   - name: Kiara Carloni
     group: grad
     role: PhD student, NSF Graduate Research Fellow
-    tags: [astro-flavor, TAMBO]
+    tags: [astro-flavor, TAMBO, telescopes]
     photo: img/people/carloni.jpg
     links: {}
     start: 2023
   - name: Alex Wen
     group: grad
     role: PhD student, NSERC Fellow
-    tags: [oscillations, astro-flavor, telescopes]
+    tags: [oscillations, astro-flavor]
     photo: img/people/wen.jpg
     links: {}
     start: 2023
   - name: Tanvi Krishnan
     group: grad
     role: PhD student, DOE Computational Science Graduate Fellow
-    tags: [oscillations, IceCube, methods]
+    tags: [oscillations, IceCube, methods, telescopes]
     photo: img/people/krishnan.jpg
     links: {}
     start: 2025
@@ -100,7 +100,7 @@ members:
     start: 2023
   - name: Miller MacDonald
     group: grad
-    role: Incoming PhD student (2027); former undergraduate in the group
+    role: Incoming PhD student (2027); former undergraduate in our group
     tags: [astro-flavor, IceCube]
     photo: img/people/macdonald.jpg
     links: {}
@@ -292,13 +292,13 @@ alumni:
       - name: Eliot Genton
         role: École Normale Supérieure
         years: 2022
-        next: PhD student in the group
+        next: PhD student in our group
   - group: Undergraduates
     people:
       - name: Miller MacDonald
         role: Harvard
         years: 2023–2026
-        next: PhD student in the group
+        next: PhD student in our group
       - name: Christopher Prainito
         role: Harvard
         years: 2025–2026
@@ -390,7 +390,7 @@ alumni:
       - name: Alba Burgos-Mondéjar
         role: Visiting from the University of Cambridge
         years: 2025
-        next: PhD student in the group
+        next: PhD student in our group
       - name: David Kim
         role: Visiting from Cornell University
         years: 2022–2023
