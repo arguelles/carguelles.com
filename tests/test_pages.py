@@ -16,3 +16,10 @@ def test_software_cards_show_stars(html):
 def test_about_lists_memberships(html):
     t = html("about/index.html").get_text()
     assert "IceCube" in t and "KM3NeT" in t and "TAMBO" in t
+
+
+def test_about_carries_training_and_personal_notes_from_old_site(html):
+    text = html("about/index.html").get_text(" ", strip=True)
+    for phrase in ["Joachim Kopp and Marcela Carena", "IMPA", "Wisconsin IceCube Particle Astrophysics Center",
+                   "Borges", "Peruvian food"]:
+        assert phrase in text, phrase
