@@ -141,3 +141,17 @@ def test_astro_flavor_text_follows_second_review(html):
 def test_research_pages_label_named_students_with_their_role(html):
     osc = html("research/oscillations/index.html").get_text(" ", strip=True)
     assert "led by PhD student Miaochen Jin" in osc
+
+
+def test_dark_matter_people_follow_review(html):
+    page = html("research/dark-matter/index.html")
+    people = " ".join(b.get_text(" ", strip=True) for b in page.select(".topic-people:not(.topic-alumni)"))
+    alumni = " ".join(b.get_text(" ", strip=True) for b in page.select(".topic-alumni"))
+    assert "Nicholas Kamp" in people
+    assert "Diyaselis Delgado" in alumni and "Barbara Skrzypek" in alumni
+    text = page.get_text(" ", strip=True)
+    assert "my former student Diyaselis Delgado" in text
+    assert "Postdoctoral fellow Nick Kamp" in text
+    hrefs = {a["href"] for a in page.select("a[href]")}
+    assert "https://arxiv.org/abs/2205.03416" in hrefs   # Skrzypek & Chianese, decaying dark matter
+    assert "https://arxiv.org/abs/2502.09454" in hrefs   # HNL search in DeepCore

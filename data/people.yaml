@@ -16,7 +16,7 @@ members:
   - name: Nicholas Kamp
     group: postdoc
     role: Postdoctoral fellow
-    tags: [IceCube, methods, oscillations]
+    tags: [IceCube, methods, oscillations, dark-matter]
     photo: img/people/kamp.jpg
     links: {}
     start: 2023
@@ -231,11 +231,12 @@ alumni:
         role: PhD, Harvard
         years: 2025
         next: MIT Lincoln Laboratory
+        tags: [dark-matter]
       - name: Barbara Skrzypek
         role: PhD, Harvard
         years: 2023
         next: Postdoctoral fellow, UC Berkeley
-        tags: [oscillations]
+        tags: [oscillations, dark-matter]
       - name: Jeffrey Lazar
         role: PhD, University of Wisconsin–Madison (co-advised with Francis Halzen)
         years: 2023
