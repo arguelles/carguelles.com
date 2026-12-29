@@ -37,12 +37,17 @@
     <div class="sec-head"><h2>Selected papers</h2><a href="{{ "publications/" | relLangURL }}">All publications →</a></div>
     <div class="pub-list">
       {{ range . }}
+        {{ if reflect.IsMap . }}
+          {{/* A paper not on INSPIRE, given inline with title, authors, n_authors, journal, year, doi. */}}
+          {{ partial "pub-entry.html" (dict "pub" . "figures" false) }}
+        {{ else }}
         {{ $id := printf "%v" . }}
         {{ $hits := where $items "arxiv" $id }}
         {{ if $hits }}
           {{ partial "pub-entry.html" (dict "pub" (index $hits 0) "figures" true) }}
         {{ else }}
           {{ warnf "selected id not found: %s" $id }}
+        {{ end }}
         {{ end }}
       {{ end }}
     </div>

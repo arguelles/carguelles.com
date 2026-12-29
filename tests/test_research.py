@@ -214,6 +214,24 @@ def test_telescopes_gen2_funding_and_synergies(html):
     assert paras and paras[-1].startswith("Our group also looks for ways")
 
 
+def test_education_text_follows_review(html):
+    h = html("research/education/index.html")
+    text = h.get_text(" ", strip=True)
+    assert "We organize the Cosmic Neutrino Practicum" in text and "I organize" not in text
+    assert "Prof. Louis Deslauriers" in text and "physics education researcher" in text
+    assert "AI" in text and "classroom" in text
+    assert [a for a in h.select('a[href*="2611.13583"]') if not a.find_parent(class_="selected-papers")]
+    assert [a for a in h.select('a[href*="10.1080/0047231X.2026.2620442"]') if not a.find_parent(class_="selected-papers")]
+    pubs = h.select(".selected-papers .pub")
+    assert len(pubs) >= 3
+    titles = [p.select_one(".pub-title") for p in pubs]
+    two_stage = [t for t in titles if "Two-Stage Final Exams" in t.get_text()]
+    assert two_stage and "10.1080/0047231X.2026.2620442" in two_stage[0]["href"]
+    people = [li.get_text(" ", strip=True) for li in h.select(".topic-people:not(.topic-alumni) li")]
+    for name in ["William Thompson", "Nicholas Kamp", "Gonzalo Herrera"]:
+        assert any(name in p for p in people), name
+
+
 def test_methods_text_follows_review(html):
     h = html("research/methods/index.html")
     text = h.get_text(" ", strip=True)

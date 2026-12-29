@@ -9,21 +9,21 @@ members:
   - name: William Thompson
     group: postdoc
     role: Postdoctoral fellow
-    tags: [TAMBO, astro-flavor]
+    tags: [TAMBO, astro-flavor, education]
     photo: img/people/thompson.jpg
     links: {}
     start: 2022
   - name: Nicholas Kamp
     group: postdoc
     role: Postdoctoral fellow
-    tags: [IceCube, methods, oscillations, dark-matter, telescopes]
+    tags: [IceCube, methods, oscillations, dark-matter, telescopes, education]
     photo: img/people/kamp.jpg
     links: {}
     start: 2023
   - name: Gonzalo Herrera
     group: postdoc
     role: Neutrino Theory Network Fellow (joint with MIT)
-    tags: [dark-matter, astro-flavor]
+    tags: [dark-matter, astro-flavor, education]
     photo: img/people/herrera.jpg
     links: {}
     start: 2025
