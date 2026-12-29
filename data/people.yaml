@@ -66,14 +66,14 @@ members:
   - name: Kiara Carloni
     group: grad
     role: PhD student, NSF Graduate Research Fellow
-    tags: [astro-flavor, TAMBO, telescopes]
+    tags: [astro-flavor, TAMBO, telescopes, methods]
     photo: img/people/carloni.jpg
     links: {}
     start: 2023
   - name: Alex Wen
     group: grad
     role: PhD student, NSERC Fellow
-    tags: [oscillations, astro-flavor]
+    tags: [oscillations, astro-flavor, methods]
     photo: img/people/wen.jpg
     links: {}
     start: 2023

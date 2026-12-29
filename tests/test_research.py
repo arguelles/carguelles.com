@@ -230,3 +230,28 @@ def test_education_text_follows_review(html):
     people = [li.get_text(" ", strip=True) for li in h.select(".topic-people:not(.topic-alumni) li")]
     for name in ["William Thompson", "Nicholas Kamp", "Gonzalo Herrera"]:
         assert any(name in p for p in people), name
+
+
+def test_methods_text_follows_review(html):
+    h = html("research/methods/index.html")
+    text = h.get_text(" ", strip=True)
+    assert "instrumentation" in h.select_one("h1").get_text().lower()
+    for phrase in [
+        "neutrino oscillations and the propagation of high-energy neutrinos",
+        "Hyper-K, and DUNE",
+        "MINERvA, DUNE, and even an eventual muon collider",
+        "first open-source neutrino simulation",
+        "GraphNeT collaboration to assess machine-learning",
+        "statistical methods for telescopes",
+        "of which we are a member group",
+        "Reina Maruyama", "Spencer Axani", "CosmicWatch", "DM-Ice",
+        "installed in the IceCube Upgrade", "in-situ", "water tank", "IceCube-Gen2",
+    ]:
+        assert phrase in text, phrase
+    assert "TauRunner" not in text and "SQuIDS complete the set" not in text
+    for arxiv in ["2506.04491", "2406.01745", "2304.14526"]:
+        assert [a for a in h.select(f'a[href*="{arxiv}"]') if not a.find_parent(class_="selected-papers")], arxiv
+    assert h.select_one('a[href*="iaifi.org"]')
+    people = [li.get_text(" ", strip=True) for li in h.select(".topic-people:not(.topic-alumni) li")]
+    for name in ["Alex Wen", "Kiara Carloni", "Nicholas Kamp"]:
+        assert any(name in p for p in people), name
