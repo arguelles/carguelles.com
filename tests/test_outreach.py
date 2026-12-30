@@ -45,3 +45,14 @@ def test_congress_forum_uses_its_official_name(html):
         text = html(page).get_text(" ", strip=True)
         assert "Foro Internacional Creación del Ministerio de Ciencia, Tecnología e Innovación" in text, page
         assert "international forum on the creation" not in text, page
+
+
+def test_benassal_eclipse_event_listed(html):
+    url = "https://www.uv.es/uvweb/fisica/es/noticias/gabriela-barenboim-oscar-vives-profesores-del-departamento-fisica-teorica-organizan-observacion-del-eclipse-del-dia-12-agosto-benassal-castello-1285923244418/Novetat.html?id=1286498823718"
+    for page in ("outreach/index.html", "es/divulgacion/index.html"):
+        h = html(page)
+        row = next((li for li in h.select(".outreach-item") if "Benassal" in li.get_text()), None)
+        assert row is not None, page
+        assert row.select_one(f'a[href="{url}"]'), page
+        text = row.get_text(" ", strip=True)
+        assert "12 August 2026" in text and "Barenboim" in text and "Spain" in text
