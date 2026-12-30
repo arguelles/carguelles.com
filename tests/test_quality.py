@@ -120,3 +120,19 @@ def test_english_prose_uses_the_oxford_comma(site):
         text = re.sub(r"\s+", " ", (site / page).read_text())  # raw: some series sit in meta descriptions
         for phrase in phrases:
             assert phrase in text, (page, phrase)
+
+
+def test_release_check_passes_on_the_site(site, repo):
+    """Go-live gate: no draft badge or placeholder anywhere; missing press links are only a warning."""
+    r = subprocess.run([sys.executable, "scripts/check_release.py", str(site)], capture_output=True, text=True, cwd=repo)
+    assert r.returncode == 0, r.stdout
+    assert "draft-badge" not in r.stdout
+
+
+def test_release_check_warns_on_press_without_url(repo, tmp_path):
+    public = tmp_path / "public"
+    public.mkdir()
+    (public / "index.html").write_text("<h1>ok</h1>")
+    r = subprocess.run([sys.executable, "scripts/check_release.py", str(public)], capture_output=True, text=True, cwd=repo)
+    assert r.returncode == 0
+    assert "warning: data/press.yaml" in r.stdout

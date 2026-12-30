@@ -2,7 +2,6 @@
 title: Press & contact
 layout: press
 description: "Press kit and contact information for Carlos A. Argüelles Delgado: plain-language summaries, photo, coverage, email."
-draft_review: true
 ---
 
 **Who I am.** I am a particle physicist at Harvard University. I study neutrinos, the lightest and most elusive particles of matter, with detectors at both ends of the Americas: IceCube, a cubic kilometer of instrumented ice at the South Pole, and TAMBO, an observatory being built in a canyon in the Peruvian Andes. I grew up in Lima and I am happy to speak to the press in English or Spanish.
