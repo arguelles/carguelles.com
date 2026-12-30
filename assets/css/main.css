@@ -227,6 +227,12 @@ section.band { padding: 64px 0; border-bottom: 1px solid var(--line); }
 /* ---------- publications ---------- */
 .pub-section { padding: 24px 0 48px; border-top: 1px solid var(--line); }
 .pub-category { font-family: var(--serif); font-size: 20px; margin: 28px 0 10px; color: var(--crimson); }
+.pub-category-count { font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--muted); margin-left: 10px; vertical-align: 2px; }
+.pub-jump { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 36px 0 4px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 14px; font-weight: 600; }
+.pub-jump a { color: var(--crimson); }
+.pub-cv-category { scroll-margin-top: 80px; }
+.pub-show-all { margin: 10px 0 6px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; background: transparent; font: inherit; font-size: 14px; font-weight: 600; color: var(--crimson); cursor: pointer; }
+.pub-show-all:hover { border-color: var(--crimson); }
 .pub-list { display: flex; flex-direction: column; }
 .pub { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .pub-title { font-family: var(--serif); font-size: 18px; font-weight: 700; line-height: 1.3; }

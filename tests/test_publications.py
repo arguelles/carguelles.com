@@ -25,3 +25,38 @@ def test_proceedings_on_their_own_page(html, site):
     proc = html("publications/proceedings/index.html")
     assert proc.select('#all .pub[data-type="conference paper"]')
     assert proc.select_one("a.pub-switch")["href"].endswith("/publications/")
+
+
+def test_selected_block_has_highlights_then_five_cv_categories(html):
+    h = html("publications/index.html")
+    cats = [next(c.strings).strip() for c in h.select("#selected .pub-category")]  # heading text without the count badge
+    assert cats[0] == "Most significant"
+    assert cats[1:] == ["Particle physics", "Astrophysics & astroparticle physics",
+                        "Statistics, computing & experimental methods", "Physics education", "Physics & society"]
+    jump = [a.get_text(strip=True) for a in h.select("#selected .pub-jump a")]
+    assert jump == cats[1:]
+    for a in h.select("#selected .pub-jump a"):
+        assert h.find(id=a["href"][1:]) is not None, a["href"]
+
+
+def test_long_categories_open_with_six_papers(html):
+    h = html("publications/index.html")
+    for cat in h.select("#selected .pub-cv-category"):
+        pubs = cat.select(".pub")
+        more = cat.select(".pub.pub-more")
+        btn = cat.select_one("button.pub-show-all")
+        if len(pubs) > 6:
+            assert len(more) == len(pubs) - 6 and btn is not None
+            assert str(len(pubs)) in btn.get_text()
+        else:
+            assert not more and btn is None
+    pp = h.find(id="cat-particle-physics")
+    assert pp and len(pp.select(".pub")) >= 60
+
+
+def test_cv_categories_render_papers_absent_from_inspire(html):
+    h = html("publications/index.html")
+    titles = [t.get_text() for t in h.select("#selected .pub-cv-category .pub-title")]
+    assert any("Two-Stage Final Exams" in t for t in titles)
+    assert any("humanities can help make physics greener" in t for t in titles)
+    assert any("Saturn" in t for t in titles)

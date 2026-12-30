@@ -70,3 +70,7 @@ Image params are paths under `assets/`; empty means the placeholder SVG.
 - Follow a run: `gh run list --limit 1` then `gh run watch <id> --exit-status`.
 - Preview URL until the domain is pointed: https://arguelles.github.io/carguelles.com/
 - Go-live steps (DNS at Namecheap, `static/CNAME`) are Task 14 of the plan.
+
+## Selected publications by topic
+
+The five categories at the top of `/publications/` come from the CV's "Selected Publications in ..." sections. After a CV update run `pixi run cv-selected <CV.pdf>`; it rewrites `data/cv_selected.yaml` and refuses if a paper is neither on INSPIRE nor described in `data/cv_selected_extra.yaml`. The "Most significant" block above them stays in `data/selected_publications.yaml`.

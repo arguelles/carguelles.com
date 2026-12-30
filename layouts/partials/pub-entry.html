@@ -1,10 +1,10 @@
-{{/* One publication. Context: dict with "pub" (an item of data/publications.json) and optional "figures" (bool). */}}
+{{/* One publication. Context: dict with "pub" (an item of data/publications.json, or an inline entry with the same fields), optional "figures" (bool) and optional "class" (extra CSS class). */}}
 {{ $p := .pub }}
 {{ $href := $p.inspire_url }}
 {{ with $p.arxiv }}{{ $href = printf "https://arxiv.org/abs/%s" . }}{{ else }}{{ with $p.doi }}{{ $href = printf "https://doi.org/%s" . }}{{ end }}{{ end }}
 {{ $fig := dict }}
 {{ if and .figures $p.arxiv }}{{ with hugo.Data.paper_figures }}{{ with where . "arxiv" $p.arxiv }}{{ $fig = index . 0 }}{{ end }}{{ end }}{{ end }}
-<div class="pub{{ if $fig.image }} has-fig{{ end }}" data-year="{{ $p.year }}" data-type="{{ $p.type }}">
+<div class="pub{{ if $fig.image }} has-fig{{ end }}{{ with .class }} {{ . }}{{ end }}" data-year="{{ $p.year }}" data-type="{{ $p.type }}">
   {{ with $fig.image }}
   <a class="pub-fig" href="{{ $href }}">
     {{ partial "img.html" (dict "src" . "alt" ($fig.caption | default (printf "Figure from: %s" $p.title)) "widths" (slice 240 480) "sizes" "160px") }}

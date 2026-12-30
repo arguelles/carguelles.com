@@ -40,3 +40,7 @@ Push to `main`. The `deploy.yml` workflow builds and publishes the site. Follow 
 ## Layout
 
 See `CLAUDE.md` for the folder map and conventions.
+
+## Selected publications by topic
+
+The five categories at the top of `/publications/` come from the CV's "Selected Publications in ..." sections. After a CV update run `pixi run cv-selected <CV.pdf>`; it rewrites `data/cv_selected.yaml` and refuses if a paper is neither on INSPIRE nor described in `data/cv_selected_extra.yaml`. The "Most significant" block above them stays in `data/selected_publications.yaml`.
