@@ -106,7 +106,7 @@ def test_english_prose_uses_the_oxford_comma(site):
     """Carlos wants the serial comma everywhere: every three-item series in English prose carries ", and" / ", or"."""
     import re
     checks = {
-        "group/index.html": ["postdocs, graduate students, and undergraduates", "IceCube, KM3NeT, and TAMBO"],
+        "group/index.html": ["undergraduates, graduate students, and postdocs", "IceCube, KM3NeT, and TAMBO"],
         "index.html": ["IceCube, KM3NeT, and TAMBO collaborations"],
         "press/index.html": ["densest, most distant, and most violent"],
         "research/oscillations/index.html": ["Super-Kamiokande, IceCube, and KM3NeT/ORCA", "non-standard interactions, and quantum gravity"],
