@@ -136,3 +136,27 @@ def test_release_check_warns_on_press_without_url(repo, tmp_path):
     r = subprocess.run([sys.executable, "scripts/check_release.py", str(public)], capture_output=True, text=True, cwd=repo)
     assert r.returncode == 0
     assert "warning: data/press.yaml" in r.stdout
+
+
+def test_no_claim_that_tambo_is_being_built_in_peru(site, repo):
+    """TAMBO has candidate sites in the Colca valley; the site must never say it is being built or located there."""
+    import re
+    bad_patterns = [
+        r"(?<!prototype for )TAMBO[^.]{0,80}being built", r"TAMBO[^.]{0,80}que se construye", r"observatorio que se construye",
+        r"TAMBO[^.]{0,60}(observatory|observatorio)[^.,]{0,20} (in|en) (the |el )?(Peru|Perú|Colca)",
+        r"TAMBO neutrino observatory in Peru", r"TAMBO observatory in Peru", r"observatorio TAMBO en el valle",
+        r"being built in (a canyon|the Colca)", r"se construye en (un cañón|el valle del Colca)",
+        r"crosses the Colca canyon wall", r"TAMBO Phase 1 construction grant",
+    ]
+    texts = {p.relative_to(site).as_posix(): p.read_text() for p in site.rglob("*.html")}
+    for f in ("static/press/bio-short.txt", "static/press/bio-corta.txt"):
+        texts[f] = (repo / f).read_text()
+    hits = []
+    for name, t in texts.items():
+        t = re.sub(r"\s+", " ", t)
+        for pat in bad_patterns:
+            for m in re.finditer(pat, t):
+                hits.append((name, m.group(0)[:90]))
+    assert not hits, sorted(set(hits))[:15]
+    about = re.sub(r"\s+", " ", texts["about/index.html"])
+    assert "whose candidate sites are in the Colca valley in Peru" in about
