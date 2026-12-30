@@ -52,7 +52,7 @@ def test_members_with_lppc_photos_show_a_photo(html, repo):
         assert abs(w / h - 0.8) < 0.02, (f.name, w, h)  # 4:5 like the card
 
 
-@pytest.mark.parametrize("name,slug", [("Shefali", "shefali"), ("Eliot Genton", "genton"), ("Philip Weigel", "weigel")])
+@pytest.mark.parametrize("name,slug", [("Shefali", "shefali"), ("Eliot Genton", "genton"), ("Philip Weigel", "weigel"), ("Alba Burgos-Mondéjar", "burgos-mondejar")])
 def test_card_shows_photo_sent_by_carlos(html, name, slug):
     card = next(c for c in html("group/index.html").select(".person-card") if name in c.get_text())
     img = card.select_one(".ph img")

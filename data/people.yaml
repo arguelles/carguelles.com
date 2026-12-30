@@ -88,7 +88,7 @@ members:
     group: grad
     role: PhD student
     tags: [astro-flavor, KM3NeT]
-    photo: null
+    photo: img/people/burgos-mondejar.jpg
     links: {}
     start: 2026
   - name: Eliot Genton
