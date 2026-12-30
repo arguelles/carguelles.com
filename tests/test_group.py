@@ -67,3 +67,18 @@ def test_group_intro_follows_review(html):
     assert "Students meet with me weekly, in person or on Zoom depending on availability" in text
     assert "We meet weekly" not in text
     assert "Part of our group is in Cambridge" not in text
+
+
+def test_join_intro_follows_review(html):
+    text = html("group/join/index.html").get_text(" ", strip=True)
+    for phrase in [
+        "Our group takes new undergraduate students every year and, in most years, graduate students",
+        "whether positions are available or opening soon",
+        "a broad interest in physics, data analysis, phenomenology, and instrumentation",
+        "prior experience with neutrino telescopes is helpful",
+        "smart and enthusiastic scientists from all backgrounds",
+        "Undergraduate projects can be broad, including computational work, data analysis, or instrumentation",
+    ]:
+        assert phrase in text, phrase
+    assert "willingness to write code" not in text
+    assert "Most undergraduate projects are computational" not in text

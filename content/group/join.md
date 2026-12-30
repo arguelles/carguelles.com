@@ -5,7 +5,7 @@ description: "How to join the Argüelles group at Harvard as a PhD student, post
 draft_review: true
 ---
 
-Our group takes new people every year. What we look for is the same at every level: curiosity about neutrinos, willingness to write code and to look at data, and the habit of asking why a plot looks the way it does. Previous experience with IceCube or with particle physics is not required.
+Our group takes new undergraduate students every year and, in most years, graduate students; write to me if you would like to know whether positions are available or opening soon. What we look for is the same at every level: curiosity about neutrinos, a broad interest in physics, data analysis, phenomenology, and instrumentation, and the habit of asking why a plot looks the way it does. Depending on the position, prior experience with neutrino telescopes is helpful, but we are always looking for smart and enthusiastic scientists from all backgrounds.
 
 ## PhD students
 
@@ -17,7 +17,7 @@ Postdoctoral positions are advertised on INSPIRE and on this page when they open
 
 ## Undergraduates
 
-Harvard undergraduates can join for a term, a summer, or a thesis. Come to office hours or write a short email about what you have done and what you would like to learn. Most undergraduate projects are computational and start with a well-defined question from an ongoing analysis.
+Harvard undergraduates can join for a term, a summer, or a thesis. Come to office hours or write a short email about what you have done and what you would like to learn. Undergraduate projects can be broad, including computational work, data analysis, or instrumentation, and usually start with a well-defined question from ongoing work in our group.
 
 ## Visitors
 
