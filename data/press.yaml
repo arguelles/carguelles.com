@@ -8,22 +8,22 @@
 - outlet: New Scientist
   title: "Why a Peruvian mountain is becoming an 'impossible' particle detector"
   year: 2026
-  url: ""
+  url: "https://www.newscientist.com/article/2517730-why-a-peruvian-mountain-is-becoming-an-impossible-particle-detector/"
   lang: en
 - outlet: NRC
-  title: Feature on TAMBO and responsible siting
+  title: "De kloven van de Andes zijn perfect om neutrino's te detecteren"
   year: 2026
-  url: ""
-  lang: en
+  url: "https://www.nrc.nl/nieuws/2026/11/27/de-kloven-van-de-andes-worden-een-natuurkundig-instrument-voor-de-mensen-die-er-wonen-hebben-de-bergen-een-heel-andere-betekenis-a4941908"
+  lang: nl
 - outlet: Knowable Magazine
-  title: Interview
+  title: "Physicists make progress on the weighty problem of neutrino mass"
   year: 2026
-  url: ""
+  url: "https://knowablemagazine.org/content/article/physical-world/2026/physicists-make-progress-weighty-problem-neutrino-mass"
   lang: en
 - outlet: Gizmodo
   title: "Q&A: Antarctica's Ghost Hunters: Inside the World's Biggest Neutrino Detector"
   year: 2025
-  url: ""
+  url: "https://gizmodo.com/antarcticas-ghost-hunters-inside-the-worlds-biggest-neutrino-detector-2000641949"
   lang: en
 - outlet: Radiolab
   title: Consulted for the "Terrestrials" segment on electricity
@@ -31,9 +31,9 @@
   url: ""
   lang: en
 - outlet: Science News
-  title: Quoted
+  title: "This laser would shoot beams of neutrinos, not light"
   year: 2025
-  url: ""
+  url: "https://www.sciencenews.org/article/laser-beam-neutrinos-light-subatomic"
   lang: en
 - outlet: PBS NOVA
   title: "Contributed to the episode Decoding the Universe: Cosmos"
@@ -41,24 +41,24 @@
   url: ""
   lang: en
 - outlet: La República
-  title: Profile
+  title: "Conoce al primer físico peruano que enseña en Harvard"
   year: 2024
-  url: ""
+  url: "https://larepublica.pe/sociedad/2024/03/23/carlos-arguelles-conoce-al-primer-peruano-que-ensena-fisica-en-harvard-y-gano-mas-de-s3-millones-para-seguir-su-investigacion-evat-1985337"
   lang: es
 - outlet: Science News
-  title: Quoted
+  title: "The neutrino's quantum fuzziness is beginning to come into focus"
   year: 2024
-  url: ""
+  url: "https://www.sciencenews.org/article/neutrinos-quantum-fuzziness-uncertainty"
   lang: en
 - outlet: Popular Science
-  title: "Brilliant 10 physicists"
+  title: "Brilliant 10: scientists on the cusp of changing the world"
   year: 2023
-  url: ""
+  url: "https://www.popsci.com/science/brilliant-10-2023/"
   lang: en
 - outlet: Quanta Magazine
-  title: Featured
+  title: "A New Map of the Universe, Painted With Cosmic Neutrinos"
   year: 2023
-  url: ""
+  url: "https://www.quantamagazine.org/a-new-map-of-the-universe-painted-with-cosmic-neutrinos-20230629/"
   lang: en
 - outlet: RPP TV
   title: Interview
@@ -71,14 +71,14 @@
   url: ""
   lang: es
 - outlet: El Peruano
-  title: Profile
+  title: "Carlos Argüelles: «Los peruanos tenemos el factor diferencial de la pasión y el empeño»"
   year: 2023
-  url: ""
+  url: "https://www.elperuano.pe/noticia/213012-carlos-arguelles-los-peruanos-tenemos-el-factor-diferencial-de-la-pasion-y-el-empeno"
   lang: es
 - outlet: Science News
   title: "SN 10: Scientists to Watch"
   year: 2022
-  url: ""
+  url: "https://www.sciencenews.org/article/carlos-arguelles-physics-sn-10-scientists-to-watch"
   lang: en
 - outlet: NPR
   title: Interview
@@ -96,19 +96,19 @@
   url: ""
   lang: es
 - outlet: Quanta Magazine
-  title: Featured
+  title: "Is the Great Neutrino Puzzle Pointing to Multiple Missing Particles?"
   year: 2021
-  url: ""
+  url: "https://www.quantamagazine.org/neutrino-puzzles-point-to-the-possibility-of-multiple-missing-particles-20211028/"
   lang: en
 - outlet: Symmetry Magazine
-  title: Featured
+  title: "The search for the sterile neutrino"
   year: 2021
-  url: ""
+  url: "https://www.symmetrymagazine.org/article/the-search-for-the-sterile-neutrino"
   lang: en
 - outlet: BBC Mundo
-  title: Interview
+  title: "Neutrinos, los mensajeros cósmicos que atraviesan nuestros cuerpos"
   year: 2020
-  url: ""
+  url: "https://www.bbc.com/mundo/noticias-52800007"
   lang: es
 - outlet: BBC Portuguese
   title: Translated feature
@@ -118,7 +118,7 @@
 - outlet: Nature Physics Blog
   title: "Beyond Einstein with Neutrinos"
   year: 2018
-  url: ""
+  url: "https://communities.springernature.com/posts/beyond-einstein-with-neutrinos"
   lang: en
 - outlet: Phys.org
   title: Quoted
