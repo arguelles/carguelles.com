@@ -225,6 +225,7 @@ def test_education_text_follows_review(html):
     h = html("research/education/index.html")
     text = h.get_text(" ", strip=True)
     assert "We organize the Cosmic Neutrino Practicum" in text and "I organize" not in text
+    assert "I teach the introductory electricity and magnetism course" in text
     assert "Prof. Louis Deslauriers" in text and "physics education researcher" in text
     assert "AI" in text and "classroom" in text
     assert [a for a in h.select('a[href*="2611.13583"]') if not a.find_parent(class_="selected-papers")]

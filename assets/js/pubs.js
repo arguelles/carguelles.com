@@ -1,16 +1,40 @@
 (function () {
-  // Long CV categories open with six papers; the button reveals the rest. Without JS all are shown.
-  Array.prototype.forEach.call(document.querySelectorAll(".pub-cv-category"), function (cat) {
-    var btn = cat.querySelector(".pub-show-all");
-    var more = cat.querySelectorAll(".pub-more");
-    if (!btn || !more.length) return;
-    Array.prototype.forEach.call(more, function (p) { p.hidden = true; });
-    btn.hidden = false;
-    btn.addEventListener("click", function () {
-      Array.prototype.forEach.call(more, function (p) { p.hidden = false; });
-      btn.remove();
+  // CV categories: sorted newest first (or by citations); each opens with six papers until "Show all".
+  var SHOWN = 6;
+  var cats = Array.prototype.slice.call(document.querySelectorAll(".pub-cv-category"));
+  function layout(cat) {
+    var pubs = Array.prototype.slice.call(cat.querySelectorAll(".pub-list > .pub"));
+    var open = cat.dataset.open === "1";
+    pubs.forEach(function (p, i) { p.hidden = !open && i >= SHOWN; });
+  }
+  function sortAll(key) {
+    cats.forEach(function (cat) {
+      var list = cat.querySelector(".pub-list");
+      var pubs = Array.prototype.slice.call(list.children);
+      pubs.sort(function (a, b) {
+        if (key === "cites") {
+          var d = (+b.dataset.cites || 0) - (+a.dataset.cites || 0);
+          if (d) return d;
+        }
+        return (b.dataset.date || "").localeCompare(a.dataset.date || "");
+      });
+      pubs.forEach(function (p) { list.appendChild(p); });
+      layout(cat);
     });
+    Array.prototype.forEach.call(document.querySelectorAll(".pub-sort button"), function (b) {
+      b.setAttribute("aria-pressed", b.dataset.sort === key ? "true" : "false");
+    });
+  }
+  cats.forEach(function (cat) {
+    var btn = cat.querySelector(".pub-show-all");
+    if (!btn) return;
+    btn.hidden = false;
+    btn.addEventListener("click", function () { cat.dataset.open = "1"; layout(cat); btn.remove(); });
   });
+  Array.prototype.forEach.call(document.querySelectorAll(".pub-sort button"), function (b) {
+    b.addEventListener("click", function () { sortAll(b.dataset.sort); });
+  });
+  if (cats.length) sortAll("date");
   // Jump links: open the category in full so the target is not hidden.
   if (location.hash && location.hash.indexOf("#cat-") === 0) {
     var target = document.getElementById(location.hash.slice(1));

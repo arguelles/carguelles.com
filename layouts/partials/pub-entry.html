@@ -3,8 +3,11 @@
 {{ $href := $p.inspire_url }}
 {{ with $p.arxiv }}{{ $href = printf "https://arxiv.org/abs/%s" . }}{{ else }}{{ with $p.doi }}{{ $href = printf "https://doi.org/%s" . }}{{ end }}{{ end }}
 {{ $fig := dict }}
-{{ if and .figures $p.arxiv }}{{ with hugo.Data.paper_figures }}{{ with where . "arxiv" $p.arxiv }}{{ $fig = index . 0 }}{{ end }}{{ end }}{{ end }}
-<div class="pub{{ if $fig.image }} has-fig{{ end }}{{ with .class }} {{ . }}{{ end }}" data-year="{{ $p.year }}" data-type="{{ $p.type }}">
+{{ if .figures }}{{ with hugo.Data.paper_figures }}
+  {{ if $p.arxiv }}{{ with where . "arxiv" $p.arxiv }}{{ $fig = index . 0 }}{{ end }}
+  {{ else if $p.id }}{{ with where . "inspire" $p.id }}{{ $fig = index . 0 }}{{ end }}{{ end }}
+{{ end }}{{ end }}
+<div class="pub{{ if $fig.image }} has-fig{{ end }}{{ with .class }} {{ . }}{{ end }}" data-year="{{ $p.year }}" data-date="{{ $p.date | default (printf "%v" $p.year) }}" data-cites="{{ $p.citations | default 0 }}" data-type="{{ $p.type }}">
   {{ with $fig.image }}
   <a class="pub-fig" href="{{ $href }}">
     {{ partial "img.html" (dict "src" . "alt" ($fig.caption | default (printf "Figure from: %s" $p.title)) "widths" (slice 240 480) "sizes" "160px") }}

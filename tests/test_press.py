@@ -40,3 +40,17 @@ def test_about_portrait_differs_from_home_portrait(html):
     home = html("index.html").select_one(".intro .portrait img")["src"]
     about = html("about/index.html").select_one(".about-aside img")["src"]
     assert "carlos-portrait" in home and "carlos-about" in about
+
+
+def test_press_items_link_to_their_articles(html):
+    h = html("press/index.html")
+    hrefs = {a["href"] for a in h.select("a[href]")}
+    for url in [
+        "https://www.newscientist.com/article/2517730-why-a-peruvian-mountain-is-becoming-an-impossible-particle-detector/",
+        "https://gizmodo.com/antarcticas-ghost-hunters-inside-the-worlds-biggest-neutrino-detector-2000641949",
+        "https://www.popsci.com/science/brilliant-10-2023/",
+        "https://www.sciencenews.org/article/carlos-arguelles-physics-sn-10-scientists-to-watch",
+        "https://www.bbc.com/mundo/noticias-52800007",
+        "https://communities.springernature.com/posts/beyond-einstein-with-neutrinos",
+    ]:
+        assert url in hrefs, url

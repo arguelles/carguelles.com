@@ -31,7 +31,8 @@
       {{ range . }}
       <li class="outreach-item" data-lang="{{ .lang }}">
         <span class="when">{{ .year }}</span>
-        <span>{{ if .url }}<a href="{{ .url }}"><b>{{ .title }}</b></a>{{ else }}<b>{{ .title }}</b>{{ end }}{{ with .venue }}<span class="venue"> · {{ . }}</span>{{ end }}{{ with .place }}<span class="venue">, {{ . }}</span>{{ end }}</span>
+        <span>{{ if .url }}<a href="{{ .url }}"><b>{{ .title }}</b></a>{{ else }}<b>{{ .title }}</b>{{ end }}{{ with .venue }}<span class="venue"> · {{ . }}</span>{{ end }}{{ with .place }}<span class="venue">, {{ . }}</span>{{ end }}
+          {{ with .parts }}<ul class="outreach-parts">{{ range . }}<li>{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}{{ with .date }}<span class="venue"> · {{ . }}</span>{{ end }}</li>{{ end }}</ul>{{ end }}</span>
         <span class="lang">{{ .lang }}</span>
       </li>
       {{ end }}
