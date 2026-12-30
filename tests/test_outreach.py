@@ -38,3 +38,10 @@ def test_zaca_tv_videos_sit_under_one_entry(html):
         parts = rows[0].select(".outreach-parts li a")
         assert [a["href"] for a in parts] == ["https://www.youtube.com/watch?v=3b1W7fC4VzE", "https://www.youtube.com/watch?v=8P08Urpdkbo"], page
         assert "Somos lo que somos" in rows[0].select_one("b").get_text()
+
+
+def test_congress_forum_uses_its_official_name(html):
+    for page in ("outreach/index.html", "es/divulgacion/index.html"):
+        text = html(page).get_text(" ", strip=True)
+        assert "Foro Internacional Creación del Ministerio de Ciencia, Tecnología e Innovación" in text, page
+        assert "international forum on the creation" not in text, page
