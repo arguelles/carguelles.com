@@ -224,6 +224,7 @@ def test_education_text_follows_review(html):
     assert [a for a in h.select('a[href*="10.1080/0047231X.2026.2620442"]') if not a.find_parent(class_="selected-papers")]
     pubs = h.select(".selected-papers .pub")
     assert len(pubs) >= 3
+    assert not h.select_one('.selected-papers a[href*="2107.12176"]')
     titles = [p.select_one(".pub-title") for p in pubs]
     two_stage = [t for t in titles if "Two-Stage Final Exams" in t.get_text()]
     assert two_stage and "10.1080/0047231X.2026.2620442" in two_stage[0]["href"]
