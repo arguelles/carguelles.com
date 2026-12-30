@@ -21,7 +21,6 @@ selected:
     year: 2026
     doi: "10.1080/0047231X.2026.2620442"
     type: "article"
-  - "2107.12176"
 ---
 
 Our group is invested in sharing the joy of physics with the broader society and in improving the way people learn physics. To that end we organize events in the greater Boston area, give public talks online and in person, work with science communicators in the United States and abroad, engage with social scientists, and collaborate with physics education researchers to improve the way we teach physics. Our public talks, videos, and masterclasses, in English and Spanish, are collected on the [outreach page](/outreach/).
