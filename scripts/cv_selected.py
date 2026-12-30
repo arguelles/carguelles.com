@@ -37,7 +37,7 @@ ARXIV = re.compile(r"(?:arXiv:|Preprint)\s*(\d{4}\.\d{4,5}|[a-z-]+/\d{7})")
 DOI = re.compile(r"DOI:\s*(10\.\d{4,9}/\S+?)\.?(?:\s|$)")
 TITLE_END = re.compile(
     r", (?=Preprint|Phys\.|Physical|J\.|Journal|JHEP|JCAP|Nature|Icarus|Eur\.|Comput|Astropart|Astrophys|"
-    r"Mon\.|Astron|Science|Rev\.|Proc\.|PoS|Nucl\.|Ann\.|Universe|Symmetry|SciPost|Front\.|Mach\.|Class\.)"
+    r"Mon\.|Astron|Science|Rev\.|Proc\.|PoS|Nucl\.|Ann\.|Universe|Symmetry|SciPost|Front\.|Mach\.|Class\.|Encyclopedia)"
 )
 PAGE_NUMBER = re.compile(r"^\s*\d+/\d+\s*$")
 
@@ -75,8 +75,9 @@ def parse_cv_text(text: str) -> list[dict]:
                 first, rest = raw.split(". ", 1)
                 if not (ARXIV.search(first) or TITLE_END.search(first)):  # a title would carry a marker
                     raw = rest.strip()
-            if raw:
-                entries.extend(_entries_from_chunk(raw))
+            for piece in re.split(r"(?<=[Cc]hapter\.) (?=[A-Z])", raw):  # "…, Invited chapter." then the next paper
+                if piece.strip():
+                    entries.extend(_entries_from_chunk(piece.strip()))
         cats.append({"category": name, "entries": entries})
     return cats
 
@@ -101,7 +102,9 @@ def _same_title(a: str, b: str) -> bool:
     a, b = _norm(a), _norm(b)
     if not a or not b:
         return False
-    if difflib.SequenceMatcher(None, a, b).ratio() >= 0.75 or a[:30] in b or b[:30] in a:
+    if difflib.SequenceMatcher(None, a, b).ratio() >= 0.75:
+        return True
+    if (a[:30] in b or b[:30] in a) and min(len(a), len(b)) / max(len(a), len(b)) >= 0.6:
         return True
     ta, tb = _tokens(a_raw), _tokens(b_raw)
     return len(ta & tb) / max(1, len(ta | tb)) >= 0.6

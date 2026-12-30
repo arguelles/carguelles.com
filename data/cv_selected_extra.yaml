@@ -21,3 +21,10 @@
   journal: "Nat. Rev. Phys. 6 (2024) 404"
   year: 2024
   type: article
+- doi: "10.1016/B978-0-443-26598-3.00115-2"
+  title: "Atmospheric neutrinos"
+  authors: ["C. A. Argüelles"]
+  n_authors: 1
+  journal: "Encyclopedia of Particle Physics, 1st ed. (Elsevier, 2026), invited chapter"
+  year: 2026
+  type: chapter

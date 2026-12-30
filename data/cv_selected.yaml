@@ -17,6 +17,14 @@
   - arxiv: '2512.10744'
   - arxiv: '2511.07541'
   - arxiv: '2509.20442'
+  - doi: 10.1016/B978-0-443-26598-3.00115-2
+    title: Atmospheric neutrinos
+    authors:
+    - C. A. Argüelles
+    n_authors: 1
+    journal: Encyclopedia of Particle Physics, 1st ed. (Elsevier, 2026), invited chapter
+    year: 2026
+    type: chapter
   - arxiv: '2510.00209'
   - arxiv: '2502.12070'
   - arxiv: '2405.08070'
