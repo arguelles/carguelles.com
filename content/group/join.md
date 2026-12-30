@@ -2,7 +2,6 @@
 title: Join our group
 kicker: "Group"
 description: "How to join the Argüelles group at Harvard as a PhD student, postdoc, undergraduate, or visitor."
-draft_review: true
 ---
 
 Our group takes new undergraduate students every year and, in most years, graduate students; write to me if you would like to know whether positions are available or opening soon. What we look for is the same at every level: curiosity about neutrinos, a broad interest in physics, data analysis, phenomenology, and instrumentation, and the habit of asking why a plot looks the way it does. Depending on the position, prior experience with neutrino telescopes is helpful, but we are always looking for smart and enthusiastic scientists from all backgrounds.

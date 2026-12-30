@@ -23,8 +23,15 @@ def test_missing_selected_id_warns(repo, tmp_path):
     assert (out / "research/oscillations/index.html").exists()
 
 
-def test_draft_badge(html):
-    assert html("research/oscillations/index.html").select_one(".draft-badge")
+def test_draft_badge(repo, tmp_path):
+    """A page flagged draft_review shows the badge (checked on a copy, so it holds once all pages are approved)."""
+    copy = tmp_path / "repo"
+    shutil.copytree(repo, copy, ignore=shutil.ignore_patterns(".pixi", "public", ".git", ".superpowers", "resources"))
+    topic = copy / "content/research/oscillations.md"
+    topic.write_text(topic.read_text().replace("tag: oscillations\n", "tag: oscillations\ndraft_review: true\n", 1))
+    out = tmp_path / "out"
+    subprocess.run(["hugo", "--destination", str(out)], cwd=copy, check=True, capture_output=True)
+    assert 'class="draft-badge"' in (out / "research/oscillations/index.html").read_text()
 
 
 def test_research_overview_has_tiles(html):

@@ -5,7 +5,6 @@ blurb: "Building and operating neutrino telescopes, including a tau-neutrino obs
 tag: telescopes
 image: img/topics/telescopes.jpg
 figure: img/figures/neutrino-telescopes-world-map.jpg
-draft_review: true
 selected:
   - "2507.08070"
   - "2607.02644"

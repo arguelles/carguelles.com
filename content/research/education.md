@@ -4,7 +4,6 @@ weight: 6
 blurb: "Public events and talks, science communication, the social sciences, and how people learn physics."
 tag: education
 image: img/topics/education.jpg
-draft_review: true
 selected:
   - title: "The humanities can help make physics greener"
     authors: ["J. de Swart", "A. C. Thresher", "C. A. Argüelles"]

@@ -5,7 +5,6 @@ blurb: "Where the highest-energy neutrinos come from, and what their flavor reve
 tag: astro-flavor
 image: img/topics/astro-flavor.jpg
 figure: img/figures/neutrino-spectrum-detectors.jpg
-draft_review: true
 selected:
   - "2405.17623"
   - "2011.03545"
