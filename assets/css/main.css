@@ -228,7 +228,11 @@ section.band { padding: 64px 0; border-bottom: 1px solid var(--line); }
 .pub-section { padding: 24px 0 48px; border-top: 1px solid var(--line); }
 .pub-category { font-family: var(--serif); font-size: 20px; margin: 28px 0 10px; color: var(--crimson); }
 .pub-category-count { font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--muted); margin-left: 10px; vertical-align: 2px; }
-.pub-jump { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 36px 0 4px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 14px; font-weight: 600; }
+.pub-cv-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 24px; margin: 36px 0 4px; padding-top: 22px; border-top: 1px solid var(--line); }
+.pub-jump { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; font-weight: 600; }
+.pub-sort { display: flex; align-items: baseline; gap: 6px; font-size: 13px; color: var(--muted); }
+.pub-sort button { padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: transparent; font: inherit; font-weight: 600; color: var(--muted); cursor: pointer; }
+.pub-sort button[aria-pressed="true"] { border-color: var(--crimson); color: var(--crimson); }
 .pub-jump a { color: var(--crimson); }
 .pub-cv-category { scroll-margin-top: 80px; }
 .pub-show-all { margin: 10px 0 6px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; background: transparent; font: inherit; font-size: 14px; font-weight: 600; color: var(--crimson); cursor: pointer; }
