@@ -30,13 +30,14 @@
     </aside>
   </div>
 
-  <section class="band">
-    <div class="sec-head"><h2>{{ if $es }}Cobertura seleccionada{{ else }}Selected coverage{{ end }}</h2></div>
+  <section class="band" id="coverage">
+    <div class="sec-head"><h2>{{ if $es }}Cobertura seleccionada en español{{ else }}Selected coverage{{ end }}</h2></div>
     <ul class="coverage">
       {{ range $coverage }}
       {{ $c := . }}<li><span class="when">{{ .year }}</span><span><b>{{ .outlet }}</b>{{ with .title }} · {{ if $c.url }}<a href="{{ $c.url }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}{{ end }}</span></li>
       {{ end }}
     </ul>
+    {{ if $es }}<p class="coverage-note">Para ver la cobertura en inglés y en otros idiomas, haga clic <a href="{{ "press/" | absLangURL | replaceRE "/es/press/" "/press/" }}#coverage">aquí</a>.</p>{{ end }}
   </section>
 </div>
 {{ end }}
