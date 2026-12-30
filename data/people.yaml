@@ -117,21 +117,21 @@ members:
     group: undergrad
     role: Undergraduate researcher
     tags: []
-    photo: null
+    photo: img/people/charette.jpg
     links: {}
     start: 2025
   - name: Shane Komeiji
     group: undergrad
     role: Undergraduate researcher
     tags: []
-    photo: null
+    photo: img/people/komeiji.jpg
     links: {}
     start: 2025
   - name: Gandab Mammadova
     group: undergrad
     role: Undergraduate researcher
     tags: []
-    photo: null
+    photo: img/people/mammadova.jpg
     links: {}
     start: 2026
   - name: Luke Lelli
@@ -145,7 +145,7 @@ members:
     group: undergrad
     role: Undergraduate researcher
     tags: []
-    photo: null
+    photo: img/people/holt.jpg
     links: {}
     start: 2026
   - name: Hannah Murphy

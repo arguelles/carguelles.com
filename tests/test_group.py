@@ -6,8 +6,8 @@ def test_members_rendered(html):
 
 def test_person_without_photo_shows_initials(html):
     cards = html("group/index.html").select(".person-card")
-    card = next(c for c in cards if c.select_one("h3").get_text(strip=True) == "Shane Komeiji")
-    assert card.select_one(".initials span").get_text(strip=True) == "SK"
+    card = next(c for c in cards if c.select_one("h3").get_text(strip=True) == "Hannah Murphy")
+    assert card.select_one(".initials span").get_text(strip=True) == "HM"
     card = next(c for c in cards if c.select_one("h3").get_text(strip=True) == "Luke Lelli")
     assert card.select_one(".initials span").get_text(strip=True) == "LL"
 
@@ -52,7 +52,7 @@ def test_members_with_lppc_photos_show_a_photo(html, repo):
         assert abs(w / h - 0.8) < 0.02, (f.name, w, h)  # 4:5 like the card
 
 
-@pytest.mark.parametrize("name,slug", [("Shefali", "shefali"), ("Eliot Genton", "genton"), ("Philip Weigel", "weigel"), ("Alba Burgos-Mondéjar", "burgos-mondejar")])
+@pytest.mark.parametrize("name,slug", [("Shefali", "shefali"), ("Eliot Genton", "genton"), ("Philip Weigel", "weigel"), ("Alba Burgos-Mondéjar", "burgos-mondejar"), ("Benjamin Charette", "charette"), ("Shane Komeiji", "komeiji"), ("Gandab Mammadova", "mammadova"), ("Ruby Holt", "holt")])
 def test_card_shows_photo_sent_by_carlos(html, name, slug):
     card = next(c for c in html("group/index.html").select(".person-card") if name in c.get_text())
     img = card.select_one(".ph img")
