@@ -52,3 +52,14 @@ def test_font_files_exist(site):
     for page in ("index.html", "es/index.html"):
         text = (site / page).read_text()
         assert "fonts/charter_regular.woff2" in text and "preload" in text, page
+
+
+def test_no_uppercase_labels(site):
+    assert "uppercase" not in _css(site)
+
+
+def test_kicker_is_crimson_italic(site):
+    import re
+    rule = re.search(r"\.kicker\{([^}]*)\}", _css(site)).group(1)
+    assert "font-style:italic" in rule and "var(--crimson)" in rule
+    assert "letter-spacing" not in rule
