@@ -1,7 +1,6 @@
 ---
 title: "Carlos A. Argüelles Delgado"
 description: "Carlos A. Argüelles Delgado, físico peruano, profesor asociado de física en la Universidad de Harvard. Neutrinos, IceCube, KM3NeT y el observatorio TAMBO en el valle del Colca."
-draft_review: true
 ---
 
 <p class="lead">Soy físico de partículas, peruano, y profesor asociado en la Universidad de Harvard. Estudio los neutrinos: cómo cambian de identidad al viajar, de dónde vienen los más energéticos del universo y qué nos dicen sobre la física que el Modelo Estándar no describe.</p>

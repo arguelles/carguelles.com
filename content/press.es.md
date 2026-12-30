@@ -3,7 +3,6 @@ title: Prensa y contacto
 slug: prensa
 layout: press
 description: "Información para periodistas sobre Carlos A. Argüelles Delgado: resumen en lenguaje claro, foto, cobertura y contacto."
-draft_review: true
 ---
 
 **Quién soy.** Soy físico de partículas en la Universidad de Harvard. Estudio los neutrinos, las partículas de materia más ligeras y escurridizas que se conocen, con detectores en los dos extremos de América: IceCube, un kilómetro cúbico de hielo instrumentado en el Polo Sur, y TAMBO, un observatorio que se construye en un cañón de los Andes peruanos. Crecí en Lima y atiendo a la prensa en español o en inglés.

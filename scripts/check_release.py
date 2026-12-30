@@ -3,7 +3,7 @@
 Usage: python scripts/check_release.py PUBLIC_DIR [--allow-drafts]
 
 Exit 1 (listing offenders) if any built page contains a draft badge, a placeholder image,
-or a placeholder person; or if data/press.yaml has entries without a url.
+or a placeholder person. Press entries without a url are reported as a warning.
 With --allow-drafts, everything is reported as a warning and the exit code is 0.
 """
 
@@ -22,8 +22,10 @@ PATTERNS = {
 }
 
 
-def scan(public: Path) -> list[str]:
+def scan(public: Path) -> tuple[list[str], list[str]]:
+    """Return (blockers, warnings). Press items without a link are a warning: they render as text."""
     problems: list[str] = []
+    warnings: list[str] = []
     for page in sorted(public.rglob("*.html")):
         text = page.read_text(encoding="utf-8", errors="replace")
         for needle, why in PATTERNS.items():
@@ -33,8 +35,8 @@ def scan(public: Path) -> list[str]:
     if press.exists():
         missing = [e["outlet"] for e in yaml.safe_load(press.read_text()) if not e.get("url")]
         if missing:
-            problems.append(f"data/press.yaml: {len(missing)} entries without url ({', '.join(missing[:5])}...)")
-    return problems
+            warnings.append(f"data/press.yaml: {len(missing)} entries without url ({', '.join(missing[:5])}...)")
+    return problems, warnings
 
 
 def main() -> int:
@@ -42,9 +44,11 @@ def main() -> int:
     ap.add_argument("public", type=Path)
     ap.add_argument("--allow-drafts", action="store_true")
     args = ap.parse_args()
-    problems = scan(args.public)
+    problems, warnings = scan(args.public)
+    for w in warnings:
+        print(f"warning: {w}")
     if not problems:
-        print("release check: clean")
+        print("release check: clean" + (f" ({len(warnings)} warning(s))" if warnings else ""))
         return 0
     label = "warning" if args.allow_drafts else "blocker"
     for p in problems:
