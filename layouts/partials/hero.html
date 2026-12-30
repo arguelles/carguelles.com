@@ -13,7 +13,7 @@
       </div>
     </div>
     <figure class="hero-fig">
-      {{ partial "img.html" (dict "src" $img "alt" "Illustration of the TAMBO neutrino observatory: a tau neutrino crosses the Colca canyon wall and the resulting air shower reaches a detector array on the opposite slope" "class" "hero-img" "widths" (slice 640 1200 1800 2400) "sizes" "(max-width: 900px) 100vw, 60vw" "eager" true) }}
+      {{ partial "img.html" (dict "src" $img "alt" "Illustration of the TAMBO neutrino observatory: a tau neutrino crosses a canyon wall and the resulting air shower reaches a detector array on the opposite slope" "class" "hero-img" "widths" (slice 640 1200 1800 2400) "sizes" "(max-width: 900px) 100vw, 60vw" "eager" true) }}
       {{ with site.Params.hero_credit }}<figcaption class="hero-credit">{{ . }}</figcaption>{{ end }}
     </figure>
   </div>
