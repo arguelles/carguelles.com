@@ -167,21 +167,21 @@ members:
     group: visitor
     role: Visiting graduate student, FAU Erlangen-Nürnberg
     tags: []
-    photo: null
+    photo: img/people/kemper.jpg
     links: {}
     start: 2026
   - name: Jorge Prado González
     group: visitor
     role: Visiting graduate student, IFIC Valencia (Real Colegio Complutense fellow)
     tags: []
-    photo: null
+    photo: img/people/prado.jpg
     links: {}
     start: 2026
   - name: Jakia Tanjur Chowdhury
     group: visitor
     role: Visiting undergraduate research fellow, Amherst College
     tags: []
-    photo: null
+    photo: img/people/chowdhury.jpg
     links: {}
     start: 2026
   - name: Steven Eulig
