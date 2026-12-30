@@ -57,3 +57,11 @@ def test_card_shows_photo_sent_by_carlos(html, name, slug):
     card = next(c for c in html("group/index.html").select(".person-card") if name in c.get_text())
     img = card.select_one(".ph img")
     assert img is not None and slug in img["src"]
+
+
+def test_group_intro_follows_review(html):
+    text = html("group/index.html").get_text(" ", strip=True)
+    assert "Our group is based in Cambridge, MA" in text
+    assert "notably for TAMBO in Peru" in text
+    assert "twice a year we go on group retreats to the mountains or the beaches of the Northeast" in text
+    assert "Part of our group is in Cambridge" not in text
