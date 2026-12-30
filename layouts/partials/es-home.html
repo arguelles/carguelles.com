@@ -2,7 +2,6 @@
 {{ $img := "" }}{{ with site.Params.portrait }}{{ $img = . }}{{ else }}{{ $img = "img/portrait-placeholder.svg" }}{{ end }}
 <div class="wrap">
   <header class="page-head">
-    <div class="kicker">Física de neutrinos · IceCube · KM3NeT · TAMBO · Universidad de Harvard</div>
     <h1>{{ .Title }}{{ if .Params.draft_review }}<span class="draft-badge">borrador</span>{{ end }}</h1>
   </header>
 </div>
