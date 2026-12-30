@@ -1,7 +1,7 @@
 ---
 title: Join our group
 kicker: "Group"
-description: "How to join the Argüelles group at Harvard as a PhD student, postdoc, undergraduate or visitor."
+description: "How to join the Argüelles group at Harvard as a PhD student, postdoc, undergraduate, or visitor."
 draft_review: true
 ---
 
@@ -17,7 +17,7 @@ Postdoctoral positions are advertised on INSPIRE and on this page when they open
 
 ## Undergraduates
 
-Harvard undergraduates can join for a term, a summer or a thesis. Come to office hours or write a short email about what you have done and what you would like to learn. Most undergraduate projects are computational and start with a well-defined question from an ongoing analysis.
+Harvard undergraduates can join for a term, a summer, or a thesis. Come to office hours or write a short email about what you have done and what you would like to learn. Most undergraduate projects are computational and start with a well-defined question from an ongoing analysis.
 
 ## Visitors
 

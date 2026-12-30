@@ -1,7 +1,7 @@
 # Open-source software. repo is "owner/name" on GitHub; stars come from data/stars.json.
 - name: nuSQuIDS
   repo: arguelles/nuSQuIDS
-  description: Neutrino propagation through matter with oscillations, interactions and new physics, for any energy and baseline.
+  description: Neutrino propagation through matter with oscillations, interactions, and new physics, for any energy and baseline.
   role: Lead author and maintainer
   paper: "2112.13804"
 - name: SQuIDS

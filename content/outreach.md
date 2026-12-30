@@ -1,7 +1,7 @@
 ---
 title: Outreach
 layout: outreach
-description: "Public talks, videos and masterclasses by Carlos A. Argüelles Delgado, in English and Spanish."
+description: "Public talks, videos, and masterclasses by Carlos A. Argüelles Delgado, in English and Spanish."
 draft_review: true
 ---
 

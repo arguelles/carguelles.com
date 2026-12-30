@@ -100,3 +100,20 @@ def test_english_pages_use_us_spelling(site):
         for m in british.finditer(text):
             bad.append((str(p.relative_to(site)), text[max(0, m.start()-30):m.end()+30].replace("\n", " ")))
     assert not bad, bad[:12]
+
+
+def test_english_prose_uses_the_oxford_comma(site):
+    """Carlos wants the serial comma everywhere: every three-item series in English prose carries ", and" / ", or"."""
+    import re
+    checks = {
+        "group/index.html": ["postdocs, graduate students, and undergraduates", "IceCube, KM3NeT, and TAMBO"],
+        "index.html": ["IceCube, KM3NeT, and TAMBO collaborations"],
+        "press/index.html": ["densest, most distant, and most violent"],
+        "research/oscillations/index.html": ["Super-Kamiokande, IceCube, and KM3NeT/ORCA", "non-standard interactions, and quantum gravity"],
+        "research/telescopes/index.html": ["good angular resolution, and unambiguous flavor identification"],
+        "group/join/index.html": ["postdoc, undergraduate, or visitor"],
+    }
+    for page, phrases in checks.items():
+        text = re.sub(r"\s+", " ", (site / page).read_text())  # raw: some series sit in meta descriptions
+        for phrase in phrases:
+            assert phrase in text, (page, phrase)
