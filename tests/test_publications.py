@@ -60,3 +60,12 @@ def test_cv_categories_render_papers_absent_from_inspire(html):
     assert any("Two-Stage Final Exams" in t for t in titles)
     assert any("humanities can help make physics greener" in t for t in titles)
     assert any("Saturn" in t for t in titles)
+
+
+def test_km3net_nature_paper_has_its_event_display(html):
+    """The Nature paper has no arXiv id; its figure is matched by INSPIRE record number."""
+    h = html("publications/index.html")
+    entry = next(p for p in h.select("#selected .pub") if "Observation of an ultra-high-energy cosmic neutrino" in p.get_text())
+    img = entry.select_one(".pub-fig img")
+    assert img and img.get("alt") and "km3net-230213a" in img["src"]
+    assert entry.select_one(".pub-fig-credit")

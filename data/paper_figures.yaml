@@ -1,6 +1,7 @@
 # Figures shown next to selected papers (research pages, the selected list, and news items with an arxiv id).
 # image: path under assets/; caption: one sentence; credit: who made it; source: file in the arXiv e-print.
 # Rendered from the arXiv sources with scripts/fetch_arxiv_figures.py. Always quote arXiv ids.
+# A paper without an arXiv id is matched by its INSPIRE record number instead (key: inspire).
 - arxiv: '2405.17623'
   image: img/papers/2405.17623.jpg
   caption: 'An accreting black hole as a neutrino source: the corona, the disk and the X-ray emission that neutrinos can escape.'
@@ -166,3 +167,8 @@
   caption: Upper limit on superluminal neutrino velocity from KM3-230213A, as a function of the propagation distance.
   credit: Figure from the article
   source: 00_limits-zoomin.png
+- inspire: 2879193
+  image: img/papers/km3net-230213a.jpg
+  caption: 'KM3-230213A in the ARCA detector: the light the muon left on the optical modules, colored by arrival time.'
+  credit: 'Event display: KM3NeT Collaboration'
+  source: assets-src/km3net/km3net-230213a-event-display.webp (from Carlos)
