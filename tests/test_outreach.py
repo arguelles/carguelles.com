@@ -56,3 +56,9 @@ def test_benassal_eclipse_event_listed(html):
         assert row.select_one(f'a[href="{url}"]'), page
         text = row.get_text(" ", strip=True)
         assert "12 August 2026" in text and "Barenboim" in text and "Spain" in text
+
+
+def test_noches_de_fisica_is_in_peru(html):
+    for page in ("outreach/index.html", "es/divulgacion/index.html"):
+        row = next(li for li in html(page).select(".outreach-item") if "Noches de Física" in li.get_text())
+        assert "Peru" in row.get_text(), page
