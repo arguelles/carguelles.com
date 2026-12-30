@@ -18,8 +18,11 @@ def test_favicon_exists(site, html):
     assert html("index.html").select_one("link[rel='icon']")["href"].endswith("favicon.svg")
 
 
-def test_check_release_fails_on_drafts(site, repo):
-    r = subprocess.run([sys.executable, "scripts/check_release.py", str(site)], capture_output=True, text=True, cwd=repo)
+def test_check_release_fails_on_drafts(repo, tmp_path):
+    public = tmp_path / "public"
+    (public / "p").mkdir(parents=True)
+    (public / "p" / "index.html").write_text('<h1>T<span class="draft-badge">draft</span></h1>')
+    r = subprocess.run([sys.executable, "scripts/check_release.py", str(public)], capture_output=True, text=True, cwd=repo)
     assert r.returncode == 1
     assert "draft-badge" in r.stdout
 

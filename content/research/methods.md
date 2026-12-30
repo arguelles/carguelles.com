@@ -5,7 +5,6 @@ blurb: "Open-source simulation and fitting tools, statistical methods, quantum a
 tag: methods
 image: img/topics/methods.jpg
 figure: img/figures/muon-tagging-assembly.jpg
-draft_review: true
 selected:
   - "2612.17778"
   - "2610.30894"

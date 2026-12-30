@@ -4,7 +4,6 @@ weight: 3
 blurb: "Annihilation, decay, and scattering signatures from the Galaxy and the Sun."
 tag: dark-matter
 image: img/papers/2205.12950.jpg
-draft_review: true
 selected:
   - "1912.09486"
   - "1703.00451"

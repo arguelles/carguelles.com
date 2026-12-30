@@ -5,7 +5,6 @@ blurb: "Sterile neutrinos, Lorentz and CPT symmetry, non-standard interactions, 
 tag: oscillations
 image: img/topics/oscillations.jpg
 figure: img/figures/icecube-oscillation-art.jpg
-draft_review: true
 selected:
   - "2610.12208"
   - "2405.08070"
