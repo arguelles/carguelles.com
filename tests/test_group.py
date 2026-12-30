@@ -64,4 +64,6 @@ def test_group_intro_follows_review(html):
     assert "Our group is based in Cambridge, MA" in text
     assert "notably for TAMBO in Peru" in text
     assert "twice a year we go on group retreats to the mountains or the beaches of the Northeast" in text
+    assert "Students meet with me weekly, in person or on Zoom depending on availability" in text
+    assert "We meet weekly" not in text
     assert "Part of our group is in Cambridge" not in text
