@@ -1,0 +1,23 @@
+# Papers in the CV's "Selected Publications" that are not on INSPIRE, so scripts/cv_selected.py
+# cannot resolve them from data/publications.json. Matched by arxiv or doi; rendered as given.
+- arxiv: "1408.2536"
+  title: "The Brightening of Saturn's F Ring"
+  authors: ["R. S. French", "M. R. Showalter", "R. Sfair", "C. A. Argüelles", "M. Pajuelo", "P. Becerra", "M. M. Hedman", "P. D. Nicholson"]
+  n_authors: 8
+  journal: "Icarus 219 (2012) 181"
+  year: 2012
+  type: article
+- doi: "10.1080/0047231X.2026.2620442"
+  title: "Two-Stage Final Exams: An Assessment Strategy for Enhanced Collaborative Learning and Reduced Student Stress"
+  authors: ["K. Callaghan", "T. Milbourne", "A. Klales", "G. Kestin", "C. A. Argüelles", "L. McCarty", "L. Deslauriers"]
+  n_authors: 7
+  journal: "J. Coll. Sci. Teach. 55 (2026) 115"
+  year: 2026
+  type: article
+- doi: "10.1038/s42254-024-00734-z"
+  title: "The humanities can help make physics greener"
+  authors: ["J. de Swart", "A. C. Thresher", "C. A. Argüelles"]
+  n_authors: 3
+  journal: "Nat. Rev. Phys. 6 (2024) 404"
+  year: 2024
+  type: article

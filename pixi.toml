@@ -10,8 +10,10 @@ pyyaml = "*"
 pytest = "*"
 beautifulsoup4 = "*"
 pillow = "*"
+pypdf = ">=7.4.2,<8"
 
 [tasks]
+cv-selected = "python scripts/cv_selected.py"
 build = "hugo --minify"
 serve = "hugo server -D --navigateToChanged"
 test = "pytest -q"

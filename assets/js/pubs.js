@@ -1,4 +1,23 @@
 (function () {
+  // Long CV categories open with six papers; the button reveals the rest. Without JS all are shown.
+  Array.prototype.forEach.call(document.querySelectorAll(".pub-cv-category"), function (cat) {
+    var btn = cat.querySelector(".pub-show-all");
+    var more = cat.querySelectorAll(".pub-more");
+    if (!btn || !more.length) return;
+    Array.prototype.forEach.call(more, function (p) { p.hidden = true; });
+    btn.hidden = false;
+    btn.addEventListener("click", function () {
+      Array.prototype.forEach.call(more, function (p) { p.hidden = false; });
+      btn.remove();
+    });
+  });
+  // Jump links: open the category in full so the target is not hidden.
+  if (location.hash && location.hash.indexOf("#cat-") === 0) {
+    var target = document.getElementById(location.hash.slice(1));
+    var b = target && target.querySelector(".pub-show-all");
+    if (b) b.click();
+  }
+
   var all = document.getElementById("all");
   if (!all) return;
   var yearSel = document.getElementById("pub-year");
