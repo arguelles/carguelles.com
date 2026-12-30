@@ -63,3 +63,12 @@ def test_kicker_is_crimson_italic(site):
     rule = re.search(r"\.kicker\{([^}]*)\}", _css(site)).group(1)
     assert "font-style:italic" in rule and "var(--crimson)" in rule
     assert "letter-spacing" not in rule
+
+
+def test_home_hero_has_no_kicker(html):
+    for page in ("index.html", "es/index.html"):
+        doc = html(page)
+        h1 = doc.select_one("h1")
+        assert h1.find_previous(class_="kicker") is None, page
+        text = doc.get_text(" ", strip=True)
+        assert "Neutrino physics · IceCube" not in text and "Física de neutrinos · IceCube" not in text, page
