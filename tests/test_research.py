@@ -255,3 +255,19 @@ def test_methods_text_follows_review(html):
     people = [li.get_text(" ", strip=True) for li in h.select(".topic-people:not(.topic-alumni) li")]
     for name in ["Alex Wen", "Kiara Carloni", "Nicholas Kamp"]:
         assert any(name in p for p in people), name
+
+
+def test_education_page_is_education_and_outreach(html):
+    h = html("research/education/index.html")
+    text = h.get_text(" ", strip=True)
+    assert "Physics education & outreach" in h.select_one("h1").get_text()
+    for phrase in ["sharing the joy of physics", "greater Boston area", "social scientists",
+                   "physics education researchers", "Jaco de Swart", "Nature Reviews Physics"]:
+        assert phrase in text, phrase
+    prose = h.select_one(".prose")
+    assert prose.select_one('a[href$="/outreach/"]')
+    assert prose.select_one('a[href*="10.1038/s42254-024-00734-z"]')
+    titles = [t.get_text() for t in h.select(".selected-papers .pub .pub-title")]
+    assert any("humanities can help make physics greener" in t for t in titles)
+    tile = next(t for t in html("research/index.html").select(".research-tiles .topic") if "education" in t.get_text().lower())
+    assert "outreach" in tile.get_text().lower()
