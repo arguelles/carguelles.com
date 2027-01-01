@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T23:07:09+00:00",
+ "fetched": "2027-01-01T14:22:12+00:00",
  "count": 625,
  "items": [
   {
@@ -78,7 +78,7 @@
    "journal": null,
    "year": 2026,
    "date": "2026-11-30",
-   "citations": 0,
+   "citations": 1,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/3235741"
   },
@@ -805,7 +805,7 @@
    "journal": "PRX Intell. 1, 021201 (2026)",
    "year": 2026,
    "date": "2026-02-24",
-   "citations": 10,
+   "citations": 11,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/3123894"
   },
@@ -824,7 +824,7 @@
    "journal": "Astrophys.J.Lett. 1000, L37 (2026)",
    "year": 2026,
    "date": "2026-02-10",
-   "citations": 32,
+   "citations": 34,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/3118698"
   },
@@ -862,7 +862,7 @@
    "journal": "Eur.Phys.J.C 86, 814 (2026)",
    "year": 2025,
    "date": "2025-12-19",
-   "citations": 8,
+   "citations": 9,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/3094597"
   },
@@ -979,7 +979,7 @@
    "journal": "Phys.Rev.Lett. 137, 081002 (2026)",
    "year": 2025,
    "date": "2025-10-28",
-   "citations": 29,
+   "citations": 31,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/3074741"
   },
@@ -1039,7 +1039,7 @@
    "journal": "Astrophys.J.Lett. 1000, L26 (2026)",
    "year": 2025,
    "date": "2025-10-15",
-   "citations": 61,
+   "citations": 63,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/3070090"
   },
@@ -1385,7 +1385,7 @@
    "journal": "Phys.Rev.D 113, 062002 (2026)",
    "year": 2025,
    "date": "2025-07-29",
-   "citations": 46,
+   "citations": 48,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2955579"
   },
@@ -1404,7 +1404,7 @@
    "journal": "Phys.Rev.Lett. 136, 121002 (2026)",
    "year": 2025,
    "date": "2025-07-29",
-   "citations": 74,
+   "citations": 76,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2955595"
   },
@@ -1575,7 +1575,7 @@
    "journal": null,
    "year": 2025,
    "date": "2025-07-11",
-   "citations": 65,
+   "citations": 68,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2944838"
   },
@@ -1671,7 +1671,7 @@
    "journal": "PoS ICRC2025, 1011 (2025)",
    "year": 2025,
    "date": "2025-07-11",
-   "citations": 2,
+   "citations": 3,
    "type": "conference paper",
    "inspire_url": "https://inspirehep.net/literature/2945010"
   },
@@ -1918,7 +1918,7 @@
    "journal": "PoS ICRC2025, 1045 (2025)",
    "year": 2025,
    "date": "2025-07-10",
-   "citations": 6,
+   "citations": 5,
    "type": "conference paper",
    "inspire_url": "https://inspirehep.net/literature/2944723"
   },
@@ -2203,7 +2203,7 @@
    "journal": "PoS ICRC2025, 983 (2025)",
    "year": 2025,
    "date": "2025-07-09",
-   "citations": 9,
+   "citations": 10,
    "type": "conference paper",
    "inspire_url": "https://inspirehep.net/literature/2944565"
   },
@@ -2279,7 +2279,7 @@
    "journal": "Astrophys.J. 995, 11 (2025)",
    "year": 2025,
    "date": "2025-07-09",
-   "citations": 21,
+   "citations": 22,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2944677"
   },
@@ -2664,7 +2664,7 @@
    "journal": null,
    "year": 2025,
    "date": "2025-02-13",
-   "citations": 7,
+   "citations": 8,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2879677"
   },
@@ -2683,7 +2683,7 @@
    "journal": "Nature 638, 376 (2025)",
    "year": 2025,
    "date": "2025-02-12",
-   "citations": 382,
+   "citations": 384,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2879193"
   },
@@ -2876,7 +2876,7 @@
    "journal": "Eur.Phys.J.C 85, 490 (2025)",
    "year": 2024,
    "date": "2024-12-17",
-   "citations": 21,
+   "citations": 22,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2860620"
   },
@@ -2971,7 +2971,7 @@
    "journal": "Phys.Rev.D 110, 072007 (2024)",
    "year": 2024,
    "date": "2024-07-01",
-   "citations": 29,
+   "citations": 30,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2803514"
   },
@@ -3009,7 +3009,7 @@
    "journal": "Astrophys.J. 988, 141 (2025)",
    "year": 2024,
    "date": "2024-06-11",
-   "citations": 110,
+   "citations": 112,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2797362"
   },
@@ -3028,7 +3028,7 @@
    "journal": "Astrophys.J. 981, 131 (2025)",
    "year": 2024,
    "date": "2024-06-10",
-   "citations": 94,
+   "citations": 95,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2797004"
   },
@@ -3047,7 +3047,7 @@
    "journal": "Phys.Lett.B 858, 139077 (2024)",
    "year": 2024,
    "date": "2024-06-02",
-   "citations": 15,
+   "citations": 16,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2793702"
   },
@@ -3105,7 +3105,7 @@
    "journal": "Phys.Rev.Lett. 133, 201804 (2024)",
    "year": 2024,
    "date": "2024-05-13",
-   "citations": 57,
+   "citations": 58,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2786551"
   },
@@ -3162,7 +3162,7 @@
    "journal": "Phys.Rev.Lett. 134, 091801 (2025)",
    "year": 2024,
    "date": "2024-05-03",
-   "citations": 105,
+   "citations": 106,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2783228"
   },
@@ -3200,7 +3200,7 @@
    "journal": null,
    "year": 2024,
    "date": "2024-04-16",
-   "citations": 14,
+   "citations": 15,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2778374"
   },
@@ -3239,7 +3239,7 @@
    "journal": "Phys.Rev.Lett. 132, 151001 (2024)",
    "year": 2024,
    "date": "2024-03-04",
-   "citations": 66,
+   "citations": 67,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2764838"
   },
@@ -3258,7 +3258,7 @@
    "journal": "JINST 19, P06026 (2024)",
    "year": 2024,
    "date": "2024-03-04",
-   "citations": 27,
+   "citations": 28,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2765242"
   },
@@ -3298,7 +3298,7 @@
    "journal": "Phys.Rev.D 110, 022001 (2024)",
    "year": 2024,
    "date": "2024-02-27",
-   "citations": 153,
+   "citations": 154,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2762760"
   },
@@ -4367,7 +4367,7 @@
    "journal": "PoS ICRC2023, 1034 (2023)",
    "year": 2023,
    "date": "2023-07-25",
-   "citations": 22,
+   "citations": 23,
    "type": "conference paper",
    "inspire_url": "https://inspirehep.net/literature/2682885"
   },
@@ -5329,7 +5329,7 @@
    "journal": "Phys.Rev.D 108, 012014 (2023)",
    "year": 2023,
    "date": "2023-04-24",
-   "citations": 125,
+   "citations": 126,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2653713"
   },
@@ -5698,7 +5698,7 @@
    "journal": "Science 378, abg3395 (2022)",
    "year": 2022,
    "date": "2022-11-04",
-   "citations": 806,
+   "citations": 810,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2176154"
   },
@@ -5803,7 +5803,7 @@
    "journal": "Phys.Rev.D 108, 123021 (2023)",
    "year": 2022,
    "date": "2022-10-03",
-   "citations": 74,
+   "citations": 75,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2159833"
   },
@@ -5842,7 +5842,7 @@
    "journal": "JINST 17, P11003 (2022)",
    "year": 2022,
    "date": "2022-09-07",
-   "citations": 73,
+   "citations": 75,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2148122"
   },
@@ -6038,7 +6038,7 @@
    "journal": "JCAP 01, 037 (2023)",
    "year": 2022,
    "date": "2022-05-06",
-   "citations": 12,
+   "citations": 13,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2078758"
   },
@@ -6445,7 +6445,7 @@
    "journal": "Phys.Rev.Lett. 129, 011804 (2022)",
    "year": 2022,
    "date": "2022-01-10",
-   "citations": 47,
+   "citations": 48,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2009345"
   },
@@ -6546,7 +6546,7 @@
    "journal": "Astrophys.J. 928, 50 (2022)",
    "year": 2021,
    "date": "2021-11-19",
-   "citations": 400,
+   "citations": 402,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1972273"
   },
@@ -7138,7 +7138,7 @@
    "journal": "PoS ICRC2021, 506 (2021)",
    "year": 2021,
    "date": "2021-07-24",
-   "citations": 10,
+   "citations": 11,
    "type": "conference paper",
    "inspire_url": "https://inspirehep.net/literature/1892645"
   },
@@ -8184,7 +8184,7 @@
    "journal": "Phys.Rev.D 104, 072006 (2021)",
    "year": 2021,
    "date": "2021-06-14",
-   "citations": 73,
+   "citations": 74,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1868468"
   },
@@ -8265,7 +8265,7 @@
    "journal": "JHEP 11, 099 (2021)",
    "year": 2021,
    "date": "2021-04-28",
-   "citations": 65,
+   "citations": 66,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1861337"
   },
@@ -8660,7 +8660,7 @@
    "journal": "JCAP 04, 054 (2021)",
    "year": 2020,
    "date": "2020-12-23",
-   "citations": 127,
+   "citations": 128,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1838099"
   },
@@ -8755,7 +8755,7 @@
    "journal": "Phys.Rev.D 104, 022002 (2021)",
    "year": 2020,
    "date": "2020-11-06",
-   "citations": 565,
+   "citations": 566,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1828949"
   },
@@ -8774,7 +8774,7 @@
    "journal": "Phys.Rev.D 104, 022001 (2021)",
    "year": 2020,
    "date": "2020-11-06",
-   "citations": 102,
+   "citations": 103,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1829072"
   },
@@ -8793,7 +8793,7 @@
    "journal": "Eur.Phys.J.C 82, 1031 (2022)",
    "year": 2020,
    "date": "2020-11-06",
-   "citations": 151,
+   "citations": 152,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/2183560"
   },
@@ -8850,7 +8850,7 @@
    "journal": "J.Phys.G 48, 060501 (2021)",
    "year": 2020,
    "date": "2020-08-10",
-   "citations": 914,
+   "citations": 916,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1811168"
   },
@@ -8870,7 +8870,7 @@
    "journal": "JCAP 10, 043 (2020)",
    "year": 2020,
    "date": "2020-07-29",
-   "citations": 63,
+   "citations": 64,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1809475"
   },
@@ -8889,7 +8889,7 @@
    "journal": "Phys.Rev.D 103, 042005 (2021)",
    "year": 2020,
    "date": "2020-06-29",
-   "citations": 27,
+   "citations": 28,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1804363"
   },
@@ -8927,7 +8927,7 @@
    "journal": "Phys.Rev.D 102, 052009 (2020)",
    "year": 2020,
    "date": "2020-05-26",
-   "citations": 108,
+   "citations": 109,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1798037"
   },
@@ -8946,7 +8946,7 @@
    "journal": "Phys.Rev.Lett. 125, 141801 (2020)",
    "year": 2020,
    "date": "2020-05-26",
-   "citations": 137,
+   "citations": 138,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1798039"
   },
@@ -9079,7 +9079,7 @@
    "journal": "Phys.Rev.Lett. 125, 121104 (2020)",
    "year": 2020,
    "date": "2020-01-26",
-   "citations": 400,
+   "citations": 402,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1777487"
   },
@@ -9177,7 +9177,7 @@
    "journal": "Rev.Mod.Phys. 93, 035007 (2021)",
    "year": 2019,
    "date": "2019-12-19",
-   "citations": 225,
+   "citations": 226,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1772084"
   },
@@ -9436,7 +9436,7 @@
    "journal": "JCAP 10, 048 (2019)",
    "year": 2019,
    "date": "2019-09-03",
-   "citations": 65,
+   "citations": 66,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1752517"
   },
@@ -9531,7 +9531,7 @@
    "journal": "PoS ICRC2019, 839 (2020)",
    "year": 2019,
    "date": "2019-07-25",
-   "citations": 21,
+   "citations": 22,
    "type": "conference paper",
    "inspire_url": "https://inspirehep.net/literature/1746281"
   },
@@ -9665,7 +9665,7 @@
    "journal": "SciPost Phys.Proc. 2, 001 (2019)",
    "year": 2019,
    "date": "2019-07-01",
-   "citations": 275,
+   "citations": 277,
    "type": "proceedings",
    "inspire_url": "https://inspirehep.net/literature/1742302"
   },
@@ -9704,7 +9704,7 @@
    "journal": "Phys.Rev.D 100, 082002 (2019)",
    "year": 2019,
    "date": "2019-06-10",
-   "citations": 260,
+   "citations": 261,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1739396"
   },
@@ -9838,7 +9838,7 @@
    "journal": "Phys.Rev.D 99, 032007 (2019)",
    "year": 2019,
    "date": "2019-01-16",
-   "citations": 213,
+   "citations": 215,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1714067"
   },
@@ -9857,7 +9857,7 @@
    "journal": "JHEP 06, 030 (2019)",
    "year": 2019,
    "date": "2019-01-14",
-   "citations": 89,
+   "citations": 91,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1713790"
   },
@@ -10066,7 +10066,7 @@
    "journal": "Science 361, eaat1378 (2018)",
    "year": 2018,
    "date": "2018-07-12",
-   "citations": 1268,
+   "citations": 1270,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1682162"
   },
@@ -10106,7 +10106,7 @@
    "journal": "JCAP 07, 047 (2018)",
    "year": 2018,
    "date": "2018-05-28",
-   "citations": 69,
+   "citations": 70,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1675047"
   },
@@ -10125,7 +10125,7 @@
    "journal": "Eur.Phys.J.C 78, 831 (2018)",
    "year": 2018,
    "date": "2018-04-11",
-   "citations": 172,
+   "citations": 173,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1667232"
   },
@@ -10144,7 +10144,7 @@
    "journal": "Nucl.Instrum.Meth.A 977, 164332 (2020)",
    "year": 2018,
    "date": "2018-03-14",
-   "citations": 28,
+   "citations": 29,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1662485"
   },
@@ -10182,7 +10182,7 @@
    "journal": "Nature 551, 596 (2017)",
    "year": 2017,
    "date": "2017-11-21",
-   "citations": 270,
+   "citations": 271,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1637543"
   },
@@ -10221,7 +10221,7 @@
    "journal": "Astrophys.J.Lett. 848, L12 (2017)",
    "year": 2017,
    "date": "2017-10-16",
-   "citations": 4777,
+   "citations": 4783,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1630825"
   },
@@ -10335,7 +10335,7 @@
    "journal": "Phys.Rev.D 97, 072009 (2018)",
    "year": 2017,
    "date": "2017-09-20",
-   "citations": 78,
+   "citations": 79,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1624684"
   },
@@ -10371,7 +10371,7 @@
    "journal": "Nature Phys. 14, 961 (2018)",
    "year": 2017,
    "date": "2017-09-11",
-   "citations": 148,
+   "citations": 149,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1622742"
   },
@@ -10390,7 +10390,7 @@
    "journal": "Phys.Rev.Lett. 120, 071801 (2018)",
    "year": 2017,
    "date": "2017-07-21",
-   "citations": 340,
+   "citations": 341,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1611292"
   },
@@ -10524,7 +10524,7 @@
    "journal": "JCAP 07, 024 (2017)",
    "year": 2017,
    "date": "2017-03-22",
-   "citations": 77,
+   "citations": 78,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1518896"
   },
@@ -10676,7 +10676,7 @@
    "journal": "Eur.Phys.J.C 77, 146 (2017)",
    "year": 2016,
    "date": "2016-12-18",
-   "citations": 368,
+   "citations": 369,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1504897"
   },
@@ -10714,7 +10714,7 @@
    "journal": "JINST 12, P03012 (2017)",
    "year": 2016,
    "date": "2016-12-15",
-   "citations": 1310,
+   "citations": 1313,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1504036"
   },
@@ -10771,7 +10771,7 @@
    "journal": "Astrophys.J. 835, 151 (2017)",
    "year": 2016,
    "date": "2016-09-16",
-   "citations": 444,
+   "citations": 445,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1486858"
   },
@@ -10849,7 +10849,7 @@
    "journal": "Astrophys.J. 833, 3 (2016)",
    "year": 2016,
    "date": "2016-07-27",
-   "citations": 672,
+   "citations": 673,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1478154"
   },
@@ -11385,7 +11385,7 @@
    "journal": "Astrophys.J. 809, 98 (2015)",
    "year": 2015,
    "date": "2015-07-14",
-   "citations": 631,
+   "citations": 632,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1382922"
   },
@@ -11461,7 +11461,7 @@
    "journal": "Phys.Rev.Lett. 115, 161303 (2015)",
    "year": 2015,
    "date": "2015-06-05",
-   "citations": 179,
+   "citations": 180,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1375039"
   },
@@ -11558,7 +11558,7 @@
    "journal": "Phys.Rev.Lett. 114, 171102 (2015)",
    "year": 2015,
    "date": "2015-02-11",
-   "citations": 302,
+   "citations": 303,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1343979"
   },
@@ -11613,7 +11613,7 @@
    "journal": null,
    "year": 2014,
    "date": "2014-12-16",
-   "citations": 405,
+   "citations": 406,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1334495"
   },
@@ -11651,7 +11651,7 @@
    "journal": "Phys.Rev.D 91, 072004 (2015)",
    "year": 2014,
    "date": "2014-10-27",
-   "citations": 295,
+   "citations": 298,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1324373"
   },
@@ -11784,7 +11784,7 @@
    "journal": "Phys.Rev.Lett. 113, 101101 (2014)",
    "year": 2014,
    "date": "2014-05-21",
-   "citations": 1563,
+   "citations": 1565,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/1297349"
   },
@@ -11939,7 +11939,7 @@
    "journal": null,
    "year": 2013,
    "date": "2013-06-13",
-   "citations": 24,
+   "citations": 25,
    "type": "article",
    "inspire_url": "https://inspirehep.net/literature/3022759"
   },
